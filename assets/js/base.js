@@ -11,7 +11,7 @@
   const T = (window.T = {});
   T.dados = D;
   // Versão dos arquivos: muda a cada atualização para o navegador não mostrar imagem antiga guardada
-  T.VERSAO = '2026-12-22a';
+  T.VERSAO = '2026-12-22c';
   T.arq = s => !s || /^(data:|blob:|https?:|#)/.test(s) ? s : s + (s.includes('?') ? '&' : '?') + 'v=' + T.VERSAO;
 
   // ---------- Estados ----------
@@ -143,6 +143,8 @@
   // ---------- O que já foi visitado ----------
   // pontos: "fui" (já fui), "quero" (quero ir) ou "falta" (do catálogo, ainda não fui)
   T.pontoFui = p => (p.status || 'fui') === 'fui';
+  // naAba: false deixa o lugar fora da aba Pontos turísticos (ele continua como visitado no mapa)
+  T.naAba = p => p.naAba !== false;
   // ingresso com data depois de hoje: viagem comprada que ainda não aconteceu (não pinta o mapa)
   T.hojeISO = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
   T.futuro = x => !!(x && x.data && String(x.data).slice(0, 10) > T.hojeISO());

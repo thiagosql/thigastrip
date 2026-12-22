@@ -377,6 +377,9 @@ body.inicio .paisagem .botao { margin-top: 30px; }
 .mp-col li > button { cursor: pointer; }
 .mp-col li > button:hover span:first-child { color: var(--lona-escura); text-decoration: underline; text-underline-offset: 3px; }
 .mp-col li > button.atual span:first-child { font-weight: 700; }
+.mp-col .mp-sub { margin: 8px 0 2px; font-size: .9rem; font-weight: 700; color: var(--tinta-2); }
+.mp-col .mp-sub span { font-weight: 600; margin-left: 4px; }
+.mp-col ul + .mp-sub { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--linha); }
 .mp-col .dir { flex-shrink: 0; font-size: .8rem; color: var(--tinta-2); white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; }
 .mp-col .tipo { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
 .mp-col .tipo.morei { background: var(--verde-escuro); }

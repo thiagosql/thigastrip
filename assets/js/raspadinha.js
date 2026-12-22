@@ -457,9 +457,12 @@
   function blocoLigados(filtro) {
     const est = reais(D.estadios).filter(filtro);
     const todos = reais(D.pontos).filter(filtro);
-    const pts = todos.filter(jaFui);
+    const daAba = todos.filter(T.naAba);
+    const pts = daAba.filter(jaFui);
+    const outros = todos.filter(p => !T.naAba(p) && jaFui(p)).sort((a, b) => String(a.data || '').localeCompare(String(b.data || '')) || a.nome.localeCompare(b.nome, 'pt'));
     const ing = reais(D.ingressos).filter(filtro).sort(T.porData);
-    const html = listaLinks(`Pontos turísticos e vivências <small>${pts.length} de ${todos.length} da lista</small>`, pts.map(p => linkDetalhe('ponto', p.id, p.nome)))
+    const html = listaLinks(`Pontos turísticos e vivências <small>${pts.length} de ${daAba.length} da lista</small>`, pts.map(p => linkDetalhe('ponto', p.id, p.nome)))
+      + listaLinks('Também passei por', outros.map(p => linkDetalhe('ponto', p.id, p.nome)))
       + listaLinks('Estádios', est.map(e => linkDetalhe('estadio', e.id, e.nome)))
       + listaLinks('Ingressos', ing.map(i => `${linkDetalhe('ingresso', i.id, i.titulo)}<small>${esc(T.data(i.data))}</small>`));
     return html || '<p class="sub">Nenhum ponto turístico, estádio ou ingresso cadastrado aqui ainda.</p>';

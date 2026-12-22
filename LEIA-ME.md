@@ -67,9 +67,9 @@ Cada estádio tem a planta vista de cima em `fotos/estadios/`, desenhada com o c
 
 ## Pontos turísticos
 
-A aba é o catálogo inteiro das suas listas: 815 lugares, os pontos de cada estado do Brasil e os do mundo, país por país (os 194 países da lista, além do Brasil). Os que você marcou como "já fui" estão raspados, com o ano; o resto está coberto.
+A aba é o catálogo inteiro das suas listas: 816 lugares, os pontos de cada estado do Brasil e os do mundo, país por país (os 194 países da lista, além do Brasil). Os que você marcou como "já fui" estão raspados, com o ano; o resto está coberto.
 
-Dos 43 lugares dos roteiros de Brasília, Cartagena, Bolívia e Assunção, só o Palácio do Planalto e a Laguna Colorada estão na aba. Os outros 41 ficam fora dela (`"naAba": false` em `dados/pontos.js`). Eles contam como visitados e aparecem em "Também passei por" na janela do país ou do estado, na página inicial e na aba Mapa. Para levar um deles para a aba, abra o ponto no painel e mude "Aparece na aba Pontos turísticos?" para Sim.
+Dos 43 lugares dos roteiros de Brasília, Cartagena, Bolívia e Assunção, só o Palácio do Planalto, a Laguna Colorada e as Lagoas Cañapa, Hedionda e Honda estão na aba. Os outros 40 ficam fora dela (`"naAba": false` em `dados/pontos.js`). Eles contam como visitados e aparecem em "Também passei por" na janela do país ou do estado, na página inicial e na aba Mapa. Para levar um deles para a aba, abra o ponto no painel e mude "Aparece na aba Pontos turísticos?" para Sim.
 
 A aba separa o Brasil por região e estado, e o mundo por continente e país, cada um com a bandeira e a conta de quantos já foram raspados.
 
@@ -131,7 +131,7 @@ Na aba Mapa, os três tons de verde são Morei, Visitei e Passei e o dourado lis
 
 Os únicos exemplos são os três achados da Lista de desejos. Se algum item tiver a etiqueta "exemplo", ele não pinta o mapa e sai com **Apagar exemplos** no painel.
 
-O que já está de verdade: Belo Horizonte e Itabira, mais as cidades da lista que você mandou em dezembro (Iriri entra como Anchieta e Trancoso, Caraíva e Arraial d'Ajuda como Porto Seguro); Argentina, Uruguai, Paraguai, Bolívia, Colômbia e República Dominicana; Buenos Aires, Montevidéu, Assunção, La Paz, Uyuni e Santo Domingo; Cuba e Porto Rico na lista de desejos; o texto do Sobre do site antigo; 45 ingressos, de 2021 a 2026; 20 estádios; e os 856 pontos, 128 deles já visitados (87 na aba Pontos turísticos e 41 dos roteiros, fora dela). Ao todo, 17 estados e 50 cidades pintados no mapa do Brasil.
+O que já está de verdade: Belo Horizonte e Itabira, mais as cidades da lista que você mandou em dezembro (Iriri entra como Anchieta e Trancoso, Caraíva e Arraial d'Ajuda como Porto Seguro); Argentina, Uruguai, Paraguai, Bolívia, Colômbia e República Dominicana; Buenos Aires, Montevidéu, Assunção, La Paz, Uyuni e Santo Domingo; Cuba e Porto Rico na lista de desejos; o texto do Sobre do site antigo; 45 ingressos, de 2021 a 2026; 20 estádios; e os 856 pontos, 128 deles já visitados (88 na aba Pontos turísticos e 40 dos roteiros, fora dela). Ao todo, 17 estados e 50 cidades pintados no mapa do Brasil.
 
 ## Fontes e visual
 

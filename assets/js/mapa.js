@@ -46,7 +46,7 @@
       else if (quando && (!atual.ano || ano(quando) < atual.ano)) atual.ano = ano(quando);
     };
     D.lugares.exterior.filter(c => c.pais === a2).forEach(c => add(c.nome, c.ano));
-    pontosFui.filter(p => p.pais === a2).forEach(p => add(p.cidade, p.data));
+    pontosFui.filter(p => p.pais === a2 && T.naAba(p)).forEach(p => add(p.cidade, p.data));
     D.ingressos.filter(i => i.pais === a2).forEach(i => add(i.cidade, i.data));
     D.estadios.filter(e => e.pais === a2).forEach(e => add(e.cidade, ''));
     return [...m.values()].sort((a, b) => a.nome.localeCompare(b.nome, 'pt'));
@@ -70,14 +70,17 @@
   // ---------- listas embaixo do mapa ----------
   const linkItem = (tipo, id, nome, dir) =>
     `<li><button type="button" data-abrir="${tipo}:${esc(encodeURIComponent(id))}"><span>${esc(nome)}</span><span class="dir">${esc(dir || '')}</span></button></li>`;
-  function coluna(titulo, itens, vazio) {
+  function coluna(titulo, itens, vazio, extra = '') {
     return `<div class="mp-col"><h3>${titulo}${itens.length ? ` <span>${itens.length}</span>` : ''}</h3>` +
-      (itens.length ? `<ul>${itens.join('')}</ul>` : `<p class="mp-vazio">${vazio}</p>`) + '</div>';
+      (itens.length ? `<ul>${itens.join('')}</ul>` : vazio ? `<p class="mp-vazio">${vazio}</p>` : '') + extra + '</div>';
   }
+  // os pontos da aba Pontos turísticos ficam em cima; os outros lugares visitados, numa lista simples embaixo
   function colunasItens(pontos, estadios, ingressos) {
-    pontos = pontos.slice().sort((a, b) => String(b.data || '').localeCompare(String(a.data || '')) || a.nome.localeCompare(b.nome, 'pt'));
+    const ordem = l => l.slice().sort((a, b) => String(b.data || '').localeCompare(String(a.data || '')) || a.nome.localeCompare(b.nome, 'pt'));
+    const daAba = ordem(pontos.filter(T.naAba)), outros = ordem(pontos.filter(p => !T.naAba(p)));
+    const extra = outros.length ? `<h4 class="mp-sub">Também passei por <span>${outros.length}</span></h4><ul>${outros.map(p => linkItem('ponto', p.id, p.nome, ano(p.data))).join('')}</ul>` : '';
     ingressos = ingressos.slice().sort((a, b) => String(b.data).localeCompare(String(a.data)));
-    return coluna('Pontos turísticos', pontos.map(p => linkItem('ponto', p.id, p.nome, ano(p.data))), 'Nenhum ponto visitado aqui ainda.') +
+    return coluna('Pontos turísticos', daAba.map(p => linkItem('ponto', p.id, p.nome, ano(p.data))), outros.length ? '' : 'Nenhum ponto visitado aqui ainda.', extra) +
       coluna('Estádios e ingressos', [
         ...estadios.map(e => linkItem('estadio', e.id, e.nome, 'estádio')),
         ...ingressos.map(i => linkItem('ingresso', i.id, i.titulo, T.data(i.data)))
@@ -99,12 +102,12 @@
     if (vista === 'brasil' && !st.uf) {
       titulo = 'Brasil';
       const pontosBR = pontosFui.filter(noBrasil);
-      numeros([[`${n.ufs}<small> de 27</small>`, 'estados'], [T.num(n.mun), n.mun === 1 ? 'município' : 'municípios'], [pct(n.pctBrasil), 'do território'], [pontosBR.length, 'pontos turísticos']]);
+      numeros([[`${n.ufs}<small> de 27</small>`, 'estados'], [T.num(n.mun), n.mun === 1 ? 'município' : 'municípios'], [pct(n.pctBrasil), 'do território'], [pontosBR.filter(T.naAba).length, 'pontos turísticos']]);
       const ufs = Object.keys(T.UF).map(Number).sort((a, b) => (v.ufs.has(b) - v.ufs.has(a)) || T.UF[a][1].localeCompare(T.UF[b][1], 'pt'));
       det = `<header class="mp-det-cab"><h3>Estados</h3><p>Clique num estado para aproximar o mapa e ver os municípios.</p></header>
         <div class="mp-ladrilhos">${ufs.map(u => {
           const q = v.ufs.get(u) || 0;
-          const pts = pontosBR.filter(p => ufDe(p) === u).length;
+          const pts = pontosBR.filter(p => ufDe(p) === u && T.naAba(p)).length;
           const info = q ? [plural(q, 'município', 'municípios'), pts ? plural(pts, 'ponto', 'pontos') : ''].filter(Boolean).join(', ') : 'ainda não fui';
           return ladrilho(`data-uf="${u}"`, bandeiraUF(u), T.UF[u][1], info, q);
         }).join('')}</div>`;
@@ -115,7 +118,7 @@
       const doEstado = o => noBrasil(o) && ufDe(o) === u;
       const pts = pontosFui.filter(doEstado), est = D.estadios.filter(doEstado), ing = D.ingressos.filter(doEstado);
       const q = v.ufs.get(u) || 0;
-      numeros([[`${q}<small> de ${T.num(n.totalUF(u))}</small>`, 'municípios'], [pct(n.pctUF(u)), 'da área do estado'], [pts.length, 'pontos turísticos'], est.length + ing.length ? [est.length + ing.length, 'estádios e ingressos'] : null]);
+      numeros([[`${q}<small> de ${T.num(n.totalUF(u))}</small>`, 'municípios'], [pct(n.pctUF(u)), 'da área do estado'], [pts.filter(T.naAba).length, 'pontos turísticos'], est.length + ing.length ? [est.length + ing.length, 'estádios e ingressos'] : null]);
       const nomeMun = id => (atlas.munPorId.get(id) || { properties: {} }).properties.n || (T.municipio(id) || [])[1] || '';
       const muns = [...v.mun.values()].filter(m => T.ufDoIbge(m.ibge) === u).sort((a, b) => nomeMun(a.ibge).localeCompare(nomeMun(b.ibge), 'pt'));
       if (st.mun) {
@@ -131,7 +134,7 @@
       titulo = 'Mundo';
       const exterior = [...v.paises.keys()].filter(a2 => a2 !== 'BR');
       const cidades = exterior.reduce((s, a2) => s + cidadesDoPais(a2).length, 0);
-      const ptsFora = pontosFui.filter(p => !noBrasil(p)).length;
+      const ptsFora = pontosFui.filter(p => !noBrasil(p) && T.naAba(p)).length;
       numeros([[`${v.paises.size}<small> de 195</small>`, 'países'], [cidades, 'cidades fora do Brasil'], [ptsFora, 'pontos turísticos fora'], v.quero.size ? [v.quero.size, 'na lista de desejos'] : null]);
       const paises = [...v.paises.keys()].sort((a, b) => (a === 'BR') - (b === 'BR') || T.nomePais(a).localeCompare(T.nomePais(b), 'pt'));
       det = `<header class="mp-det-cab"><h3>Países</h3><p>Clique num país para aproximar o mapa.</p></header>
@@ -149,7 +152,7 @@
       trilha.push(['mundo', 'Mundo']);
       const daqui = o => o.pais === a2;
       const cid = cidadesDoPais(a2), pts = pontosFui.filter(daqui), est = D.estadios.filter(daqui), ing = D.ingressos.filter(daqui);
-      numeros(p ? [[cid.length, cid.length === 1 ? 'cidade' : 'cidades'], [pts.length, 'pontos turísticos'], p.anos.size ? [[...p.anos].sort().join(', '), p.anos.size > 1 ? 'anos' : 'ano'] : null] : []);
+      numeros(p ? [[cid.length, cid.length === 1 ? 'cidade' : 'cidades'], [pts.filter(T.naAba).length, 'pontos turísticos'], p.anos.size ? [[...p.anos].sort().join(', '), p.anos.size > 1 ? 'anos' : 'ano'] : null] : []);
       if (!p) det = `<p class="mp-situacao">${v.quero.has(a2) ? 'Está na lista de desejos.' : 'Ainda não fui.'} ${D.pontos.some(daqui) ? `<a href="pontos.html">Ver os pontos turísticos de ${esc(T.nomePais(a2))}</a>.` : ''}</p>`;
       else det = `<div class="mp-colunas">${coluna('Cidades', cid.map(c => `<li><div class="linha"><span>${esc(c.nome)}</span><span class="dir">${esc(c.ano || '')}</span></div></li>`), 'Nenhuma cidade marcada.')}${colunasItens(pts, est, ing)}</div>`;
     }

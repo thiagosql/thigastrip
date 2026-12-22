@@ -26,7 +26,7 @@
     site: '/* Textos gerais do site. Pode editar aqui ou pelo painel (painel.html). */',
     lugares: '/* Lugares por onde passei. Pode editar aqui ou pelo painel (painel.html).\n   municipios: cidades do Brasil pelo código do IBGE. tipo: "morei", "visitei" ou "passei".\n   paises: países visitados (código de 2 letras). O Brasil entra sozinho.\n   exterior: cidades fora do Brasil, com latitude e longitude.\n   queroIr: países que quero conhecer. */',
     estadios: "/* Estádios visitados. Pode editar aqui ou pelo painel (painel.html).\n   Os jogos e tours de cada estádio vêm dos ingressos que apontam para ele (campo \"estadio\").\n   foto: caminho dentro da pasta do site, por exemplo \"fotos/estadios/mineirao.jpg\".\n   desenho: planta do estádio vista de cima (SVG), feita com o contorno real do OpenStreetMap.\n   cores: a primeira é a cor do time, usada nas arquibancadas quando não há desenho. */",
-    pontos: "/* Pontos turísticos e vivências. Pode editar aqui ou pelo painel (painel.html).\n   status: \"fui\" (já fui, pinta o mapa), \"quero\" (lista de desejos) ou \"falta\" (do catálogo, ainda não fui).\n   categoria: natureza, praia, historia, museu, arquitetura, religioso, mirante, parque, cidade, vivencia, outro.\n   Para o Brasil, \"ibge\" é o código do município (assim ele também pinta o mapa).\n   silhueta: o desenho do lugar (fotos/pontos/silhuetas, feitos à mão, ou fotos/pontos/catalogo). foto: uma foto sua, se quiser usar no lugar do desenho.\n   ingresso: id de um evento de ingressos.js, quando a visita teve ingresso (o ingresso aparece só na aba Ingressos). */",
+    pontos: "/* Pontos turísticos e vivências. Pode editar aqui ou pelo painel (painel.html).\n   status: \"fui\" (já fui, pinta o mapa), \"quero\" (lista de desejos) ou \"falta\" (do catálogo, ainda não fui).\n   categoria: natureza, praia, historia, museu, arquitetura, religioso, mirante, parque, cidade, vivencia, outro.\n   Para o Brasil, \"ibge\" é o código do município (assim ele também pinta o mapa).\n   silhueta: o desenho do lugar (fotos/pontos/silhuetas, feitos à mão, ou fotos/pontos/catalogo). foto: uma foto sua, se quiser usar no lugar do desenho.\n   ingresso: id de um evento de ingressos.js, quando a visita teve ingresso (o ingresso aparece só na aba Ingressos).\n   naAba: false tira o lugar da aba Pontos turísticos. Ele continua como visitado no mapa e no passaporte. */",
     ingressos: "/* Eventos e ingressos. Pode editar aqui ou pelo painel (painel.html).\n   tipo: jogo, show, museu, parque, teatro, festival, passeio, outro.\n   estadio: id de um estádio de estadios.js (o evento aparece no cartão do estádio).\n   imagem: a imagem do ingresso (só o ingresso, recortado), por exemplo \"fotos/ingressos/galo-2025.webp\".\n   valor e moeda: o que paguei na moeda do lugar. valorAte: para uma faixa de preço.\n   valorBRL: o mesmo valor em reais, pelo câmbio do dia (cambio diz qual foi).\n   estimado: \"sim\" quando o preço exato não foi encontrado. fonteValor: de onde veio o preço.\n   programacao: o que teve no dia. Cada linha tem palco (ou grupo), hora e atração. */",
     desejos: "/* Lista de desejos: coisas que vi no TikTok, YouTube, Instagram ou em qualquer site, guardadas por destino.\n   Pode editar aqui ou pelo painel (painel.html, aba Lista de desejos).\n   link: o endereço do vídeo ou post. fonte: tiktok, youtube, instagram ou site (o painel descobre sozinho pelo link).\n   tipo: ver, comer, fazer, ficar ou dica.\n   pais, cidade, uf, ibge, lat, lon: o destino. Para um país inteiro, basta o pais.\n   lugar: o ponto exato, se quiser (bairro, praia, restaurante).\n   imagem: um print do vídeo, em fotos/desejos (o YouTube mostra a capa sozinho).\n   feito: \"sim\" quando já tiver feito. salvoEm: quando guardei. */",
     viagens: "/* Viagens escritas (aparecem no fim da aba Passaporte). Pode editar aqui ou pelo painel (painel.html).\n   dias: roteiro dia a dia. fotos: lista de { \"arquivo\": \"fotos/viagens/...\", \"legenda\": \"...\" }. */",
@@ -422,7 +422,7 @@
       ]
     },
     pontos: {
-      nome: 'ponto turístico', titulo: 'Pontos turísticos', pasta: 'pontos', rotulo: p => p.nome, sub: p => (p.status === 'quero' ? 'Quero ir: ' : p.status === 'falta' ? 'Ainda não fui: ' : '') + T.lugarTexto(p),
+      nome: 'ponto turístico', titulo: 'Pontos turísticos', pasta: 'pontos', rotulo: p => p.nome, sub: p => (p.status === 'quero' ? 'Quero ir: ' : p.status === 'falta' ? 'Ainda não fui: ' : '') + T.lugarTexto(p) + (p.naAba === false ? ' (fora da aba)' : ''),
       novo: () => ({ nome: '', cidade: '', pais: 'BR', categoria: 'natureza', status: 'fui', data: '', foto: '', texto: '' }),
       campos: [
         { k: 'nome', l: 'Nome', t: 'texto', obrig: true },
@@ -430,6 +430,7 @@
         { k: '_local', l: 'Onde fica', t: 'local', largo: true },
         { k: 'categoria', l: 'Categoria', t: 'select', op: Object.entries(T.CATEGORIAS) },
         { k: 'data', l: 'Quando fui', t: 'quando' },
+        { k: 'naAba', l: 'Aparece na aba Pontos turísticos?', t: 'simnao', sim: 'Sim, com o desenho', nao: 'Não, só como lugar visitado', ajuda: 'Com Não, o lugar sai da aba, mas continua visitado no mapa, na página inicial e no passaporte.' },
         { k: 'silhueta', l: 'Desenho', t: 'texto', largo: true, ajuda: 'Arquivo do desenho em fotos/pontos/silhuetas ou fotos/pontos/catalogo. Deixe vazio para usar só a foto ou o mapinha.' },
         { k: 'foto', l: 'Foto (opcional, substitui o desenho)', t: 'imagem', largo: true },
         { k: 'texto', l: 'Comentário', t: 'area', largo: true }
@@ -586,6 +587,7 @@
       case 'quando': return `${rot}<input type="text" id="${id}" data-k="${c.k}" value="${esc(v || '')}" placeholder="2025-03-16, 2025-03 ou 2025" pattern="\\d{4}(-\\d{2}(-\\d{2})?)?">${ajuda}`;
       case 'area': return `${rot}<textarea id="${id}" data-k="${c.k}" rows="${c.linhas || 4}">${esc(v || '')}</textarea>${ajuda}`;
       case 'select': return `${rot}<select id="${id}" data-k="${c.k}">${opcoes(c.op, v)}</select>${ajuda}`;
+      case 'simnao': return `${rot}<select id="${id}" data-k="${c.k}" data-bool="1">${opcoes([['sim', c.sim || 'Sim'], ['nao', c.nao || 'Não']], v === false ? 'nao' : 'sim')}</select>${ajuda}`;
       case 'estadio': return `${rot}<select id="${id}" data-k="${c.k}"><option value="">Nenhum</option>${opcoes(D.estadios.slice().sort((a, b) => a.nome.localeCompare(b.nome, 'pt')).map(e => [e.id, e.nome]), v)}</select>${ajuda}`;
       case 'pais': return `${rot}<select id="${id}" data-k="${c.k}"><option value="">Nenhum</option>${opcoes(paisesLista.map(p => [p.a2, p.nome]), v)}</select>${ajuda}`;
       case 'cores': {
@@ -696,7 +698,8 @@
     if (t.dataset.k) {
       let val = t.value;
       if (t.dataset.num) val = val === '' ? '' : +val;
-      it[t.dataset.k] = val;
+      if (t.dataset.bool) { if (val === 'sim') delete it[t.dataset.k]; else it[t.dataset.k] = false; }
+      else it[t.dataset.k] = val;
       if (t.dataset.k === 'estadio' && val) {
         const e = D.estadios.find(x => x.id === val);
         if (e) { ['cidade', 'uf', 'pais', 'ibge', 'lat', 'lon'].forEach(k => { if (e[k] !== undefined) it[k] = e[k]; }); if (!it.local) it.local = e.nome; }

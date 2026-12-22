@@ -51,7 +51,7 @@
   // =================== Pontos turísticos ===================
   // Catálogo em silhuetas: os lugares onde já fui aparecem raspados; os outros, cobertos.
   function paginaPontos() {
-    const lista = D.pontos.slice();
+    const lista = D.pontos.filter(T.naAba);
     const br = p => (p.pais || 'BR') === 'BR';
     const sit = T.situacao;
     const conta = (l, s) => l.filter(p => sit(p) === s).length;
@@ -236,7 +236,8 @@
         ...D.lugares.exterior.filter(c => c.pais === a2).map(c => ({ data: c.ano, cidade: c.nome, lat: c.lat, lon: c.lon, nome: c.nome })),
         ...(D.lugares.paises || []).filter(p => typeof p === 'object' && p.pais === a2).map(p => ({ data: p.ano }))
       ];
-      const cidades = new Set(itens.map(i => cidadeChave(i.cidade)).filter(Boolean));
+      // os lugares fora da aba Pontos turísticos (lagoas, ilhas, reservas) não contam como cidade
+      const cidades = new Set(itens.filter(T.naAba).map(i => cidadeChave(i.cidade)).filter(Boolean));
       const lugares = feitos.filter(i => i.pais === a2).length + fuiPontos.filter(p => p.pais === a2).length;
       return { a2, nome: T.nomePais(a2), data: primeiraData(itens), cidades: cidades.size, lugares, itens };
     }).sort((a, b) => (a.data || '9999').localeCompare(b.data || '9999') || a.nome.localeCompare(b.nome, 'pt'));
