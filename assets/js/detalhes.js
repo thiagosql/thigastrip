@@ -39,8 +39,8 @@
   };
   T.cartaoEstadio = function (e) {
     const evs = D.ingressos.filter(i => i.estadio === e.id);
-    const jogos = evs.filter(i => i.tipo === 'jogo').length, outros = evs.length - jogos;
-    const partes = [jogos ? `${jogos} ${jogos === 1 ? 'jogo' : 'jogos'}` : '', outros ? `${outros} ${outros === 1 ? 'tour ou visita' : 'tours e visitas'}` : ''].filter(Boolean);
+    const jogos = evs.filter(i => i.tipo === 'jogo').length, shows = evs.filter(i => i.tipo === 'show' || i.tipo === 'festival').length, outros = evs.length - jogos - shows;
+    const partes = [jogos ? `${jogos} ${jogos === 1 ? 'jogo' : 'jogos'}` : '', shows ? `${shows} ${shows === 1 ? 'show' : 'shows'}` : '', outros ? `${outros} ${outros === 1 ? 'tour ou visita' : 'tours e visitas'}` : ''].filter(Boolean);
     const ano = (T.partesData(T.ultimaVisita(e.id)) || {}).ano;
     return `<button type="button" class="cartao" ${abrirAttr('estadio', e.id)}>
       <span class="cartao-midia midia-estadio">${T.capaEstadioArte(e)}</span>

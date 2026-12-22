@@ -33,9 +33,11 @@
     const reais = lista.filter(e => !e.exemplo);
     const nossos = i => reais.some(e => e.id === i.estadio);
     const jogos = D.ingressos.filter(i => i.tipo === 'jogo' && nossos(i)).length;
-    const visitas = D.ingressos.filter(i => i.tipo !== 'jogo' && nossos(i)).length;
+    const ehShow = i => i.tipo === 'show' || i.tipo === 'festival';
+    const shows = D.ingressos.filter(i => ehShow(i) && nossos(i)).length;
+    const visitas = D.ingressos.filter(i => i.tipo !== 'jogo' && !ehShow(i) && nossos(i)).length;
     const paises = new Set(reais.map(e => e.pais || 'BR'));
-    topo('Estádios', reais.length ? `${plural(reais.length, 'estádio', 'estádios')} em ${plural(paises.size, 'país', 'países')}, com ${juntar([jogos ? plural(jogos, 'jogo', 'jogos') : '', visitas ? plural(visitas, 'tour ou visita', 'tours e visitas') : ''].filter(Boolean))}.` : 'Nenhum estádio ainda.');
+    topo('Estádios', reais.length ? `${plural(reais.length, 'estádio', 'estádios')} em ${plural(paises.size, 'país', 'países')}, com ${juntar([jogos ? plural(jogos, 'jogo', 'jogos') : '', shows ? plural(shows, 'show', 'shows') : '', visitas ? plural(visitas, 'tour ou visita', 'tours e visitas') : ''].filter(Boolean))}.` : 'Nenhum estádio ainda.');
     let filtro = 'todos';
     const grupos = [...new Set(lista.map(grupo))].sort();
     if (grupos.length > 1) $('filtros').appendChild(abas('Filtrar por país', [['todos', 'Todos', lista.length]].concat(grupos.map(g => [g, g, lista.filter(e => grupo(e) === g).length])), filtro, v => { filtro = v; desenhar(); }));

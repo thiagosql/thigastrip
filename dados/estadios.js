@@ -19,7 +19,7 @@ THIGAS_DADOS.estadios = [
     "times": "River Plate",
     "cores": ["#e1001a", "#fffaf1"],
     "foto": "",
-    "texto": "Museu e tour completo pelo estádio do River, em Núñez."
+    "texto": "Museu e tour completo pelo estádio em 11 de fevereiro de 2026. Três dias depois, o show do Bad Bunny."
   },
   {
     "id": "diego-armando-maradona",
@@ -300,6 +300,24 @@ THIGAS_DADOS.estadios = [
     "times": "América-MG",
     "cores": ["#0b7a3b", "#fffaf1"],
     "texto": "América 1 x 1 Avaí, valendo a liderança da Série B de 2024.",
+    "foto": ""
+  },
+  {
+    "id": "arena-mrv",
+    "desenho": "fotos/estadios/arena-mrv.svg",
+    "nome": "Arena MRV",
+    "nomeOficial": "",
+    "cidade": "Belo Horizonte",
+    "uf": "MG",
+    "pais": "BR",
+    "ibge": 3106200,
+    "lat": -19.93003,
+    "lon": -44.01388,
+    "capacidade": 46000,
+    "inauguracao": 2023,
+    "times": "Atlético-MG",
+    "cores": ["#1a1a1a", "#fffaf1"],
+    "texto": "O primeiro jogo oficial do estádio, Atlético 2 x 0 Santos, em 27 de agosto de 2023, e a virada sobre o Cruzeiro nas quartas da Copa do Brasil de 2026.",
     "foto": ""
   },
   {
