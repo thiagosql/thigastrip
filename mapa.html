@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapa · Thigas Trip</title>
+  <link rel="stylesheet" href="assets/css/site.css?v=2026-12-22a">
+</head>
+<body class="pagina-mapa">
+  <header class="topo" id="topo"></header>
+  <main>
+  <section class="paisagem" id="paisagem">
+    <div class="paisagem-texto"><h1>Por onde andei</h1><p>Cada município onde estive fica pintado de verde. Clique num estado para aproximar.</p></div>
+  </section>
+  <div class="folha mp-folha">
+    <section class="mp" aria-label="Mapa dos lugares visitados">
+      <div class="mp-barra">
+        <div class="mp-vistas" role="group" aria-label="Escolher mapa">
+          <button type="button" data-vista="brasil" aria-pressed="true">Brasil</button>
+          <button type="button" data-vista="mundo" aria-pressed="false">Mundo</button>
+        </div>
+        <div class="busca mp-busca">
+          <label class="sr-only" for="busca">Buscar cidade, estado ou país</label>
+          <input id="busca" type="search" placeholder="Buscar cidade, estado ou país" autocomplete="off">
+          <ul id="busca-resultados" role="listbox"></ul>
+        </div>
+      </div>
+      <div class="mp-cabeca">
+        <div class="mp-nome">
+          <div class="trilha" id="trilha"></div>
+          <h2 id="mp-titulo">Brasil</h2>
+        </div>
+        <div class="mp-numeros" id="numeros"></div>
+      </div>
+      <div class="atlas-mapa mp-mapa" id="mapa">
+        <div class="atlas-zoom">
+          <button type="button" data-zoom="in" aria-label="Aproximar">+</button>
+          <button type="button" data-zoom="out" aria-label="Afastar">−</button>
+          <button type="button" data-zoom="reset" aria-label="Enquadrar de novo">
+            <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="mp-legenda" id="legenda">
+        <span class="item"><i class="cor" style="background:var(--verde-escuro)"></i>Morei</span>
+        <span class="item"><i class="cor" style="background:var(--verde)"></i>Visitei</span>
+        <span class="item"><i class="cor" style="background:var(--verde-claro)"></i>Passei</span>
+        <span class="item"><i class="cor" style="background:repeating-linear-gradient(45deg,#e5a232 0 2px,#fbe7bf 2px 5px)"></i>Quero conhecer</span>
+        <span class="sep" aria-hidden="true"></span>
+        <button type="button" class="camada" data-camada="pontos" aria-pressed="true"><i class="simb ponto"></i>Pontos turísticos</button>
+        <button type="button" class="camada" data-camada="estadios" aria-pressed="true"><i class="simb estadio"></i>Estádios</button>
+        <button type="button" class="camada" data-camada="cidades" aria-pressed="true"><i class="simb cidade"></i>Cidades no exterior</button>
+      </div>
+    </section>
+    <section class="mp-detalhe" id="detalhe" aria-live="polite"></section>
+  </div>
+  </main>
+  <footer class="rodape" id="rodape"></footer>
+
+  <script src="dados/site.js?v=2026-12-22a"></script>
+  <script src="dados/lugares.js?v=2026-12-22a"></script>
+  <script src="dados/estadios.js?v=2026-12-22a"></script>
+  <script src="dados/pontos.js?v=2026-12-22a"></script>
+  <script src="dados/ingressos.js?v=2026-12-22a"></script>
+  <script src="dados/desejos.js?v=2026-12-22a"></script>
+  <script src="assets/lib/d3.min.js?v=2026-12-22a"></script>
+  <script src="assets/lib/topojson-client.min.js?v=2026-12-22a"></script>
+  <script src="assets/js/base.js?v=2026-12-22a"></script>
+  <script src="assets/js/atlas.js?v=2026-12-22a"></script>
+  <script src="geo/mundo.js?v=2026-12-22a"></script>
+  <script src="geo/brasil.js?v=2026-12-22a"></script>
+  <script src="assets/js/detalhes.js?v=2026-12-22a"></script>
+  <script src="assets/js/mapa.js?v=2026-12-22a"></script>
+</body>
+</html>

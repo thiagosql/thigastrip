@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel de edição · Thigas Trip</title>
+  <link rel="stylesheet" href="assets/css/site.css?v=2026-12-22a">
+  <link rel="stylesheet" href="assets/css/painel.css?v=2026-12-22a">
+</head>
+<body class="pagina-painel">
+  <header class="topo" id="topo"></header>
+
+  <div class="painel-barra">
+    <div class="painel-pasta" id="pasta"></div>
+    <div class="painel-acoes">
+      <span id="pendentes" class="pendentes"></span>
+      <button type="button" id="btn-exemplos" class="botao">Apagar exemplos</button>
+      <button type="button" id="btn-salvar" class="botao primario" disabled>Salvar no site</button>
+    </div>
+  </div>
+
+  <nav class="painel-abas" role="tablist" aria-label="O que editar">
+    <button type="button" role="tab" data-aba="lugares" aria-selected="true">Mapa e lugares</button>
+    <button type="button" role="tab" data-aba="estadios" aria-selected="false">Estádios</button>
+    <button type="button" role="tab" data-aba="pontos" aria-selected="false">Pontos turísticos</button>
+    <button type="button" role="tab" data-aba="ingressos" aria-selected="false">Eventos</button>
+    <button type="button" role="tab" data-aba="viagens" aria-selected="false">Viagens</button>
+    <button type="button" role="tab" data-aba="desejos" aria-selected="false">Lista de desejos</button>
+    <button type="button" role="tab" data-aba="site" aria-selected="false">Textos do site</button>
+  </nav>
+
+  <main class="painel">
+    <section class="aba aba-lugares" id="aba-lugares">
+      <div class="atlas-mapa" id="mapa-edicao">
+        <div class="atlas-zoom">
+          <button type="button" data-zoom="in" aria-label="Aproximar">+</button>
+          <button type="button" data-zoom="out" aria-label="Afastar">−</button>
+          <button type="button" data-zoom="reset" aria-label="Enquadrar de novo">
+            <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </button>
+        </div>
+        <div class="atlas-legenda">
+          <div class="itens">
+            <span class="item"><i style="background:var(--verde-escuro)"></i>Morei</span>
+            <span class="item"><i style="background:var(--verde)"></i>Visitei</span>
+            <span class="item"><i style="background:var(--verde-claro)"></i>Passei</span>
+            <span class="item"><i style="background:repeating-linear-gradient(45deg,#f2b632 0 2px,#fdf1cc 2px 5px)"></i>Quero conhecer</span>
+          </div>
+        </div>
+      </div>
+      <aside class="lugares-lateral" id="lugares-lateral"></aside>
+    </section>
+
+    <section class="aba aba-colecao" id="aba-colecao" hidden>
+      <div class="col-lista">
+        <div class="col-topo">
+          <input type="search" id="col-filtro" placeholder="Filtrar" aria-label="Filtrar a lista">
+          <button type="button" class="botao primario" id="col-novo">Novo</button>
+        </div>
+        <ul id="col-itens"></ul>
+      </div>
+      <div class="col-form" id="col-form"></div>
+    </section>
+
+    <section class="aba aba-site" id="aba-site" hidden>
+      <form class="col-form" id="site-form" style="max-width:760px"></form>
+    </section>
+  </main>
+
+  <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+  <script src="dados/site.js?v=2026-12-22a"></script>
+  <script src="dados/lugares.js?v=2026-12-22a"></script>
+  <script src="dados/estadios.js?v=2026-12-22a"></script>
+  <script src="dados/pontos.js?v=2026-12-22a"></script>
+  <script src="dados/ingressos.js?v=2026-12-22a"></script>
+  <script src="dados/viagens.js?v=2026-12-22a"></script>
+  <script src="dados/desejos.js?v=2026-12-22a"></script>
+  <script src="assets/lib/d3.min.js?v=2026-12-22a"></script>
+  <script src="assets/lib/topojson-client.min.js?v=2026-12-22a"></script>
+  <script src="assets/js/base.js?v=2026-12-22a"></script>
+  <script src="assets/js/atlas.js?v=2026-12-22a"></script>
+  <script src="geo/mundo.js?v=2026-12-22a"></script>
+  <script src="geo/brasil.js?v=2026-12-22a"></script>
+  <script src="assets/js/painel.js?v=2026-12-22a"></script>
+</body>
+</html>
