@@ -155,7 +155,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "pesca-no-rio-amazonas",
-    "nome": "Pescar piranhas",
+    "nome": "Pescar Piranhas",
     "cidade": "Manaus",
     "uf": "AM",
     "pais": "BR",
@@ -185,7 +185,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "nado-com-botos",
-    "nome": "Ver os botos-cor-de-rosa",
+    "nome": "Ver os Botos-cor-de-rosa",
     "cidade": "Manaus",
     "uf": "AM",
     "pais": "BR",
@@ -645,8 +645,8 @@ THIGAS_DADOS.pontos = [
     "pais": "BR",
     "ibge": 2927408,
     "categoria": "cidade",
-    "status": "falta",
-    "data": "",
+    "status": "fui",
+    "data": "2024",
     "silhueta": "fotos/pontos/silhuetas/mercado-modelo.svg",
     "foto": "",
     "texto": "O prédio do Mercado Modelo com as arcadas, a baiana na porta e as bancas de artesanato com berimbaus, fitas e redes."
@@ -1039,7 +1039,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "por-do-sol-praia-do-jacare",
-    "nome": "Pôr do sol com Bolero no Jacaré",
+    "nome": "Pôr do Sol com Bolero no Jacaré",
     "cidade": "Cabedelo",
     "uf": "PB",
     "pais": "BR",
@@ -1223,7 +1223,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "porto-de-galinhas",
-    "nome": "Piscinas naturais de Porto de Galinhas",
+    "nome": "Piscinas Naturais de Porto de Galinhas",
     "cidade": "Ipojuca",
     "uf": "PE",
     "pais": "BR",
@@ -1325,7 +1325,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "buggy-em-genipabu",
-    "nome": "Andar de buggy em Genipabu",
+    "nome": "Andar de Buggy em Genipabu",
     "cidade": "Extremoz",
     "uf": "RN",
     "pais": "BR",
@@ -1357,14 +1357,14 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "ver-golfinhos-em-pipa",
-    "nome": "Ver golfinhos em Pipa",
+    "nome": "Ver Golfinhos em Pipa",
     "cidade": "Tibau do Sul",
     "uf": "RN",
     "pais": "BR",
     "ibge": 2414209,
     "categoria": "natureza",
-    "status": "falta",
-    "data": "",
+    "status": "fui",
+    "data": "2017",
     "silhueta": "fotos/pontos/silhuetas/ver-golfinhos-em-pipa.svg",
     "foto": "",
     "texto": "O golfinho chegando pertinho de quem está com água pela cintura na Baía dos Golfinhos, ao pé da falésia avermelhada de Pipa."
@@ -1387,14 +1387,14 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "maior-cajueiro-do-mundo",
-    "nome": "Maior cajueiro do mundo",
+    "nome": "Maior Cajueiro do Mundo",
     "cidade": "Parnamirim",
     "uf": "RN",
     "pais": "BR",
     "ibge": 2403251,
     "categoria": "natureza",
-    "status": "falta",
-    "data": "",
+    "status": "fui",
+    "data": "2017",
     "silhueta": "fotos/pontos/silhuetas/maior-cajueiro-do-mundo.svg",
     "foto": "",
     "texto": "Dentro da copa do cajueiro de Pirangi, que virou uma floresta sozinho, com os galhos tocando o chão, os cajus e a passarela."
@@ -1415,7 +1415,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "canion-do-xingo",
-    "nome": "Passeio de catamarã no Cânion de Xingó",
+    "nome": "Passeio de Catamarã no Cânion de Xingó",
     "cidade": "Canindé de São Francisco",
     "uf": "SE",
     "pais": "BR",
@@ -1492,7 +1492,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "catedral-de-brasilia",
-    "nome": "Catedral de Brasília",
+    "nome": "Catedral Metropolitana",
     "cidade": "Brasília",
     "uf": "DF",
     "pais": "BR",
@@ -1578,7 +1578,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "caldas-novas",
-    "nome": "Águas termais de Caldas Novas",
+    "nome": "Águas Termais de Caldas Novas",
     "cidade": "Caldas Novas",
     "uf": "GO",
     "pais": "BR",
@@ -1600,8 +1600,8 @@ THIGAS_DADOS.pontos = [
     "pais": "BR",
     "ibge": 5218789,
     "categoria": "parque",
-    "status": "falta",
-    "data": "",
+    "status": "fui",
+    "data": "2024",
     "silhueta": "fotos/pontos/silhuetas/hot-park-em-rio-quente.svg",
     "foto": "",
     "texto": "A praia de ondas de água quente com a torre de toboáguas coloridos e o vapor subindo no ar fresco da manhã."
@@ -2180,7 +2180,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "maracana",
-    "nome": "Ver um jogo no Maracanã",
+    "nome": "Ver um Jogo no Maracanã",
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "pais": "BR",
@@ -2189,7 +2189,7 @@ THIGAS_DADOS.pontos = [
     "lon": -43.2302,
     "categoria": "esporte",
     "status": "fui",
-    "data": "2022",
+    "data": "2025",
     "silhueta": "fotos/pontos/silhuetas/maracana.svg",
     "foto": "",
     "ingresso": "maracana-tour-2022",
@@ -2197,7 +2197,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "desfile-das-escolas-de-samba",
-    "nome": "Ver o desfile na Sapucaí",
+    "nome": "Desfile das Escolas de Samba na Sapucaí",
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "pais": "BR",
@@ -2339,7 +2339,8 @@ THIGAS_DADOS.pontos = [
     "data": "2022",
     "silhueta": "fotos/pontos/silhuetas/museu-do-amanha.svg",
     "foto": "",
-    "texto": "O prédio branco comprido de Calatrava, com a cobertura em balanço afinando em ponta e as aletas no teto, refletido no espelho d'água."
+    "texto": "O prédio branco comprido de Calatrava, com a cobertura em balanço afinando em ponta e as aletas no teto, refletido no espelho d'água.",
+    "naAba": false
   },
   {
     "id": "paraty",
@@ -2742,14 +2743,14 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "rua-coberta-de-gramado",
-    "nome": "Rua Coberta de Gramado",
+    "nome": "Rua Coberta",
     "cidade": "Gramado",
     "uf": "RS",
     "pais": "BR",
     "ibge": 4309100,
     "categoria": "cidade",
-    "status": "falta",
-    "data": "",
+    "status": "fui",
+    "data": "2024",
     "silhueta": "fotos/pontos/silhuetas/rua-coberta-de-gramado.svg",
     "foto": "",
     "texto": "A rua de pedra coberta de vidro, com as casas em estilo alpino de enxaimel, as mesinhas dos cafés e os vasos de hortênsias."
@@ -2770,7 +2771,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "gramado",
-    "nome": "Lago Negro em Gramado",
+    "nome": "Lago Negro",
     "cidade": "Gramado",
     "uf": "RS",
     "pais": "BR",
@@ -2800,7 +2801,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "catedral-de-pedra",
-    "nome": "Catedral de Pedra em Canela",
+    "nome": "Catedral de Pedra",
     "cidade": "Canela",
     "uf": "RS",
     "pais": "BR",
@@ -3089,7 +3090,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "show-de-tango",
-    "nome": "Ir a um Show de Tango",
+    "nome": "Show de Tango",
     "cidade": "Buenos Aires",
     "pais": "AR",
     "lat": -34.6016,
@@ -3982,7 +3983,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "la-mano-punta-del-este",
-    "nome": "La Mano em Punta del Este",
+    "nome": "La Mano",
     "cidade": "Punta del Este",
     "pais": "UY",
     "lat": -34.9583,
@@ -4509,7 +4510,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "piscinas-naturais-de-semuc-champey",
-    "nome": "Piscinas naturais de Semuc Champey",
+    "nome": "Piscinas Naturais de Semuc Champey",
     "cidade": "Lanquín",
     "pais": "GT",
     "categoria": "natureza",
@@ -4583,7 +4584,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "aguas-termais-luna-jaguar",
-    "nome": "Águas termais Luna Jaguar",
+    "nome": "Águas Termais Luna Jaguar",
     "cidade": "Copán Ruinas",
     "pais": "HN",
     "categoria": "natureza",
@@ -11649,7 +11650,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "ver-os-botos-tucuxi",
-    "nome": "Ver os botos tucuxi",
+    "nome": "Ver os Botos Tucuxi",
     "cidade": "Santarém",
     "uf": "PA",
     "pais": "BR",
@@ -11711,7 +11712,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "buggy-em-cumbuco",
-    "nome": "Passeio de buggy pelas dunas de Cumbuco",
+    "nome": "Passeio de Buggy pelas Dunas de Cumbuco",
     "cidade": "Caucaia",
     "uf": "CE",
     "pais": "BR",
@@ -11727,7 +11728,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "picaozinho",
-    "nome": "Piscinas Naturais de Seixas",
+    "nome": "Piscinas Naturais do Seixas",
     "cidade": "João Pessoa",
     "uf": "PB",
     "pais": "BR",
@@ -11771,7 +11772,8 @@ THIGAS_DADOS.pontos = [
     "data": "2025",
     "silhueta": "fotos/pontos/silhuetas/farol-do-cabo-branco.svg",
     "foto": "",
-    "texto": "Farol triangular perto da Ponta do Seixas, o ponto mais a leste das Américas."
+    "texto": "Farol triangular perto da Ponta do Seixas, o ponto mais a leste das Américas.",
+    "naAba": false
   },
   {
     "id": "ponta-negra",
@@ -12463,7 +12465,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "termas-de-polques",
-    "nome": "Águas termais de Polques",
+    "nome": "Águas Termais de Polques",
     "cidade": "Reserva Eduardo Avaroa",
     "pais": "BO",
     "lat": -22.5333,
