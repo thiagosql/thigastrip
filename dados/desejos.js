@@ -7,19 +7,4 @@
    imagem: um print do vídeo, em fotos/desejos (o YouTube mostra a capa sozinho).
    feito: "sim" quando já tiver feito. salvoEm: quando guardei. */
 window.THIGAS_DADOS = window.THIGAS_DADOS || {};
-THIGAS_DADOS.desejos = [
-  {
-    "id": "rick-astley-never-gonna-give-you-up-offi-xnsx",
-    "titulo": "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)",
-    "link": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-    "fonte": "youtube",
-    "tipo": "ver",
-    "pais": "PE",
-    "cidade": "Cusco",
-    "lat": -13.523,
-    "lon": -71.967,
-    "autor": "Rick Astley",
-    "salvoEm": "2026-12-24",
-    "origem": "telegram"
-  }
-];
+THIGAS_DADOS.desejos = [];
