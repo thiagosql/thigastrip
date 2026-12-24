@@ -1,0 +1,42 @@
+name: Publicar o site
+
+# Publica o site no GitHub Pages a cada mudança na main (envio pelo site do GitHub, pelo painel
+# ou pelo bot do Telegram). Em Settings > Pages, a origem ("Source") precisa ser "GitHub Actions".
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: pages
+      cancel-in-progress: true
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url }}
+    steps:
+      - name: Baixar o site
+        uses: actions/checkout@v6
+        with:
+          ref: main # quando o bot chama, pega o commit que ele acabou de salvar
+
+      - name: Preparar o GitHub Pages
+        uses: actions/configure-pages@v6
+
+      - name: Empacotar os arquivos
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+
+      - name: Publicar
+        id: publicar
+        uses: actions/deploy-pages@v5

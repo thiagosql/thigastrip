@@ -7,6 +7,7 @@
 
   const $ = id => document.getElementById(id);
   const esc = T.esc;
+  let vistaAtual = 'mundo';
   const atlas = new T.Atlas($('mapa'), { aoMudar: mostrar });
   window.atlas = atlas;
 
@@ -32,7 +33,22 @@
     b.setAttribute('aria-pressed', liga);
     atlas.o.camadas[b.dataset.camada] = liga;
     atlas.atualizar();
+    textoRotas(vistaAtual);
   }));
+
+  // ---------- rotas: quilômetros em linha reta, indo e voltando de BH ----------
+  function textoRotas(vista) {
+    const el = $('rotas-info');
+    if (!el) return;
+    if (!atlas.o.camadas.rotas || !T.contas) { el.textContent = ''; return; }
+    const todas = atlas.ultimasRotas || [];
+    const daqui = todas.filter(d => d.tipo === (vista === 'brasil' ? 'br' : 'mundo'));
+    const tudo = T.contas.resumoRotas(todas), r = T.contas.resumoRotas(daqui);
+    if (!todas.length) { el.textContent = ''; return; }
+    const longe = r.maisLonge ? ` A mais longe é ${r.maisLonge.nome}, a ${T.contas.fmtKm(r.maisLonge.km)} km.` : '';
+    el.innerHTML = `${vista === 'brasil' ? `No Brasil, ${plural(r.destinos, 'cidade', 'cidades')}` : `No exterior, ${plural(r.destinos, 'destino', 'destinos')}`}: ${T.contas.fmtKm(r.kmTotal)} km indo e voltando.${longe}
+      Somando tudo, ${T.contas.fmtKm(tudo.kmTotal)} km em linha reta, ou <b>${T.contas.fmtVoltas(tudo.voltas)} ${tudo.voltas >= 2 || tudo.voltas < 1 ? 'voltas' : 'volta'} na Terra</b>.`;
+  }
 
   // ---------- o que existe em cada lugar ----------
   const pontosFui = D.pontos.filter(fui);
@@ -96,6 +112,8 @@
     const vista = st.vista === 'indo' ? 'brasil' : st.vista;
     document.querySelectorAll('[data-vista]').forEach(b => b.setAttribute('aria-pressed', b.dataset.vista === vista));
     document.querySelector('.camada[data-camada="cidades"]').hidden = vista !== 'mundo';
+    vistaAtual = vista;
+    textoRotas(vista);
     const trilha = [];
     let titulo, det = '';
 

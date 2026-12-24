@@ -26,6 +26,60 @@
   }
   const mostrarFiltros = () => { $('filtros').hidden = !$('filtros').childElementCount; };
 
+  // =================== Na arquibancada (estatísticas de torcedor) ===================
+  // Sai dos ingressos de jogo: placar, título "Time A x Time B" e as linhas "Gol do Time: Jogador" da programação.
+  const virgula = n => String(n).replace('.', ',');
+  function htmlTorcedor(r, opts) {
+    opts = opts || {};
+    if (!r || !r.jogos) return '';
+    const m = r.meu;
+    const abrir = i => `data-abrir="ingresso:${esc(encodeURIComponent(i.id))}"`;
+    const placarDe = j => `${esc(j.casa)} ${j.gc} x ${j.gf} ${esc(j.fora)}`;
+    const nums = [
+      [T.num(r.futebol), r.futebol === 1 ? 'jogo de futebol' : 'jogos de futebol', r.outros ? `e ${plural(r.outros, 'de outro esporte', 'de outros esportes')}` : ''],
+      [T.num(r.gols), r.gols === 1 ? 'gol visto' : 'gols vistos', r.futebol ? `${virgula(r.media.toFixed(1))} por jogo` : ''],
+      [T.num(r.viradas.length), r.viradas.length === 1 ? 'virada' : 'viradas', r.viradas.length ? 'o vencedor esteve perdendo' : ''],
+      [T.num(r.estadios), r.estadios === 1 ? 'estádio' : 'estádios', `em ${plural(r.paises, 'país', 'países')}`]
+    ];
+    let time = '';
+    if (m.jogos) {
+      const frase = m.veredito === 'pé-quente'
+        ? `Pé-quente: em ${plural(m.jogos, 'jogo', 'jogos')}, o ${esc(m.time)} ${m.d ? `perdeu só ${m.d === 1 ? 'uma vez' : m.d + ' vezes'}` : 'nunca perdeu'} com você no estádio.`
+        : m.veredito === 'na média' ? `Na média: o ${esc(m.time)} fez ${pct0(m.aproveitamento)} dos pontos com você no estádio.`
+        : `Pé-frio, por enquanto: o ${esc(m.time)} fez só ${pct0(m.aproveitamento)} dos pontos com você no estádio.`;
+      const gm = r.artilheirosMeu.map(a => `${esc(a.jogador)}${a.gols > 1 ? ` <small>${a.gols}</small>` : ''}`);
+      time = `<div class="arq-time">
+        <p class="arq-rot">${esc(m.time)} com você no estádio</p>
+        <div class="arq-campanha"><span><b>${m.v}</b>${m.v === 1 ? 'vitória' : 'vitórias'}</span><span><b>${m.e}</b>${m.e === 1 ? 'empate' : 'empates'}</span><span><b>${m.d}</b>${m.d === 1 ? 'derrota' : 'derrotas'}</span><span><b>${pct0(m.aproveitamento)}</b>dos pontos</span></div>
+        <p class="arq-veredito">${frase}</p>
+        <ul class="arq-jogos">${m.lista.slice().sort((a, b) => String(b.j.i.data).localeCompare(String(a.j.i.data))).map(x => `<li><button type="button" ${abrir(x.j.i)}><span class="arq-res arq-${x.res}" aria-label="${{ V: 'Vitória', E: 'Empate', D: 'Derrota' }[x.res]}">${x.res}</span><span><b>${placarDe(x.j)}</b><small>${esc(T.quandoMao(x.j.i.data))}, ${esc(x.j.i.competicao || '')}</small></span></button></li>`).join('')}</ul>
+        ${gm.length ? `<p class="arq-gols-meu"><span>Gols do ${esc(m.time)} que eu vi:</span> ${gm.join(', ')}</p>` : ''}
+      </div>`;
+    }
+    const top = r.artilheiros.slice(0, opts.compacto ? 5 : 8);
+    const art = top.length ? `<div class="arq-artilheiros">
+        <p class="arq-rot">Quem eu vi marcar</p>
+        <ol>${top.map(a => `<li><span class="arq-gols">${a.gols}</span><span><b>${esc(a.jogador)}</b><small>${esc(a.time)}</small></span></li>`).join('')}</ol>
+        ${r.artilheiros.length > top.length ? `<p class="arq-nota">E mais ${plural(r.artilheiros.length - top.length, 'jogador', 'jogadores')} com um gol.</p>` : ''}
+      </div>` : '';
+    const notas = [
+      r.placarComum && ['Placar mais comum', r.placarComum.placar, `${r.placarComum.vezes} vezes`],
+      r.maisGols && r.maisGols.gc + r.maisGols.gf > 0 && ['Jogo com mais gols', placarDe(r.maisGols), T.quandoMao(r.maisGols.i.data), r.maisGols.i],
+      r.viradas.length && ['Viradas', r.viradas.map(placarDe).join('; '), ''],
+      r.acrescimos && ['Gols nos acréscimos', T.num(r.acrescimos), ''],
+      r.expulsoes && ['Expulsões vistas', T.num(r.expulsoes), ''],
+      r.semGols && ['Jogos sem gol', T.num(r.semGols), ''],
+      r.times.length > 1 && r.times[0].n > 1 && ['Time que mais vi', r.times[0].nome, plural(r.times[0].n, 'jogo', 'jogos')]
+    ].filter(Boolean);
+    return `<section class="pp-pagina arquibancada">
+      <header class="pp-cab"><h2>${opts.titulo || 'Na arquibancada'}</h2><p>${opts.texto || `Contas feitas com ${plural(r.jogos, 'jogo guardado', 'jogos guardados')} nos ingressos.`}</p></header>
+      <div class="numeros-linha arq-numeros">${nums.map(([n, rot, sub]) => `<div><b>${n}</b><span>${rot}${sub ? `<small>${sub}</small>` : ''}</span></div>`).join('')}</div>
+      <div class="arq-grade">${time}${art}</div>
+      ${notas.length ? `<dl class="recordes arq-notas">${notas.map(([t, v1, v2, ing]) => `<div><dt>${esc(t)}</dt><dd>${ing ? `<button type="button" class="arq-link" ${abrir(ing)}>${v1}</button>` : `<b>${v1}</b>`}${v2 ? `<span>${esc(v2)}</span>` : ''}</dd></div>`).join('')}</dl>` : ''}
+    </section>`;
+  }
+  const pct0 = x => Math.round(x * 100) + '%';
+
   // =================== Estádios ===================
   function paginaEstadios() {
     const lista = D.estadios.slice().sort((a, b) => (!!a.exemplo - !!b.exemplo) || String(T.ultimaVisita(b.id)).localeCompare(String(T.ultimaVisita(a.id))) || a.nome.localeCompare(b.nome, 'pt'));
@@ -44,7 +98,8 @@
     mostrarFiltros();
     function desenhar() {
       if (!lista.length) { $('conteudo').innerHTML = vazio('Nenhum estádio ainda.', 'Os estádios cadastrados aparecem aqui.'); return; }
-      $('conteudo').innerHTML = `<div class="cartoes g3">${lista.filter(e => filtro === 'todos' || grupo(e) === filtro).map(T.cartaoEstadio).join('')}</div>`;
+      const torcedor = T.contas && filtro === 'todos' ? htmlTorcedor(T.contas.torcedor()) : '';
+      $('conteudo').innerHTML = `<div class="cartoes g3">${lista.filter(e => filtro === 'todos' || grupo(e) === filtro).map(T.cartaoEstadio).join('')}</div>${torcedor}`;
     }
     desenhar();
     T.abrirPeloEndereco('estadio');
@@ -285,6 +340,7 @@
     ].filter(Boolean);
 
     topo('Passaporte', `${plural(paises.length + 1, 'país', 'países')} e ${plural(ufs.length, 'estado', 'estados')} do Brasil carimbados. Clique num carimbo para ver o lugar no mapa.`);
+    $('cabecalho').insertAdjacentHTML('beforeend', '<p class="topo-link"><a href="retrospectiva.html">Ver a retrospectiva de cada ano</a></p>');
     mostrarFiltros();
     if (!paises.length && !ufs.length) { $('conteudo').innerHTML = vazio('Nenhum carimbo ainda.', 'Marque lugares no painel, guarde ingressos ou marque pontos turísticos como Já fui.'); return; }
 
@@ -340,6 +396,113 @@
   }
 
 
+  // =================== Retrospectiva ===================
+  // O que aconteceu em cada ano: números, primeiras vezes, o mapa do ano, mês a mês e destaques.
+  const MESES = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
+  const NOME_TIPO = { jogo: 'Jogo', show: 'Show', museu: 'Museu', parque: 'Parque', teatro: 'Teatro', festival: 'Festival', passeio: 'Tour', outro: 'Evento' };
+  const reais = l => (l || []).filter(x => !x.exemplo);
+
+  function mapaDoAno(r) {
+    const G = window.THIGAS_GEO;
+    if (!G || !G.mundo || !window.d3 || !window.topojson) return '';
+    const C = T.contas, W = 1000, H = 520;
+    const casa = [C.CASA.lon, C.CASA.lat];
+    const pts = [casa, [casa[0] - 9, casa[1] - 7], [casa[0] + 9, casa[1] + 7], ...r.cidades.map(d => [d.lon, d.lat])];
+    const paises = topojson.feature(G.mundo, G.mundo.objects.countries).features.filter(f => f.id !== 'AQ');
+    const doAno = new Set(r.paises);
+    const proj = d3.geoMercator().fitExtent([[50, 40], [W - 50, H - 40]], { type: 'MultiPoint', coordinates: pts });
+    const path = d3.geoPath(proj);
+    // rótulos: dos mais longes para os mais perto, pulando os que encostariam em outro ou em BH
+    // rótulos: primeiro os lugares com mais registros; tenta à direita do ponto e, se encostar em outro, à esquerda
+    const largura = t => t.length * 7 + 6;
+    const pc = proj(casa), caixas = [[pc[0] - 10, pc[1] - 10, pc[0] + 34, pc[1] + 24]];
+    const bate = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
+    const rotulos = [];
+    r.cidades.slice().sort((a, b) => (b.n || 0) - (a.n || 0) || b.km - a.km).forEach(d => {
+      if (rotulos.length >= 10) return;
+      const p = proj([d.lon, d.lat]), w = largura(d.nome);
+      const opcoes = [[p[0] + 8, p[1] - 9, p[0] + 8 + w, p[1] + 7, 'start', p[0] + 8], [p[0] - 8 - w, p[1] - 9, p[0] - 8, p[1] + 7, 'end', p[0] - 8]];
+      const ok = opcoes.find(o => o[0] > 4 && o[2] < W - 4 && caixas.every(c => !bate(o, c)));
+      if (ok) { caixas.push(ok); rotulos.push({ d, x: ok[5], y: p[1] + 4, ancora: ok[4] }); }
+    });
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Mapa de ${r.ano}: ${plural(r.cidades.length, 'cidade', 'cidades')} ligadas a Belo Horizonte">
+      <rect width="${W}" height="${H}" class="ra-mar"/>
+      ${paises.map(f => `<path d="${path(f) || ''}" class="ra-pais${doAno.has(f.id) ? ' ano' : ''}"/>`).join('')}
+      ${r.cidades.map(d => `<path d="${path({ type: 'LineString', coordinates: [casa, [d.lon, d.lat]] }) || ''}" class="ra-rota"/>`).join('')}
+      ${r.cidades.map(d => { const p = proj([d.lon, d.lat]); return `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="4" class="ra-cidade"/>`; }).join('')}
+      ${rotulos.map(o => `<text x="${o.x.toFixed(1)}" y="${o.y.toFixed(1)}" text-anchor="${o.ancora}" class="ra-rotulo">${esc(o.d.nome)}</text>`).join('')}
+      ${(() => { const p = proj(casa); return `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="7" class="ra-casa"/><text x="${(p[0] + 11).toFixed(1)}" y="${(p[1] + 18).toFixed(1)}" class="ra-rotulo casa">BH</text>`; })()}
+    </svg>`;
+  }
+
+  function paginaRetrospectiva() {
+    topo('Retrospectiva', 'O que vivi em cada ano, mês a mês. Tudo sai das datas guardadas nos ingressos, nos pontos e nas cidades.');
+    const C = T.contas;
+    const anos = C.anos();
+    if (!anos.length) { $('conteudo').innerHTML = vazio('Nada com data ainda.', 'Ingressos e pontos com data aparecem aqui, separados por ano.'); mostrarFiltros(); return; }
+    const pedido = +String(location.hash).replace('#', '');
+    let ano = anos.includes(pedido) ? pedido : anos[0];
+    let destinos = [];
+    const contagem = a => C.itensComData().filter(x => x.ano === a && (x.tipo === 'ingresso' || x.tipo === 'ponto')).length;
+    $('filtros').appendChild(abas('Escolha o ano', anos.map(a => [String(a), String(a), contagem(a)]), String(ano), v => { ano = +v; history.replaceState(null, '', '#' + v); desenhar(); }));
+    mostrarFiltros();
+
+    function itemHTML(x) {
+      const o = x.o, p = T.partesData(x.data);
+      const dia = p && p.dia ? `<span class="ra-dia">${p.dia}</span>` : '<span class="ra-dia" aria-hidden="true"></span>';
+      if (x.tipo === 'ingresso') return `<li><button type="button" data-abrir="ingresso:${esc(encodeURIComponent(o.id))}">${dia}<span><b>${esc(o.titulo)}${o.placar ? ` <em>${esc(o.placar)}</em>` : ''}</b><small>${esc(NOME_TIPO[o.tipo] || 'Evento')}, ${esc(T.localEvento(o))}</small></span></button></li>`;
+      return `<li><button type="button" data-abrir="ponto:${esc(encodeURIComponent(o.id))}">${dia}<span><b>${esc(o.nome)}</b><small>${esc(T.lugarTexto(o))}</small></span></button></li>`;
+    }
+
+    function desenhar() {
+      const r = C.ano(ano, destinos);
+      const ant = anos.includes(ano - 1) ? C.ano(ano - 1, destinos) : null;
+      const totalAno = r.ingressos.length + r.pontos.length;
+      const flag = a2 => `<img src="${esc(T.arq(`assets/bandeiras/paises/${a2.toLowerCase()}.svg`))}" alt="">`;
+      const flagUF = uf => `<img src="${esc(T.arq(`assets/bandeiras/estados/${uf.toLowerCase()}.svg`))}" alt="">`;
+      const nums = [
+        [r.paises.length, r.paises.length === 1 ? 'país' : 'países', r.paisesNovos.length ? `${r.paisesNovos.length} pela primeira vez` : ''],
+        [r.ufs.length, r.ufs.length === 1 ? 'estado do Brasil' : 'estados do Brasil', r.ufsNovos.length ? `${r.ufsNovos.length} pela primeira vez` : ''],
+        destinos.length && [r.cidades.length, r.cidades.length === 1 ? 'destino' : 'destinos', r.cidadesNovas.length ? `${r.cidadesNovas.length} pela primeira vez` : ''],
+        r.pontos.length && [r.pontos.length, r.pontos.length === 1 ? 'lugar visitado' : 'lugares visitados', ''],
+        r.jogos.length && [r.jogos.length, r.jogos.length === 1 ? 'jogo' : 'jogos', ''],
+        r.shows.length && [r.shows.length, r.shows.length === 1 ? 'show ou festival' : 'shows e festivais', ''],
+        r.passeios.length && [r.passeios.length, r.passeios.length === 1 ? 'tour, museu ou passeio' : 'tours, museus e passeios', ''],
+        r.rotas.kmTotal && [`${C.fmtKm(r.rotas.kmTotal)} km`, 'em linha reta, indo e voltando de BH', r.rotas.voltas >= 1 ? `${C.fmtVoltas(r.rotas.voltas)} ${r.rotas.voltas >= 2 ? 'voltas' : 'volta'} na Terra` : `${Math.round(r.rotas.voltas * 100)}% de uma volta na Terra`]
+      ].filter(Boolean);
+      const primeiras = [
+        ...r.paisesNovos.filter(a => a !== 'BR').map(a => `<span class="ra-chip">${flag(a)}${esc(T.nomePais(a))}</span>`),
+        ...r.ufsNovos.map(u => `<span class="ra-chip">${flagUF(u)}${esc((T.UF[T.ufPorSigla[u]] || [])[1] || u)}</span>`),
+        ...r.estadiosNovos.map(e => `<button type="button" class="ra-chip" data-abrir="estadio:${esc(encodeURIComponent(e.id))}">${esc(e.nome)}</button>`)
+      ];
+      const meses = r.meses.map((l, i) => l.length ? `<div class="ra-mes"><h3>${MESES[i]}<span>${plural(l.length, 'registro', 'registros')}</span></h3><ul>${l.map(itemHTML).join('')}</ul></div>` : '').join('');
+      const semMes = r.semMes.length ? `<div class="ra-mes ra-sem-mes"><h3>Sem data exata<span>${plural(r.semMes.length, 'registro', 'registros')}</span></h3><ul>${r.semMes.map(itemHTML).join('')}</ul></div>` : '';
+      const mesCheio = r.meses.map((l, i) => [i, l.length]).sort((a, b) => b[1] - a[1])[0];
+      const destaques = [
+        r.rotas.maisLonge && ['Mais longe de casa', `${r.rotas.maisLonge.nome}${r.rotas.maisLonge.pais ? ', ' + T.nomePais(r.rotas.maisLonge.pais) : ', ' + r.rotas.maisLonge.uf}`, `a ${C.fmtKm(r.rotas.maisLonge.km)} km de BH`],
+        mesCheio && mesCheio[1] > 1 && ['Mês mais cheio', MESES[mesCheio[0]], plural(mesCheio[1], 'registro', 'registros')],
+        r.maisCaro && ['Ingresso mais caro', r.maisCaro.titulo, `R$ ${T.num(Math.round(r.emReais(r.maisCaro)))}${r.maisCaro.estimado === 'sim' ? ', estimado' : ''}`, r.maisCaro],
+        r.gasto > 0 && ['Somando os ingressos', `R$ ${T.num(Math.round(r.gasto))}`, 'com os valores guardados, alguns estimados'],
+        ant && ['Comparado com ' + (ano - 1), `${totalAno >= (ant.ingressos.length + ant.pontos.length) ? 'Mais' : 'Menos'} movimentado`, `${plural(totalAno, 'registro', 'registros')} contra ${T.num(ant.ingressos.length + ant.pontos.length)}`]
+      ].filter(Boolean);
+      $('conteudo').innerHTML = `
+        <section class="pp-pagina ra-abre">
+          <header class="pp-cab"><h2>${ano} em números</h2><p>${totalAno ? `${plural(totalAno, 'registro', 'registros')} com data em ${ano}.` : `Nada com data exata em ${ano}.`}</p></header>
+          <div class="numeros-linha ra-numeros">${nums.map(([n, rot, sub]) => `<div><b>${typeof n === 'number' ? T.num(n) : n}</b><span>${rot}${sub ? `<small>${sub}</small>` : ''}</span></div>`).join('')}</div>
+          ${primeiras.length ? `<div class="ra-primeiras"><p class="arq-rot">Primeiras vezes</p><div>${primeiras.join('')}</div></div>` : ''}
+        </section>
+        ${r.cidades.length ? `<section class="pp-pagina ra-mapa-sec"><header class="pp-cab"><h2>O mapa de ${ano}</h2><p>Uma linha de BH até cada lugar onde estive no ano.</p></header><div class="ra-mapa">${mapaDoAno(r)}</div></section>` : ''}
+        ${meses || semMes ? `<section class="pp-pagina"><header class="pp-cab"><h2>Mês a mês</h2><p>Clique num registro para ver os detalhes.</p></header><div class="ra-meses">${meses}${semMes}</div></section>` : ''}
+        ${destaques.length ? `<section class="pp-pagina"><header class="pp-cab"><h2>Destaques</h2><p>Contas feitas com o que está guardado no site.</p></header>
+          <dl class="recordes">${destaques.map(([t, v1, v2, ing]) => `<div><dt>${esc(t)}</dt><dd>${ing ? `<button type="button" class="arq-link" data-abrir="ingresso:${esc(encodeURIComponent(ing.id))}">${esc(v1)}</button>` : `<b>${esc(v1)}</b>`}${v2 ? `<span>${esc(v2)}</span>` : ''}</dd></div>`).join('')}</dl></section>` : ''}
+        ${r.torcedor ? htmlTorcedor(r.torcedor, { titulo: `Na arquibancada em ${ano}`, texto: `${plural(r.jogos.length, 'jogo', 'jogos')} no ano.`, compacto: true }) : ''}`;
+    }
+    desenhar();
+    T.abrirPeloEndereco();
+    // as coordenadas das cidades do Brasil vêm do arquivo grande do mapa; carrega depois e redesenha
+    T.script('geo/brasil.js').then(() => { destinos = C.destinos(); desenhar(); }).catch(() => {});
+  }
+
   // =================== Lista de desejos ===================
   // Achados do TikTok, YouTube, Instagram ou de qualquer site, agrupados por destino (país, ou estado no Brasil).
   // Cada destino junta também os pontos do catálogo que faltam ali e os ingressos já comprados para lá.
@@ -385,6 +548,8 @@
     D.pontos.filter(p => p.status === 'quero' && !p.exemplo).forEach(p => pegar(chaveDestino(p)));
     mapa.forEach(dest => {
       dest.todosPontos = D.pontos.filter(p => !p.exemplo && chaveDestino(p) === dest.id);
+      // aeroportos que o monitor de passagens acompanha para este destino (os mesmos que ele calcula)
+      dest.aeroportos = [...new Set(dest.achados.filter(a => !a.exemplo && a.feito !== 'sim').map(T.aeroportoDe).filter(c => c && c !== 'CNF'))];
       dest.pontos = dest.todosPontos.filter(p => !T.pontoFui(p)).sort((a, b) => (b.status === 'quero') - (a.status === 'quero'));
       dest.ingressos.sort((a, b) => String(a.data).localeCompare(String(b.data)));
       dest.achados.sort((a, b) => (a.feito === 'sim') - (b.feito === 'sim') || String(b.salvoEm || '').localeCompare(String(a.salvoEm || '')));
@@ -432,6 +597,30 @@
       </div></article>`;
   }
 
+  // ---- preço das passagens, vindo do monitor-passagens (historico.json, chave "precos") ----
+  let PRECOS = null, pedidoPrecos = null;
+  function buscarPrecos() {
+    const url = D.site.monitorPassagens;
+    if (!url || !window.fetch) return Promise.resolve(null);
+    return pedidoPrecos || (pedidoPrecos = fetch(url, { cache: 'no-store' }).then(r => r.ok ? r.json() : null)
+      .then(h => { PRECOS = (h && h.precos) || {}; return PRECOS; }).catch(() => null));
+  }
+  const diaMes = iso => { const p = String(iso || '').slice(0, 10).split('-'); return p.length === 3 ? `${p[2]}/${p[1]}` : ''; };
+  function textoVoo(codigos) {
+    if (!PRECOS) return '';
+    const achados = codigos.map(c => [c, PRECOS[c]]).filter(([, p]) => p && p.preco);
+    if (!achados.length) return `<span class="voo-espera">O monitor de passagens começa a acompanhar ${esc(codigos.join(', '))} na próxima rodada.</span>`;
+    return achados.sort((a, b) => a[1].preco - b[1].preco).map(([c, p]) =>
+      `<span class="voo-preco"><b>R$ ${T.num(Math.round(p.preco))}</b> ida e volta de BH para ${esc(c)}${p.ida ? `, ida ${diaMes(p.ida)} e volta ${diaMes(p.volta)}` : ''}${p.verificado ? `. Visto em ${diaMes(p.verificado)}` : ''}${p.confirmado ? '' : ' (preço do calendário)'}.
+        ${p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener">Ver no Google Flights</a>` : ''}</span>`).join('');
+  }
+  function preencherVoos(raiz) {
+    (raiz || document).querySelectorAll('[data-voo]').forEach(el => {
+      const html = textoVoo(el.dataset.voo.split(' '));
+      el.innerHTML = html; el.hidden = !html;
+    });
+  }
+
   function quadroDestino(dest, vis) {
     const resumo = dest.achados.length ? `${plural(dest.achados.length, 'achado', 'achados')}: ${resumoTipos(dest.achados)}` : 'Nada salvo ainda';
     const extra = dest.visitado && !dest.sem ? '. Já estive aqui, quero voltar' : '';
@@ -439,7 +628,8 @@
     return `<section class="destino" id="destino-${esc(dest.id)}">
       <header class="destino-cab">
         ${dest.bandeira ? `<img class="destino-bandeira" src="${esc(T.arq(dest.bandeira))}" alt="">` : '<span class="destino-bandeira vazia"></span>'}
-        <div class="destino-nome"><h2>${esc(dest.nome)}</h2><p>${esc(resumo + extra)}.</p></div>
+        <div class="destino-nome"><h2>${esc(dest.nome)}</h2><p>${esc(resumo + extra)}.</p>
+          ${dest.aeroportos.length ? `<p class="destino-voo" data-voo="${esc(dest.aeroportos.join(' '))}"${PRECOS ? '' : ' hidden'}>${textoVoo(dest.aeroportos)}</p>` : ''}</div>
         <div class="destino-acoes">
           ${dest.sem ? '' : `<button type="button" class="botao cheio" data-abrir="destino:${esc(encodeURIComponent(dest.id))}">Planejar</button>
           <a class="botao" href="${esc(dest.mapa)}">Ver no mapa</a>`}
@@ -509,6 +699,7 @@
         <p class="quando">Lista de desejos</p>
         <h2 class="plano-titulo">${dest.bandeira ? `<img src="${esc(T.arq(dest.bandeira))}" alt="">` : ''}${esc(dest.nome)}</h2>
         <p class="sub">${dest.achados.length ? esc(`${plural(dest.achados.length, 'achado guardado', 'achados guardados')}: ${resumoTipos(dest.achados)}.`) : 'Nenhum achado guardado ainda.'} Tudo o que já está mapeado para quando eu for.</p>
+        ${dest.aeroportos && dest.aeroportos.length && PRECOS ? `<p class="destino-voo" data-voo="${esc(dest.aeroportos.join(' '))}">${textoVoo(dest.aeroportos)}</p>` : ''}
         <div class="det-acoes">
           <button type="button" class="botao cheio" data-copiar-destino="${esc(encodeURIComponent(dest.id))}">Copiar a lista</button>
           ${dest.mapa ? `<a class="botao" href="${esc(dest.mapa)}">Ver no mapa</a>` : ''}
@@ -563,6 +754,7 @@
     }
     desenhar();
     T.abrirPeloEndereco('achado');
+    buscarPrecos().then(() => preencherVoos());
   }
 
 
@@ -582,5 +774,5 @@
       </article>`;
   }
 
-  ({ estadios: paginaEstadios, pontos: paginaPontos, ingressos: paginaIngressos, desejos: paginaDesejos, passaporte: paginaPassaporte, viagens: paginaPassaporte, sobre: paginaSobre })[pagina]();
+  ({ estadios: paginaEstadios, pontos: paginaPontos, ingressos: paginaIngressos, desejos: paginaDesejos, passaporte: paginaPassaporte, viagens: paginaPassaporte, retrospectiva: paginaRetrospectiva, sobre: paginaSobre })[pagina]();
 })();

@@ -57,13 +57,13 @@ THIGAS_DADOS.lugares = {
   ],
   "exterior": [
     { "nome": "Buenos Aires", "pais": "AR", "lat": -34.613, "lon": -58.377, "ano": "2026" },
-    { "nome": "Tigre", "pais": "AR", "lat": -34.4260, "lon": -58.5797, "ano": "2026" },
+    { "nome": "Tigre", "pais": "AR", "lat": -34.426, "lon": -58.5797, "ano": "2026" },
     { "nome": "Montevidéu", "pais": "UY", "lat": -34.9011, "lon": -56.1645, "ano": "2026" },
-    { "nome": "Punta del Este", "pais": "UY", "lat": -34.9620, "lon": -54.9410, "ano": "2026" },
+    { "nome": "Punta del Este", "pais": "UY", "lat": -34.962, "lon": -54.941, "ano": "2026" },
     { "nome": "Assunção", "pais": "PY", "lat": -25.2637, "lon": -57.5759, "ano": "2024" },
     { "nome": "La Paz", "pais": "BO", "lat": -16.4955, "lon": -68.1336 },
     { "nome": "Uyuni", "pais": "BO", "lat": -20.4604, "lon": -66.8261 },
     { "nome": "Santo Domingo", "pais": "DO", "lat": 18.4861, "lon": -69.9312 }
   ],
-  "queroIr": ["CU", "PR"]
+  "queroIr": ["CU","PR"]
 };

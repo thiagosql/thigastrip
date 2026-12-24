@@ -18,11 +18,11 @@ Clicar num país ou estado raspado, no mapa ou na bandeira, abre uma janela com 
 
 O mapa é desenhado em canvas e usa versões leves dos mapas (`geo/mundo-leve.js` e `geo/estados-br.js`), por isso a página abre rápido e a raspagem não trava.
 
-Lista de desejos, estádios, pontos turísticos e ingressos ficam cada um na sua aba. O botão Meu passaporte, embaixo do mapa de raspar, abre o Passaporte. O mapa detalhado, com os municípios pintados de verde, continua na aba Mapa.
+Lista de desejos, estádios, pontos turísticos e ingressos ficam cada um na sua aba. O botão Meu passaporte, embaixo do mapa de raspar, abre o Passaporte, e o botão Retrospectiva abre o resumo de cada ano. O mapa detalhado, com os municípios pintados de verde, continua na aba Mapa.
 
 ## Aba Mapa
 
-A aba Mapa é o mapa detalhado: abre no Brasil, com os estados onde você esteve em verde claro e cada município visitado marcado com um ponto verde (ao aproximar, o próprio município aparece pintado). O botão Mundo troca para o mapa-múndi, na mesma projeção do mapa de raspar da página inicial. Em cima do mapa ficam o nome do lugar e os números dele; embaixo, a legenda, com botões para mostrar ou esconder pontos turísticos, estádios e cidades no exterior.
+A aba Mapa é o mapa detalhado: abre no Brasil, com os estados onde você esteve em verde claro e cada município visitado marcado com um ponto verde (ao aproximar, o próprio município aparece pintado). O botão Mundo troca para o mapa-múndi, na mesma projeção do mapa de raspar da página inicial. Em cima do mapa ficam o nome do lugar e os números dele; embaixo, a legenda, com botões para mostrar ou esconder pontos turísticos, estádios, cidades no exterior e as rotas. As rotas são linhas de Belo Horizonte até cada cidade onde você esteve; embaixo do mapa aparecem os quilômetros em linha reta, indo e voltando, a cidade mais longe e quantas voltas na Terra isso dá.
 
 Abaixo do mapa aparece a lista do que está na tela: os estados (ou os países) com a bandeira; ao escolher um estado, os municípios, com o ano da visita, os pontos turísticos e os estádios e ingressos dali. Clicar num município aproxima o mapa nele, e clicar num ponto ou ingresso abre os detalhes na mesma página. O endereço guarda onde você está (por exemplo `mapa.html#brasil/BA` ou `mapa.html#mundo/AR`).
 
@@ -65,6 +65,8 @@ Cada evento mostra o valor na moeda do lugar e, ao lado, em reais pelo câmbio d
 
 Cada estádio tem a planta vista de cima em `fotos/estadios/`, desenhada com o contorno real do estádio e do campo no OpenStreetMap (© colaboradores do OpenStreetMap, licença ODbL). São 20: além dos sete de antes, Maracanã, MorumBIS, Nilton Santos, Neo Química Arena, Arena do Grêmio, Beira-Rio, La Bombonera, Mineirão, Independência, Almeidão, Vila Belmiro, São Januário e o Israel Pinheiro, em Itabira, em vermelho como o Valeriodoce. No Maracanã ficaram de fora as rampas de acesso, para a planta mostrar só o anel do estádio. As arquibancadas ficam na cor do time da casa e o campo leva as marcações oficiais. Para um estádio novo, dá para colocar uma foto no painel no lugar do desenho.
 
+Embaixo dos estádios fica Na arquibancada: jogos vistos, gols, média por jogo, viradas, o retrospecto do Atlético-MG com você no estádio (vitórias, empates, derrotas e se você é pé-quente), quem você mais viu marcar, o placar mais comum e o jogo com mais gols. Tudo sai dos ingressos de jogo: o placar do campo Placar e os gols das linhas "Gol do ...: Jogador (1 x 0)" da programação. O time do retrospecto vem de `dados/site.js` (campo `time`).
+
 ## Pontos turísticos
 
 A aba é o catálogo inteiro das suas listas: 817 lugares, os pontos de cada estado do Brasil e os do mundo, país por país (os 194 países da lista, além do Brasil). Os que você marcou como "já fui" estão raspados, com o ano; o resto está coberto.
@@ -93,11 +95,34 @@ Cada destino junta também os pontos do catálogo que você ainda não conhece a
 
 Para guardar um achado: copie o link do vídeo, abra o painel na aba Lista de desejos (o botão Abrir o painel da página já leva para lá), clique em Novo achado, cole o link e escolha o destino e o tipo. O painel reconhece se é TikTok, YouTube ou Instagram e, no YouTube e no TikTok, tenta puxar o título e quem postou. Os vídeos do YouTube mostram a capa sozinhos; nos do TikTok e do Instagram, a capa é o desenho do lugar, a menos que você coloque um print. Quando fizer, marque Já fiz: o achado fica com a etiqueta e sai da lista copiada.
 
+Preço das passagens: o monitor de passagens (github.com/thiagosql/monitor-passagens) lê a lista de desejos do site, acompanha o preço de ida e volta saindo de BH para o aeroporto de cada destino e o site mostra o menor preço no quadro do destino, com as datas e o link do Google Flights. O aeroporto sai da cidade, do estado ou do país, pela tabela `geo/aeroportos.js` (Barreirinhas usa São Luís, SLZ); no painel dá para escrever outro no campo Aeroporto. Para receber alerta no Telegram quando baixar de um valor, preencha Avisar no Telegram abaixo de. Sem isso, o preço só aparece no site.
+
 Os três achados que vêm no site (Atitlán, Havana e Lençóis) são exemplos, com links de busca, só para mostrar como fica. Eles saem com Apagar exemplos no painel.
 
 ## Passaporte
 
 O Passaporte (que substituiu Roteiros; abra pelo botão Meu passaporte na página inicial) tem um carimbo de tinta para cada país visitado, na ordem em que foram carimbados, e um carimbo de correio para cada estado do Brasil, com quantas cidades você conhece em cada um. Clicar num carimbo abre o lugar na aba Mapa. Mais embaixo ficam os próximos carimbos (viagens com ingresso já comprado), a lista de desejos e as anotações: o primeiro carimbo de fora, o lugar mais longe de Belo Horizonte, o ano mais viajado e quantos estados faltam para a meta dos 27. Tudo sai sozinho dos lugares, pontos e ingressos. As viagens escritas no painel (com texto, dias e fotos) aparecem no fim da aba. O endereço antigo, `viagens.html`, leva para lá.
+
+## Retrospectiva
+
+A página Retrospectiva (`retrospectiva.html`, pelo botão na página inicial ou pelo Passaporte) mostra cada ano: países, estados, destinos e lugares visitados, jogos, shows, tours, quilômetros em linha reta, as primeiras vezes (bandeiras e estádios novos), o mapa do ano com as rotas saindo de BH, tudo mês a mês, os destaques (o lugar mais longe, o mês mais cheio, o ingresso mais caro, o total dos ingressos, a comparação com o ano anterior) e o resumo de arquibancada do ano. Sai das datas dos ingressos, dos pontos e das cidades; o que não tem dia certo fica em Sem data exata.
+
+## Bot do Telegram
+
+Mande para o bot um link e o destino, e ele guarda na lista de desejos:
+
+```
+https://vm.tiktok.com/xxxx Cusco, Peru
+https://youtu.be/xxxx comer Lima, Peru | ceviche no mercado
+```
+
+O tipo (ver, comer, fazer, ficar ou dica) vem antes do destino e a nota depois da barra. No Brasil, use Cidade, UF; só o país ou o estado também vale. Uma foto com o link e o destino na legenda vira a capa. Do YouTube e do TikTok ele puxa o título e, do TikTok, a capa. Respondendo à mensagem dele sobre um achado, dá para trocar o destino, o tipo, marcar "feito" ou "apagar".
+
+Outros comandos: `/fui Cristo Redentor` (com data: `/fui MASP, 10/03/2026`) marca um ponto como visitado; se o lugar não estiver no catálogo, `/fui Nome, Cidade, UF` cria um, fora da aba Pontos turísticos. `/cidade Ouro Preto, MG` pinta uma cidade no mapa (fora do Brasil: `/cidade Lima, Peru`). `/desfazer` desfaz a última mudança. `/ajuda` mostra tudo.
+
+Ele roda no GitHub Actions a cada 10 minutos (`.github/workflows/telegram.yml` e `bot/telegram_bot.py`): lê as mensagens, grava em `dados/` e `fotos/`, faz o commit, publica o site e responde. Só obedece ao seu chat (o Secret `TELEGRAM_CHAT_ID`). O GitHub atrasa os agendamentos, então a resposta leva de 10 a 20 minutos; para rodar na hora, abra Actions > Bot do Telegram > Run workflow. Se o repositório ficar 60 dias sem nenhum commit, o GitHub desliga o agendamento; é só reativar em Actions.
+
+Como o bot grava direto no GitHub, antes de editar no painel abra a aba Publicar e backups e clique em Comparar com o GitHub para trazer o que ele mudou.
 
 ## Viagens compradas para depois
 
@@ -118,6 +143,14 @@ Clicar num ingresso, estádio, ponto turístico, próximo carimbo ou viagem abre
 No Firefox e no Safari o painel não consegue gravar direto na pasta: ao salvar, ele baixa os arquivos `.js` e você coloca no lugar dos antigos, dentro de `dados/`.
 
 Também dá para editar à mão: cada arquivo de `dados/` tem um comentário no topo explicando os campos.
+
+### Publicar e backups
+
+A aba **Publicar e backups** do painel compara a pasta do site com o GitHub e mostra só o que mudou de cada lado: o que você editou aqui vai para lá, o que o bot do Telegram salvou lá vem para cá. Quando o mesmo arquivo de `dados/` mudou dos dois lados, Juntar os dois mantém as duas mudanças (se o mesmo campo mudou nos dois, fica o daqui). Com um token do GitHub guardado na aba, o envio vira um commit direto; sem token, o painel traz o que mudou lá e monta um zip para você subir pelo site do GitHub.
+
+O token é um fine-grained personal access token só do repositório `thigastrip`, com Contents: Read and write (e Workflows: Read and write, se quiser enviar arquivos de `.github/workflows`). Ele fica guardado só neste navegador; o botão Esquecer o token apaga.
+
+Backups: toda vez que você salva, o painel guarda uma cópia de todos os dados em `backups/dados-AAAA-MM-DD_HH-MM-SS.json` e mantém os 40 mais novos. Na mesma aba dá para fazer um backup na hora, baixar ou restaurar um deles (antes de restaurar, o estado atual também vira backup). A pasta `backups` não vai para o GitHub.
 
 ## O que pinta o mapa
 
@@ -146,40 +179,18 @@ dados/             seus dados (é isto que importa guardar)
 fotos/             ingressos, paisagens do topo, plantas dos estádios, desenhos dos pontos (silhuetas e catalogo) e fotos de viagens
 geo/               mapas do mundo e dos municípios do Brasil
 assets/            estilos, scripts, fontes, bandeiras e bibliotecas
+bot/               o bot do Telegram
+.github/workflows/ o bot (telegram.yml) e a publicação do site (site.yml), no GitHub Actions
+backups/           cópias dos dados feitas pelo painel (fica só no seu computador)
 ```
 
 ## Publicar no GitHub Pages (de graça)
 
-O site é só HTML, CSS e JS, então o GitHub Pages serve direto. Na conta gratuita o repositório precisa ser público: qualquer pessoa vê os arquivos, inclusive os de `dados/` e as imagens dos ingressos. O arquivo `.nojekyll` na raiz já está aqui para o GitHub publicar os arquivos como estão.
+O site está em `https://thiagosql.github.io/thigastrip/`, no repositório público `thiagosql/thigastrip`. Na conta gratuita o repositório precisa ser público: qualquer pessoa vê os arquivos, inclusive os de `dados/` e as imagens dos ingressos.
 
-Primeira vez (com o Git instalado no Windows):
+A publicação é feita pelo GitHub Actions (`.github/workflows/site.yml`): a cada mudança na `main` (pelo site do GitHub, pelo painel ou pelo bot) o site é publicado de novo em um ou dois minutos. Para isso, em Settings > Pages, o Source precisa estar em GitHub Actions.
 
-1. No github.com, clique em New repository, dê o nome `thigastrip`, deixe Public e não marque nenhuma opção de README, .gitignore ou licença. Clique em Create repository.
-2. Abra o Prompt de Comando (ou o Git Bash) e rode, um por vez:
-
-```
-cd C:\xampp\htdocs\thigastrip
-git init
-git add .
-git commit -m "Thigas Trip"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/thigastrip.git
-git push -u origin main
-```
-
-   No primeiro `git push` abre uma janela do navegador para entrar na sua conta do GitHub.
-3. No repositório, vá em Settings > Pages. Em Build and deployment, deixe Source em Deploy from a branch, escolha a branch `main` e a pasta `/ (root)` e clique em Save.
-4. Em alguns minutos o site fica em `https://SEU-USUARIO.github.io/thigastrip/`.
-
-Para atualizar depois: edite pelo painel no XAMPP, salve e rode na mesma pasta:
-
-```
-git add .
-git commit -m "o que mudou"
-git push
-```
-
-Quem prefere não usar o terminal pode fazer o mesmo pelo GitHub Desktop: File > Add local repository, escolha a pasta, crie o repositório, clique em Publish repository desmarcando Keep this code private e depois ative o Pages como no passo 3. O envio pelo próprio site do GitHub não serve aqui, porque ele aceita no máximo 100 arquivos por vez e o site tem mais de mil.
+Para atualizar: edite no painel, salve e use a aba Publicar e backups. Também dá para subir arquivos pelo site do GitHub (Add file > Upload files), arrastando as pastas; arquivos que começam com ponto e a pasta `.github` precisam ser criados por Add file > Create new file.
 
 Publicado, o `painel.html` fica visível, mas não consegue alterar nada: as edições continuam sendo feitas no seu computador.
 

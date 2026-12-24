@@ -17,7 +17,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": 85018,
     "inauguracao": 1938,
     "times": "River Plate",
-    "cores": ["#e1001a", "#fffaf1"],
+    "cores": ["#e1001a","#fffaf1"],
     "foto": "",
     "texto": "Museu e tour completo pelo estádio em 11 de fevereiro de 2026. Três dias depois, o show do Bad Bunny."
   },
@@ -33,7 +33,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": "",
     "inauguracao": "",
     "times": "Argentinos Juniors",
-    "cores": ["#d71f26", "#fffaf1"],
+    "cores": ["#d71f26","#fffaf1"],
     "foto": "",
     "texto": "Em La Paternal, a casa do Argentinos Juniors."
   },
@@ -49,7 +49,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": "",
     "inauguracao": 1957,
     "times": "Danubio",
-    "cores": ["#111111", "#fffaf1"],
+    "cores": ["#111111","#fffaf1"],
     "foto": "",
     "texto": "Casa do Danubio, a Franja, no bairro que dá nome ao estádio."
   },
@@ -67,7 +67,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": 43713,
     "inauguracao": 2014,
     "times": "Palmeiras",
-    "cores": ["#0c5a35", "#fffaf1"],
+    "cores": ["#0c5a35","#fffaf1"],
     "foto": "",
     "texto": "Tour pelos bastidores, vestiário e gramado. Desde maio de 2026 o estádio se chama Nubank Parque."
   },
@@ -83,7 +83,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": "",
     "inauguracao": "",
     "times": "Libertad",
-    "cores": ["#111111", "#fffaf1"],
+    "cores": ["#111111","#fffaf1"],
     "foto": "",
     "texto": "Casa do Club Libertad."
   },
@@ -101,7 +101,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": 72788,
     "inauguracao": 1974,
     "times": "",
-    "cores": ["#2b78bd", "#f2c230"],
+    "cores": ["#2b78bd","#f2c230"],
     "foto": "",
     "texto": "Tour pelos bastidores da arena de Brasília."
   },
@@ -119,7 +119,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": "",
     "inauguracao": 1940,
     "times": "",
-    "cores": ["#ec5b2b", "#fff4e2"],
+    "cores": ["#ec5b2b","#fff4e2"],
     "foto": "",
     "texto": "O Museu do Futebol fica embaixo das arquibancadas. Hoje o estádio se chama Mercado Livre Arena Pacaembu."
   },
@@ -137,7 +137,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": 78838,
     "inauguracao": 1950,
     "times": "Flamengo e Fluminense",
-    "cores": ["#7a8794", "#fffaf1"],
+    "cores": ["#7a8794","#fffaf1"],
     "texto": "Tour pelo estádio em 2022 e Fluminense 4 x 0 Volta Redonda, na semifinal do Carioca de 2025.",
     "foto": ""
   },
@@ -155,7 +155,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": 66795,
     "inauguracao": 1960,
     "times": "São Paulo",
-    "cores": ["#d71920", "#fffaf1"],
+    "cores": ["#d71920","#fffaf1"],
     "texto": "Show do Coldplay, turnê Music of the Spheres, em março de 2023.",
     "foto": ""
   },
@@ -173,7 +173,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": 46931,
     "inauguracao": 2007,
     "times": "Botafogo",
-    "cores": ["#1a1a1a", "#fffaf1"],
+    "cores": ["#1a1a1a","#fffaf1"],
     "texto": "A virada do Palmeiras sobre o Botafogo (3 x 4) em 1º de novembro de 2023 e, três dias depois, o show do Red Hot Chili Peppers.",
     "foto": ""
   },
@@ -191,7 +191,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": 47605,
     "inauguracao": 2014,
     "times": "Corinthians",
-    "cores": ["#1a1a1a", "#fffaf1"],
+    "cores": ["#1a1a1a","#fffaf1"],
     "texto": "Tour Casa do Povo em julho de 2023 e Eagles x Packers, o primeiro jogo da NFL na América do Sul, em setembro de 2024.",
     "foto": ""
   },
@@ -209,7 +209,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": 55662,
     "inauguracao": 2012,
     "times": "Grêmio",
-    "cores": ["#0d80bf", "#fffaf1"],
+    "cores": ["#0d80bf","#fffaf1"],
     "texto": "Combo Arena Tour + Museu, em janeiro de 2024.",
     "foto": ""
   },
@@ -227,7 +227,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": 50842,
     "inauguracao": 1969,
     "times": "Internacional",
-    "cores": ["#d0021b", "#fffaf1"],
+    "cores": ["#d0021b","#fffaf1"],
     "texto": "Visita ao Museu do Inter, no dia seguinte ao tour na Arena do Grêmio.",
     "foto": ""
   },
@@ -243,7 +243,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": 54000,
     "inauguracao": 1940,
     "times": "Boca Juniors",
-    "cores": ["#103f79", "#f6c200"],
+    "cores": ["#103f79","#f6c200"],
     "texto": "Museu da Paixão Boquense e a vista das arquibancadas, na manhã de 12 de fevereiro de 2026. À noite teve Argentinos x River.",
     "primeiraVisita": "2026",
     "foto": ""
@@ -262,7 +262,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": "",
     "inauguracao": "",
     "times": "Valeriodoce",
-    "cores": ["#c8102e", "#fffaf1"],
+    "cores": ["#c8102e","#fffaf1"],
     "texto": "O estádio do Valeriodoce, em Itabira. Jogo do Módulo II do Mineiro em 2025.",
     "foto": ""
   },
@@ -280,7 +280,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": 61919,
     "inauguracao": 1965,
     "times": "Atlético-MG e Cruzeiro",
-    "cores": ["#7a8794", "#fffaf1"],
+    "cores": ["#7a8794","#fffaf1"],
     "texto": "Atlético 4 x 3 Bragantino, o jogo da festa do título brasileiro de 2021.",
     "foto": ""
   },
@@ -298,7 +298,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": 23018,
     "inauguracao": 1950,
     "times": "América-MG",
-    "cores": ["#0b7a3b", "#fffaf1"],
+    "cores": ["#0b7a3b","#fffaf1"],
     "texto": "América 1 x 1 Avaí, valendo a liderança da Série B de 2024.",
     "foto": ""
   },
@@ -316,7 +316,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": 46000,
     "inauguracao": 2023,
     "times": "Atlético-MG",
-    "cores": ["#1a1a1a", "#fffaf1"],
+    "cores": ["#1a1a1a","#fffaf1"],
     "texto": "O primeiro jogo oficial do estádio, Atlético 2 x 0 Santos, em 27 de agosto de 2023, e a virada sobre o Cruzeiro nas quartas da Copa do Brasil de 2026.",
     "foto": ""
   },
@@ -334,7 +334,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": "",
     "inauguracao": 1975,
     "times": "Botafogo-PB",
-    "cores": ["#1a1a1a", "#fffaf1"],
+    "cores": ["#1a1a1a","#fffaf1"],
     "texto": "Botafogo-PB 0 x 0 Treze, o Clássico Tradição na semifinal do Paraibano de 2025.",
     "foto": ""
   },
@@ -352,7 +352,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": 16798,
     "inauguracao": 1916,
     "times": "Santos",
-    "cores": ["#1a1a1a", "#fffaf1"],
+    "cores": ["#1a1a1a","#fffaf1"],
     "texto": "Tour pelo estádio do Santos em julho de 2023.",
     "foto": ""
   },
@@ -370,7 +370,7 @@ THIGAS_DADOS.estadios = [
     "capacidade": 21880,
     "inauguracao": 1927,
     "times": "Vasco da Gama",
-    "cores": ["#1a1a1a", "#fffaf1"],
+    "cores": ["#1a1a1a","#fffaf1"],
     "texto": "Tour pelo estádio do Vasco em agosto de 2023.",
     "foto": ""
   }

@@ -52,7 +52,7 @@
     }
     return JSON.stringify(v);
   }
-  const conteudo = nome => `${CABECALHOS[nome]}\nwindow.THIGAS_DADOS = window.THIGAS_DADOS || {};\nTHIGAS_DADOS.${nome} = ${formatar(D[nome])};\n`;
+  const conteudo = (nome, valor) => `${CABECALHOS[nome]}\nwindow.THIGAS_DADOS = window.THIGAS_DADOS || {};\nTHIGAS_DADOS.${nome} = ${formatar(valor === undefined ? D[nome] : valor)};\n`;
 
   function marcar(nome) { sujos.add(nome); atualizarBarra(); }
   function atualizarBarra() {
@@ -95,7 +95,7 @@
     if (ev.target.id === 'btn-conectar') conectar();
     if (ev.target.id === 'btn-reconectar') {
       try {
-        if (await pastaGuardada.requestPermission({ mode: 'readwrite' }) === 'granted') { pasta = pastaGuardada; aviso('Pasta conectada.'); atualizarBarra(); }
+        if (await pastaGuardada.requestPermission({ mode: 'readwrite' }) === 'granted') { pasta = pastaGuardada; aviso('Pasta conectada.'); atualizarBarra(); if (T.painelPublicar) T.painelPublicar.pastaMudou(); }
       } catch (e) { conectar(); }
     }
   });
@@ -108,9 +108,10 @@
       try { await idb('gravar', h); } catch (e) { /* sem problema */ }
       aviso('Pasta conectada. Agora é só editar e salvar.');
       atualizarBarra();
+      if (T.painelPublicar) T.painelPublicar.pastaMudou();
     } catch (e) { if (e.name !== 'AbortError') aviso('Não foi possível conectar a pasta: ' + e.message, true); }
   }
-  if (temAPI) idb('ler').then(h => { if (h) { pastaGuardada = h; h.queryPermission({ mode: 'readwrite' }).then(p => { if (p === 'granted') pasta = h; atualizarBarra(); }); } }).catch(() => {});
+  if (temAPI) idb('ler').then(h => { if (h) { pastaGuardada = h; h.queryPermission({ mode: 'readwrite' }).then(p => { if (p === 'granted') pasta = h; atualizarBarra(); if (T.painelPublicar) T.painelPublicar.pastaMudou(); }); } }).catch(() => {});
 
   async function salvar() {
     if (temAPI && !pasta) { await conectar(); if (!pasta) return; }
@@ -124,7 +125,9 @@
           await w.write(conteudo(n));
           await w.close();
         }
-        aviso(`Salvo: ${nomes.map(n => n + '.js').join(', ')}. Recarregue as páginas do site para ver.`);
+        let bk = '';
+        if (T.painelBackup) { try { if (await T.painelBackup('salvar')) bk = ' Backup guardado em backups/.'; } catch (e) { bk = ' (Não deu para guardar o backup: ' + e.message + ')'; } }
+        aviso(`Salvo: ${nomes.map(n => n + '.js').join(', ')}. Recarregue as páginas do site para ver.${bk}`);
       } else {
         nomes.forEach(n => {
           const a = T.el('a', { href: URL.createObjectURL(new Blob([conteudo(n)], { type: 'text/javascript' })), download: n + '.js' });
@@ -482,7 +485,7 @@
 
   ESQUEMAS.desejos = {
     nome: 'achado', titulo: 'Lista de desejos', pasta: 'desejos', rotulo: d => d.titulo,
-    sub: d => [T.TIPOS_DESEJO[d.tipo] || 'Para ver', [d.lugar, d.cidade].filter(Boolean)[0], d.pais && d.pais !== 'BR' ? T.nomePais(d.pais) : d.uf].filter(Boolean).join(', ') + (d.feito === 'sim' ? ' (já fiz)' : ''),
+    sub: d => [T.TIPOS_DESEJO[d.tipo] || 'Para ver', [d.lugar, d.cidade].filter(Boolean)[0], d.pais && d.pais !== 'BR' ? T.nomePais(d.pais) : d.uf].filter(Boolean).join(', ') + (d.feito === 'sim' ? ' (já fiz)' : T.aeroportoDe(d) ? `, voo para ${T.aeroportoDe(d)}` : ''),
     novo: () => ({ titulo: '', link: '', fonte: '', tipo: 'ver', pais: '', cidade: '', lugar: '', nota: '', imagem: '', salvoEm: T.hojeISO(), feito: '' }),
     campos: [
       { k: 'link', l: 'Link do vídeo ou post', t: 'link', largo: true, ajuda: 'Cole o link do TikTok, YouTube, Instagram ou de qualquer site. A origem é reconhecida sozinha e, no YouTube e no TikTok, o painel tenta puxar o título do vídeo.' },
@@ -496,7 +499,9 @@
       { k: 'nota', l: 'Por que guardei', t: 'area', largo: true },
       { k: 'imagem', l: 'Print do vídeo (opcional)', t: 'imagem', largo: true, ajuda: 'TikTok e Instagram não deixam puxar a capa, então um print vira a capa do cartão. Vídeos do YouTube já mostram a capa sozinhos.' },
       { k: 'feito', l: 'Situação', t: 'select', op: [['', 'Ainda quero'], ['sim', 'Já fiz']] },
-      { k: 'salvoEm', l: 'Guardado em', t: 'data' }
+      { k: 'salvoEm', l: 'Guardado em', t: 'data' },
+      { k: 'aeroporto', l: 'Aeroporto para o monitor de passagens', t: 'texto', ajuda: 'Código de 3 letras, ex.: GUA. Em branco, o site escolhe pelo destino (Barreirinhas usa SLZ, de São Luís). O monitor acompanha o preço saindo de BH.' },
+      { k: 'precoMaximo', l: 'Avisar no Telegram abaixo de (R$)', t: 'numero', ajuda: 'Opcional. Em branco, o monitor só acompanha o preço e mostra no site, sem mandar alerta.' }
     ]
   };
 
@@ -830,10 +835,15 @@
     $('aba-lugares').hidden = aba !== 'lugares';
     $('aba-colecao').hidden = !ESQUEMAS[aba];
     $('aba-site').hidden = aba !== 'site';
+    $('aba-publicar').hidden = aba !== 'publicar';
+    if (aba === 'publicar' && T.painelPublicar) T.painelPublicar.abrir();
     if (ESQUEMAS[aba]) { if (colecaoAtual !== aba) itemAtual = null; abrirColecao(aba); }
     if (aba === 'site') desenharSite();
     if (aba === 'lugares') { atlas.atualizar(); desenharLugares(); }
   });
+
+  // o que o módulo de publicação (github.js) usa do painel
+  T.painel = { pasta: () => pasta, conectar, aviso, temAPI, sujos: () => sujos.size, nomes: Object.keys(CABECALHOS), conteudo };
 
   montarAtlas();
   window.atlasPainel = atlas;

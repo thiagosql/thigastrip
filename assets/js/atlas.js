@@ -37,7 +37,7 @@
       this.el = el;
       this.o = Object.assign({
         editar: false,
-        camadas: { cidades: true, estadios: true, pontos: true, quero: true },
+        camadas: { cidades: true, estadios: true, pontos: true, quero: true, rotas: true },
         aoMudar: null, aoClicarMun: null, aoClicarPais: null, aoClicarItem: null, textoEdicao: null
       }, opts || {});
       this.G = window.THIGAS_GEO;
@@ -113,6 +113,7 @@
         .on('pointermove', (ev, f) => this.mostrarDica(ev, this.textoPais(f)))
         .on('pointerleave', () => this.esconderDica())
         .on('click', (ev, f) => this.clicarPais(f));
+      this.gRotasM = g.append('g').attr('class', 'rotas').style('pointer-events', 'none');
       this.gRotM = g.append('g');
       this.gMarcM = g.append('g');
       if (this.o.editar) this.gMarcM.style('pointer-events', 'none').style('opacity', .55);
@@ -126,6 +127,7 @@
       this.kM = t.k;
       this.gM.attr('transform', t);
       const s = 1 / t.k;
+      this.gRotasM.selectAll('.casa').attr('transform', d => `translate(${d.x},${d.y}) scale(${Math.max(s, 0.25)})`);
       this.gMarcM.selectAll('.marcador').attr('transform', d => `translate(${d.x},${d.y}) scale(${Math.max(s, 0.18)})`)
         .attr('display', d => (t.k >= ({ ponto: 3, estadio: 2.5 }[d.tipo] || 0) ? null : 'none'));
       this.hachuraM.attr('patternTransform', `rotate(45) scale(${s})`);
@@ -197,6 +199,7 @@
       g.append('path').attr('class', 'malha-uf').attr('d', path(this.malhaUF));
       g.append('path').attr('class', 'contorno-br').attr('d', path(this.contornoBR));
       this.realce = g.append('path').attr('class', 'realce');
+      this.gRotasB = g.append('g').attr('class', 'rotas').style('pointer-events', 'none');
       this.gCidB = g.append('g').attr('class', 'cidades-br').style('pointer-events', 'none');
       this.gRotUF = g.append('g');
       this.gRotMun = g.append('g');
@@ -293,6 +296,7 @@
       this.kB = t.k;
       this.gB.attr('transform', t);
       const s = 1 / t.k;
+      this.gRotasB.selectAll('.casa').attr('transform', d => `translate(${d.x},${d.y}) scale(${s})`);
       this.gMarcB.selectAll('.marcador').attr('transform', d => `translate(${d.x},${d.y}) scale(${s})`)
         .attr('display', d => (d.tipo !== 'ponto' || t.k >= 1.9 ? null : 'none'));
       this.hachuraB.attr('patternTransform', `rotate(45) scale(${s})`);
@@ -422,9 +426,31 @@
       this.gRotMun.selectAll('text').data(rot).join('text').attr('class', 'rotulo-mun')
         .attr('x', d => d.x).attr('y', d => d.y).attr('dy', '0.35em').text(d => d.nome);
       this.marcadores();
+      this.rotas();
       this.aoZoomM(d3.zoomTransform(this.svgM.node()));
       this.aoZoomB(d3.zoomTransform(this.svgB.node()));
       this._pronto = true;
+    }
+
+    // linhas de BH até cada cidade visitada: no mundo, as do exterior; no Brasil, as daqui
+    rotas() {
+      const liga = !!(T.contas && this.o.camadas.rotas && !this.o.editar && T.municipio(3106200));
+      const lista = liga ? T.contas.destinos() : [];
+      this.ultimasRotas = lista;
+      const casa = [T.contas ? T.contas.CASA.lon : 0, T.contas ? T.contas.CASA.lat : 0];
+      const linha = d => ({ type: 'LineString', coordinates: [casa, [d.lon, d.lat]] });
+      const desenhar = (g, path, proj, itens) => {
+        g.selectAll('path').data(itens, d => d.nome + d.lat).join('path').attr('class', d => 'rota' + (d.tipo === 'mundo' ? ' longe' : '')).attr('d', d => path(linha(d)));
+        const pc = proj(casa);
+        g.selectAll('g.casa').data(liga && itens.length ? [{ x: pc[0], y: pc[1] }] : []).join(ent => {
+          const c = ent.append('g').attr('class', 'casa');
+          c.append('circle').attr('r', 7);
+          c.append('circle').attr('class', 'miolo').attr('r', 2.6);
+          return c;
+        });
+      };
+      desenhar(this.gRotasM, this.pathM, this.projM, lista.filter(d => d.tipo === 'mundo'));
+      desenhar(this.gRotasB, this.pathB, this.projB, lista.filter(d => d.tipo === 'br'));
     }
 
     marcadores() {

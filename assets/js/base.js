@@ -11,7 +11,7 @@
   const T = (window.T = {});
   T.dados = D;
   // Versão dos arquivos: muda a cada atualização para o navegador não mostrar imagem antiga guardada
-  T.VERSAO = '2026-12-22d';
+  T.VERSAO = '2026-12-24a';
   T.arq = s => !s || /^(data:|blob:|https?:|#)/.test(s) ? s : s + (s.includes('?') ? '&' : '?') + 'v=' + T.VERSAO;
 
   // ---------- Estados ----------
@@ -142,6 +142,23 @@
 
   // ---------- O que já foi visitado ----------
   // pontos: "fui" (já fui), "quero" (quero ir) ou "falta" (do catálogo, ainda não fui)
+  // Aeroporto que o monitor de passagens usa para um destino (geo/aeroportos.js):
+  // o "aeroporto" escrito no item, depois a cidade, depois o estado (Brasil), depois o país.
+  T.aeroportoDe = o => {
+    if (!o) return '';
+    const escrito = String(o.aeroporto || '').trim().toUpperCase();
+    if (/^[A-Z]{3}$/.test(escrito)) return escrito;
+    const A = window.THIGAS_GEO && window.THIGAS_GEO.aeroportos;
+    if (!A) return '';
+    const pais = o.pais || (o.uf ? 'BR' : ''), uf = o.uf || (o.ibge && T.ufDoIbge ? (T.UF[T.ufDoIbge(o.ibge)] || [])[0] : '');
+    const regiao = pais === 'BR' ? uf : pais;
+    for (const nome of [o.cidade, o.lugar]) {
+      const achou = nome && regiao && A.cidades[T.norm(nome) + '|' + regiao];
+      if (achou) return achou;
+    }
+    if (pais === 'BR') return (uf && A.estados[uf]) || '';
+    return A.paises[pais] || '';
+  };
   T.pontoFui = p => (p.status || 'fui') === 'fui';
   // naAba: false deixa o lugar fora da aba Pontos turísticos (ele continua como visitado no mapa)
   T.naAba = p => p.naAba !== false;
