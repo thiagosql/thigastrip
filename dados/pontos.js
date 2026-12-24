@@ -3089,7 +3089,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "show-de-tango",
-    "nome": "Ver um show de tango",
+    "nome": "Ir a um Show de Tango",
     "cidade": "Buenos Aires",
     "pais": "AR",
     "lat": -34.6016,
@@ -3268,7 +3268,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "luta-de-cholitas",
-    "nome": "Assistir à luta de cholitas",
+    "nome": "Assistir à Luta de Cholitas",
     "cidade": "El Alto, La Paz",
     "pais": "BO",
     "lat": -16.5045,
@@ -3282,7 +3282,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "telefericos-de-la-paz",
-    "nome": "Andar nos teleféricos de La Paz",
+    "nome": "Andar nos Teleféricos de La Paz",
     "cidade": "La Paz",
     "pais": "BO",
     "lat": -16.4955,
@@ -3321,7 +3321,8 @@ THIGAS_DADOS.pontos = [
     "data": "2026-09-05",
     "silhueta": "fotos/pontos/silhuetas/mercado-de-las-brujas.svg",
     "foto": "",
-    "texto": ""
+    "texto": "",
+    "naAba": false
   },
   {
     "id": "descer-a-estrada-da-morte-de-bike",
@@ -3349,24 +3350,24 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "comer-carne-de-lhama",
-    "nome": "Comer carne de lhama",
+    "nome": "Comer Carne de Lhama",
     "cidade": "Uyuni",
     "pais": "BO",
     "categoria": "sabor",
-    "status": "falta",
-    "data": "",
+    "status": "fui",
+    "data": "2026",
     "silhueta": "fotos/pontos/silhuetas/comer-carne-de-lhama.svg",
     "foto": "",
     "texto": "O bife de lhama com quinoa e batatas, servido no altiplano boliviano, com as lhamas enfeitadas de pompons pastando atrás."
   },
   {
     "id": "tomar-cha-de-coca",
-    "nome": "Tomar chá de coca",
+    "nome": "Mascar Folha de Coca",
     "cidade": "La Paz",
     "pais": "BO",
     "categoria": "sabor",
-    "status": "falta",
-    "data": "",
+    "status": "fui",
+    "data": "2026",
     "silhueta": "fotos/pontos/silhuetas/tomar-cha-de-coca.svg",
     "foto": "",
     "texto": "A caneca de chá de coca fumegante com as folhas verdes boiando, e La Paz com o Illimani lá fora."
@@ -3747,28 +3748,28 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "ciudad-del-este",
-    "nome": "Fazer compras em Ciudad del Este",
+    "nome": "Fazer Compras em Ciudad del Este",
     "cidade": "Ciudad del Este",
     "pais": "PY",
     "lat": -25.5097,
     "lon": -54.6111,
     "categoria": "cidade",
     "status": "fui",
-    "data": "2024-05-13",
+    "data": "2024",
     "silhueta": "fotos/pontos/silhuetas/ciudad-del-este.svg",
     "foto": "",
     "texto": ""
   },
   {
     "id": "palacio-de-los-lopez",
-    "nome": "Palacio de los López em Assunção",
+    "nome": "Palácio de los López em Assunção",
     "cidade": "Assunção",
     "pais": "PY",
     "lat": -25.2797,
     "lon": -57.638,
     "categoria": "arquitetura",
     "status": "fui",
-    "data": "2024-05-11",
+    "data": "2024",
     "silhueta": "fotos/pontos/silhuetas/palacio-de-los-lopez.svg",
     "foto": "",
     "texto": "A sede do governo paraguaio, de frente para a baía de Assunção."
@@ -3787,12 +3788,12 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "tomar-terere-paraguaio",
-    "nome": "Tomar tereré paraguaio",
+    "nome": "Tomar Tereré Paraguaio",
     "cidade": "Assunção",
     "pais": "PY",
     "categoria": "sabor",
-    "status": "falta",
-    "data": "",
+    "status": "fui",
+    "data": "2024",
     "silhueta": "fotos/pontos/silhuetas/tomar-terere-paraguaio.svg",
     "foto": "",
     "texto": "A banca da yuyera socando os yuyos no pilão de madeira, com a guampa e o térmico encapado de couro."
@@ -4752,7 +4753,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "los-tres-ojos",
-    "nome": "Lagoas subterrâneas de Los Tres Ojos",
+    "nome": "Lagoas Subterrâneas de Los Tres Ojos",
     "cidade": "Santo Domingo",
     "pais": "DO",
     "lat": 18.4737,
@@ -4816,12 +4817,12 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "tomar-mamajuana",
-    "nome": "Tomar mamajuana",
+    "nome": "Tomar Mamajuana",
     "cidade": "Santo Domingo",
     "pais": "DO",
     "categoria": "sabor",
-    "status": "falta",
-    "data": "",
+    "status": "fui",
+    "data": "2024",
     "silhueta": "fotos/pontos/silhuetas/tomar-mamajuana.svg",
     "foto": "",
     "texto": "A garrafa cheia de raízes, cascas e ervas curtidas no rum com mel e vinho tinto, e a dosezinha servida."
