@@ -225,7 +225,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/arquipelago-de-anavilhanas.svg",
     "foto": "",
-    "texto": "Vista do alto: as ilhas compridas de floresta no Rio Negro escuro, com as pontas de areia branca e o barco abrindo rastro ao pôr do sol."
+    "texto": "Vista do alto: as ilhas compridas de floresta no Rio Negro escuro, com as pontas de areia branca e o barco abrindo rastro."
   },
   {
     "id": "cachoeiras-de-presidente-figueiredo",
@@ -351,7 +351,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/estacao-das-docas.svg",
     "foto": "",
-    "texto": "Os três galpões de ferro restaurados na beira da Baía do Guajará, com os guindastes antigos, o deck de madeira e o barco ao pôr do sol."
+    "texto": "Os três galpões de ferro restaurados na beira da Baía do Guajará, com os guindastes antigos, o deck de madeira e o barco."
   },
   {
     "id": "tomar-tacaca",
@@ -365,7 +365,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/tomar-tacaca.svg",
     "foto": "",
-    "texto": "A cuia de tacacá fumegando no suporte de palha: tucupi amarelo, goma, folhas de jambu e camarão seco, na banca da tacacazeira no fim da tarde."
+    "texto": "A cuia de tacacá fumegando no suporte de palha: tucupi amarelo, goma, folhas de jambu e camarão seco, na banca da tacacazeira."
   },
   {
     "id": "comer-turu",
@@ -837,7 +837,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/projeto-tamar-na-praia-do-forte.svg",
     "foto": "",
-    "texto": "Os filhotes de tartaruga correndo pela areia até o mar no fim da tarde, soltos pelo Projeto Tamar, com a placa do projeto."
+    "texto": "Os filhotes de tartaruga correndo pela areia até o mar, soltos pelo Projeto Tamar, com a placa do projeto."
   },
   {
     "id": "comer-acaraje",
@@ -1079,7 +1079,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/lajedo-de-pai-mateus.svg",
     "foto": "",
-    "texto": "Os matacões gigantes de granito equilibrados no lajedo, com a Pedra do Capacete, no pôr do sol do Cariri."
+    "texto": "Os matacões gigantes de granito equilibrados no lajedo, com a Pedra do Capacete."
   },
   {
     "id": "vale-dos-dinossauros",
@@ -2883,7 +2883,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/ruinas-de-sao-miguel-das-missoes.svg",
     "foto": "",
-    "texto": "A fachada de pedra vermelha da igreja jesuíta em ruínas de São Miguel Arcanjo, com o pórtico de arcos e a torre, no fim da tarde."
+    "texto": "A fachada de pedra vermelha da igreja jesuíta em ruínas de São Miguel Arcanjo, com o pórtico de arcos e a torre."
   },
   {
     "id": "comer-churrasco-de-fogo-de-chao",
@@ -2942,7 +2942,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/descer-a-serra-do-rio-do-rastro.svg",
     "foto": "",
-    "texto": "A estrada cheia de curvas em zigue-zague descendo a serra verde, vista do mirante lá de cima no fim da tarde."
+    "texto": "A estrada cheia de curvas em zigue-zague descendo a serra verde, vista do mirante lá de cima."
   },
   {
     "id": "ver-neve-em-sao-joaquim",
@@ -3125,7 +3125,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/trilha-do-fitz-roy.svg",
     "foto": "",
-    "texto": "Os picos de granito do Fitz Roy pegando a cor rosa do amanhecer sobre a Laguna de los Tres, com a mochileira no caminho."
+    "texto": "Os picos de granito do Fitz Roy sobre a Laguna de los Tres, com a mochileira no caminho."
   },
   {
     "id": "ushuaia",
@@ -3407,7 +3407,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/valle-de-la-luna-no-atacama.svg",
     "foto": "",
-    "texto": "As cristas de sal e argila do Valle de la Luna no fim da tarde, as Três Marias, a Duna Maior e o vulcão Licancabur nevado no fundo."
+    "texto": "As cristas de sal e argila do Valle de la Luna, as Três Marias, a Duna Maior e o vulcão Licancabur nevado no fundo."
   },
   {
     "id": "geiseres-el-tatio-no-atacama",
@@ -4652,7 +4652,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/saltar-do-penhasco-no-rick-s-cafe.svg",
     "foto": "",
-    "texto": "O salto do alto do penhasco para a água azul-turquesa no pôr do sol, com o bar cheio de gente na beira."
+    "texto": "O salto do alto do penhasco para a água azul-turquesa, com o bar cheio de gente na beira."
   },
   {
     "id": "descer-o-vulcao-cerro-negro-de-prancha",
@@ -5612,7 +5612,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/banho-termal-em-caldea.svg",
     "foto": "",
-    "texto": "O spa de Caldea em Andorra: a torre de vidro pontuda brilhando sobre as piscinas termais quentes, com o vapor subindo e as montanhas nevadas dos Pireneus em volta ao entardecer."
+    "texto": "O spa de Caldea em Andorra: a torre de vidro pontuda brilhando sobre as piscinas termais quentes, com o vapor subindo e as montanhas nevadas dos Pireneus em volta."
   },
   {
     "id": "vila-de-hallstatt",
@@ -6046,7 +6046,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/festas-de-ibiza.svg",
     "foto": "",
-    "texto": "Uma festa em Ibiza ao pôr do sol: a cabine do DJ na beira do mar, a pista lotada de mãos para cima, os lasers e as luzes coloridas cortando o céu cor-de-rosa."
+    "texto": "Uma festa em Ibiza: a cabine do DJ na beira do mar, a pista lotada de mãos para cima, os lasers e as luzes coloridas cortando o céu."
   },
   {
     "id": "centro-medieval-de-tallinn",
@@ -6168,7 +6168,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/cruzeiro-no-sena.svg",
     "foto": "",
-    "texto": "Um bateau-mouche de vidro descendo o Sena ao entardecer, passando sob uma ponte de pedra em arcos, com a Torre Eiffel acesa lá atrás e os prédios de telhado de zinco nos cais."
+    "texto": "Um bateau-mouche de vidro descendo o Sena, passando sob uma ponte de pedra em arcos, com a Torre Eiffel acesa lá atrás e os prédios de telhado de zinco nos cais."
   },
   {
     "id": "palacio-de-versalhes",
@@ -6228,7 +6228,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/campos-de-lavanda-da-provenca-fr.svg",
     "foto": "",
-    "texto": "As fileiras de lavanda roxa correndo até o horizonte no planalto de Valensole, com uma casa de pedra de telhado de telha e uma árvore sozinha sob o sol do fim de tarde."
+    "texto": "As fileiras de lavanda roxa correndo até o horizonte no planalto de Valensole, com uma casa de pedra de telhado de telha e uma árvore sozinha."
   },
   {
     "id": "bangalos-de-bora-bora",
@@ -7534,7 +7534,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/fortaleza-de-belgrado-rs.svg",
     "foto": "",
-    "texto": "A fortaleza de Kalemegdan em Belgrado: as muralhas e torres de pedra no alto do parque, olhando o encontro dos rios Sava e Danúbio ao pôr do sol, com a estátua do Vencedor na coluna."
+    "texto": "A fortaleza de Kalemegdan em Belgrado: as muralhas e torres de pedra no alto do parque, olhando o encontro dos rios Sava e Danúbio, com a estátua do Vencedor na coluna."
   },
   {
     "id": "ver-o-derby-de-belgrado",
@@ -7678,7 +7678,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/fazer-safari-no-kruger.svg",
     "foto": "",
-    "texto": "Um safári no Parque Kruger: o jipe aberto de turistas parado na estrada de terra vendo um rinoceronte e um elefante entre as acácias e o capim seco ao fim da tarde."
+    "texto": "Um safári no Parque Kruger: o jipe aberto de turistas parado na estrada de terra vendo um rinoceronte e um elefante entre as acácias e o capim seco."
   },
   {
     "id": "montanha-da-mesa",
@@ -8030,7 +8030,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/fazer-um-cruzeiro-no-nilo.svg",
     "foto": "",
-    "texto": "As velas brancas e triangulares das falucas no rio Nilo ao entardecer, com as palmeiras na margem, o barco de cruzeiro de vários andares e o deserto dourado atrás."
+    "texto": "As velas brancas e triangulares das falucas no rio Nilo, com as palmeiras na margem, o barco de cruzeiro de vários andares e o deserto dourado atrás."
   },
   {
     "id": "templos-de-luxor-e-karnak",
@@ -8798,7 +8798,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/conhecer-o-povo-mundari.svg",
     "foto": "",
-    "texto": "Um acampamento de gado dos mundari no Sudão do Sul ao entardecer: as vacas de chifres enormes em lira presas nas estacas, a fumaça das fogueiras de esterco e os pastores cuidando dos animais."
+    "texto": "Um acampamento de gado dos mundari no Sudão do Sul: as vacas de chifres enormes em lira presas nas estacas, a fumaça das fogueiras de esterco e os pastores cuidando dos animais."
   },
   {
     "id": "fazer-safari-no-serengeti",
@@ -9560,7 +9560,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/praias-de-boracay.svg",
     "foto": "",
-    "texto": "A White Beach de Boracay ao pôr do sol: a areia branquinha como farinha, o mar calmo, os barcos paraw de vela colorida passando e os coqueiros em fila."
+    "texto": "A White Beach de Boracay: a areia branquinha como farinha, o mar calmo, os barcos paraw de vela colorida passando e os coqueiros em fila."
   },
   {
     "id": "chocolate-hills-ph",
@@ -9742,7 +9742,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/praias-de-goa.svg",
     "foto": "",
-    "texto": "Uma praia de Goa ao entardecer: a areia dourada com os barcos de pesca de madeira pintados, as vacas passeando na areia, as barraquinhas de praia e os coqueiros."
+    "texto": "Uma praia de Goa: a areia dourada com os barcos de pesca de madeira pintados, as vacas passeando na areia, as barraquinhas de praia e os coqueiros."
   },
   {
     "id": "tomar-chai-na-rua",
@@ -9778,7 +9778,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/danca-kecak-em-uluwatu.svg",
     "foto": "",
-    "texto": "A dança kecak ao pôr do sol no penhasco de Uluwatu: o círculo de homens de sarongue xadrez sentados com os braços para cima gritando cak-cak, o dançarino mascarado no meio e o mar lá embaixo."
+    "texto": "A dança kecak no penhasco de Uluwatu: o círculo de homens de sarongue xadrez sentados com os braços para cima gritando cak-cak, o dançarino mascarado no meio e o mar lá embaixo."
   },
   {
     "id": "terracos-de-arroz-de-bali",
@@ -10092,7 +10092,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/portal-na-agua-de-miyajima.svg",
     "foto": "",
-    "texto": "O grande torii vermelho do santuário de Itsukushima em Miyajima, parecendo flutuar no mar na maré cheia, com o monte Misen verde atrás e o pôr do sol."
+    "texto": "O grande torii vermelho do santuário de Itsukushima em Miyajima, parecendo flutuar no mar na maré cheia, com o monte Misen verde atrás."
   },
   {
     "id": "ver-as-cerejeiras-em-flor",
@@ -10250,7 +10250,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/boiar-no-mar-morto-jo.svg",
     "foto": "",
-    "texto": "O Mar Morto pelo lado da Jordânia ao pôr do sol: a água parada e salgada refletindo o céu laranja, as formações de sal brancas como cogumelos na beira e alguém boiando de braços abertos."
+    "texto": "O Mar Morto pelo lado da Jordânia: a água parada e salgada refletindo o céu, as formações de sal brancas como cogumelos na beira e alguém boiando de braços abertos."
   },
   {
     "id": "kuwait-towers",
@@ -10298,7 +10298,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/voar-de-balao-em-vang-vieng.svg",
     "foto": "",
-    "texto": "Os balões coloridos sobrevoando Vang Vieng no Laos ao entardecer, por cima do rio Nam Song e dos morros cársticos pontudos cobertos de mata."
+    "texto": "Os balões coloridos sobrevoando Vang Vieng no Laos, por cima do rio Nam Song e dos morros cársticos pontudos cobertos de mata."
   },
   {
     "id": "ver-a-ronda-dos-monges-ao-amanhecer",
@@ -11164,7 +11164,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/baia-de-ha-long.svg",
     "foto": "",
-    "texto": "A Baía de Ha Long ao entardecer: as centenas de ilhotas de calcário saindo da água verde-esmeralda, e o junco de madeira com as velas laranja em forma de leque onde se dorme a bordo."
+    "texto": "A Baía de Ha Long: as centenas de ilhotas de calcário saindo da água verde-esmeralda, e o junco de madeira com as velas laranja em forma de leque onde se dorme a bordo."
   },
   {
     "id": "hoi-an",
@@ -11322,7 +11322,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/ver-cangurus-na-natureza.svg",
     "foto": "",
-    "texto": "Cangurus na natureza australiana ao entardecer: a mãe em pé com o filhote espiando da bolsa, outro dando um salto, no campo de capim dourado com os eucaliptos de tronco claro."
+    "texto": "Cangurus na natureza australiana: a mãe em pé com o filhote espiando da bolsa, outro dando um salto, no campo de capim dourado com os eucaliptos de tronco claro."
   },
   {
     "id": "ver-coalas",
@@ -11809,7 +11809,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "vidigal",
-    "nome": "Vidigal",
+    "nome": "Bar da Laje no Vidigal",
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "pais": "BR",
@@ -11821,7 +11821,7 @@ THIGAS_DADOS.pontos = [
     "data": "2023",
     "silhueta": "fotos/pontos/silhuetas/vidigal.svg",
     "foto": "",
-    "texto": ""
+    "texto": "O Bar da Laje no alto do Vidigal: o terraço com a mesa e os banquinhos de madeira, o varal de lampadinhas e o guarda-corpo de vidro, de frente para o Morro Dois Irmãos, as casas do Vidigal descendo a encosta e a curva da praia do Leblon e de Ipanema."
   },
   {
     "id": "arraial-do-cabo",
@@ -12746,5 +12746,33 @@ THIGAS_DADOS.pontos = [
     "silhueta": "",
     "foto": "",
     "texto": "O delta do Paraná, ao norte de Buenos Aires."
+  },
+  {
+    "id": "fumar-um-charuto",
+    "nome": "Fumar um Charuto Cubano",
+    "cidade": "Havana",
+    "pais": "CU",
+    "lat": 23.1356,
+    "lon": -82.359,
+    "categoria": "vivencia",
+    "status": "falta",
+    "data": "",
+    "foto": "",
+    "texto": "Fumar um charuto cubano em Havana: o charuto aceso com a anilha dourada apoiado no cinzeiro, a fumaça subindo, a caixa de madeira aberta com os charutos enfileirados e o copo de rum, na mesa da varanda de um casarão colorido.",
+    "silhueta": "fotos/pontos/silhuetas/fumar-um-charuto.svg"
+  },
+  {
+    "id": "monte-verde",
+    "nome": "Monte Verde",
+    "cidade": "Camanducaia",
+    "uf": "MG",
+    "pais": "BR",
+    "ibge": 3110509,
+    "categoria": "cidade",
+    "status": "falta",
+    "data": "",
+    "foto": "",
+    "texto": "Monte Verde, na Serra da Mantiqueira em Minas: a avenida principal com os chalés de estilo europeu, de enxaimel e telhado alto, as araucárias e os pinheiros, os postes antigos e as montanhas verdes em volta, no clima frio da serra.",
+    "silhueta": "fotos/pontos/silhuetas/monte-verde.svg"
   }
 ];

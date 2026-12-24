@@ -148,9 +148,9 @@ body.inicio .paisagem .botao { margin-top: 30px; }
 .midia-estadio img { width: 100%; height: 100%; object-fit: contain; }
 .midia-ponto { aspect-ratio: 3 / 2; }
 .midia-ponto img, .midia-ponto .mini-local { width: 100%; height: 100%; object-fit: cover; }
-/* pontos ainda não visitados: cobertos como na raspadinha; o mouse espia o desenho */
-.cartao.coberto .midia-ponto img { filter: grayscale(1) sepia(.5) contrast(.72) brightness(1.1); transition: filter .35s; }
-.cartao.coberto .midia-ponto::after { content: ""; position: absolute; inset: 0; background: rgba(205, 185, 165, .45); pointer-events: none; transition: opacity .35s; }
+/* pontos ainda não visitados: um véu claro e as cores mais apagadas (sem tom amarelado); o mouse espia o desenho */
+.cartao.coberto .midia-ponto img { filter: saturate(.6) brightness(1.03); transition: filter .35s; }
+.cartao.coberto .midia-ponto::after { content: ""; position: absolute; inset: 0; background: rgba(255, 255, 255, .3); pointer-events: none; transition: opacity .35s; }
 .cartao.coberto:hover .midia-ponto img, .cartao.coberto:focus-visible .midia-ponto img { filter: none; }
 .cartao.coberto:hover .midia-ponto::after, .cartao.coberto:focus-visible .midia-ponto::after { opacity: 0; }
 .grupo-pontos { margin-top: 52px; }
