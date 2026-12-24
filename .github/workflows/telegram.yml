@@ -5,7 +5,8 @@ name: Bot do Telegram
 # Repositório público: os minutos do GitHub Actions são de graça.
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    # Minutos "quebrados" (07, 17, 27...): nos minutos redondos o GitHub atrasa ou pula as execuções.
+    - cron: "7-59/10 * * * *"
   workflow_dispatch: # botão "Run workflow" para rodar na hora
 
 permissions:

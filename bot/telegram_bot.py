@@ -851,12 +851,19 @@ def processar(pasta, telegram, chat_id, raiz=RAIZ, git=True):
     pasta.mkdir(parents=True, exist_ok=True)
     updates = telegram.chamar("getUpdates", timeout=0, allowed_updates=["message"])
     bot = Bot(raiz, telegram, git)
-    respostas, ultimo = [], None
+    respostas, ultimo, outros = [], None, 0
     for u in updates:
         ultimo = u["update_id"]
         msg = u.get("message")
-        if not msg or str(msg.get("chat", {}).get("id")) != str(chat_id):
-            continue  # mensagem de outra pessoa: ignora
+        if not msg:
+            continue
+        if str(msg.get("chat", {}).get("id")) != str(chat_id):
+            # outro chat: não mexe em nada, mas avisa o número dele (se o Secret estiver errado, é assim que se descobre)
+            outros += 1
+            respostas.append({"chat_id": msg["chat"]["id"], "responder_a": msg.get("message_id"),
+                              "texto": f"Este bot só obedece ao chat configurado no GitHub, e não é este. O número deste chat é {msg['chat']['id']}. "
+                                       "Se este chat é seu, coloque esse número no Secret TELEGRAM_CHAT_ID do repositório thigastrip."})
+            continue
         try:
             texto = bot.tratar(msg)
         except Exception as erro:  # uma mensagem com problema não pode travar as outras
@@ -869,7 +876,7 @@ def processar(pasta, telegram, chat_id, raiz=RAIZ, git=True):
     estado = {"ultimo_update": ultimo, "respostas": respostas, "gravados": gravados,
               "mudou": bool(gravados or bot.criados or "desfazer" in bot.descricoes)}
     (pasta / "estado.json").write_text(json.dumps(estado, ensure_ascii=False, indent=1), "utf-8")
-    print(f"{len(updates)} atualização(ões), {len(respostas)} mensagem(ns) suas, arquivos: {', '.join(gravados) or 'nenhum'}")
+    print(f"{len(updates)} mensagem(ns) no Telegram: {len(respostas) - outros} do seu chat, {outros} de outro chat. Arquivos mudados: {', '.join(gravados) or 'nenhum'}")
     return estado
 
 
