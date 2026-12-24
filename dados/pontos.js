@@ -3017,7 +3017,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "jogo-de-futebol-argentino",
-    "nome": "Ver um jogo do campeonato argentino",
+    "nome": "Ver um Jogo do Campeonato Argentino",
     "cidade": "Buenos Aires",
     "pais": "AR",
     "lat": -34.6061,
@@ -3061,7 +3061,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "obelisco",
-    "nome": "Obelisco de Buenos Aires",
+    "nome": "Obelisco",
     "cidade": "Buenos Aires",
     "pais": "AR",
     "lat": -34.6037,
@@ -3200,12 +3200,12 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "comer-alfajor",
-    "nome": "Comer alfajor",
+    "nome": "Comer Alfajor",
     "cidade": "Buenos Aires",
     "pais": "AR",
     "categoria": "sabor",
-    "status": "falta",
-    "data": "",
+    "status": "fui",
+    "data": "2026",
     "silhueta": "fotos/pontos/silhuetas/comer-alfajor.svg",
     "foto": "",
     "texto": "Um alfajor inteiro coberto de chocolate e outro partido ao meio mostrando a camada grossa de doce de leite, com café com leite."
@@ -11897,7 +11897,8 @@ THIGAS_DADOS.pontos = [
     "data": "2026",
     "silhueta": "fotos/pontos/silhuetas/mercado-de-san-telmo.svg",
     "foto": "",
-    "texto": ""
+    "texto": "",
+    "naAba": false
   },
   {
     "id": "castillo-san-felipe",
