@@ -1038,20 +1038,6 @@ THIGAS_DADOS.pontos = [
     "texto": "A garrafinha e o copo do refrigerante cor-de-rosa com gosto de cravo e canela, gelado, na mesa de boteco de São Luís."
   },
   {
-    "id": "piscinas-naturais-do-seixas",
-    "nome": "Piscinas naturais do Seixas",
-    "cidade": "João Pessoa",
-    "uf": "PB",
-    "pais": "BR",
-    "ibge": 2507507,
-    "categoria": "praia",
-    "status": "falta",
-    "data": "",
-    "silhueta": "fotos/pontos/silhuetas/piscinas-naturais-do-seixas.svg",
-    "foto": "",
-    "texto": "Os recifes aparecendo na maré baixa da Ponta do Seixas, com a água rasa cheia de peixinhos e os barcos ancorados em volta."
-  },
-  {
     "id": "por-do-sol-praia-do-jacare",
     "nome": "Pôr do sol com Bolero no Jacaré",
     "cidade": "Cabedelo",
@@ -2608,20 +2594,6 @@ THIGAS_DADOS.pontos = [
     "texto": "O peão agarrado no touro pulando na arena, com o estádio iluminado e o público de chapéu."
   },
   {
-    "id": "vila-belmiro-a-casa-do-pele",
-    "nome": "Vila Belmiro, a casa do Pelé",
-    "cidade": "Santos",
-    "uf": "SP",
-    "pais": "BR",
-    "ibge": 3548500,
-    "categoria": "esporte",
-    "status": "falta",
-    "data": "",
-    "silhueta": "fotos/pontos/silhuetas/vila-belmiro-a-casa-do-pele.svg",
-    "foto": "",
-    "texto": "A fachada do Estádio Urbano Caldeira de frente: a parede de azulejinhos brancos com o nome do Santos, o escudo, os portões listrados de preto e branco e a calçada."
-  },
-  {
     "id": "thermas-dos-laranjais-em-olimpia",
     "nome": "Thermas dos Laranjais em Olímpia",
     "cidade": "Olímpia",
@@ -2787,7 +2759,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "chimarrao",
-    "nome": "Tomar chimarrão",
+    "nome": "Experimentar o Chimarrão",
     "cidade": "Porto Alegre",
     "uf": "RS",
     "pais": "BR",
@@ -11787,7 +11759,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "picaozinho",
-    "nome": "Piscinas naturais de Picãozinho",
+    "nome": "Piscinas Naturais de Seixas",
     "cidade": "João Pessoa",
     "uf": "PB",
     "pais": "BR",
@@ -11916,7 +11888,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "barco-no-guaiba",
-    "nome": "Passeio de barco pelo Guaíba",
+    "nome": "Passeio de Barco pelo Guaíba",
     "cidade": "Porto Alegre",
     "uf": "RS",
     "pais": "BR",
@@ -11945,40 +11917,6 @@ THIGAS_DADOS.pontos = [
     "silhueta": "fotos/pontos/silhuetas/dunas-da-joaquina.svg",
     "foto": "",
     "texto": ""
-  },
-  {
-    "id": "museu-ipiranga",
-    "nome": "Museu do Ipiranga",
-    "cidade": "São Paulo",
-    "uf": "SP",
-    "pais": "BR",
-    "ibge": 3550308,
-    "lat": -23.5855,
-    "lon": -46.6097,
-    "categoria": "museu",
-    "status": "fui",
-    "data": "2024-09-06",
-    "silhueta": "fotos/pontos/silhuetas/museu-do-ipiranga.svg",
-    "foto": "",
-    "ingresso": "museu-ipiranga-2024",
-    "texto": "O museu da Independência, no Parque da Independência."
-  },
-  {
-    "id": "museu-do-futebol",
-    "nome": "Museu do Futebol",
-    "cidade": "São Paulo",
-    "uf": "SP",
-    "pais": "BR",
-    "ibge": 3550308,
-    "lat": -23.5476,
-    "lon": -46.6653,
-    "categoria": "museu",
-    "status": "fui",
-    "data": "2023-07-29",
-    "silhueta": "fotos/pontos/silhuetas/museu-do-futebol.svg",
-    "foto": "",
-    "ingresso": "museu-futebol-2023",
-    "texto": "Embaixo das arquibancadas do Pacaembu."
   },
   {
     "id": "mercado-de-san-telmo",
