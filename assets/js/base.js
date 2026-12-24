@@ -11,7 +11,7 @@
   const T = (window.T = {});
   T.dados = D;
   // Versão dos arquivos: muda a cada atualização para o navegador não mostrar imagem antiga guardada
-  T.VERSAO = '2026-12-24a';
+  T.VERSAO = '2026-12-24b';
   T.arq = s => !s || /^(data:|blob:|https?:|#)/.test(s) ? s : s + (s.includes('?') ? '&' : '?') + 'v=' + T.VERSAO;
 
   // ---------- Estados ----------
@@ -59,7 +59,8 @@
   const RANK = { morei: 3, visitei: 2, passei: 1 };
   T.CATEGORIAS = {
     natureza: 'Natureza', praia: 'Praia', historia: 'Centro histórico', museu: 'Museu', arquitetura: 'Arquitetura',
-    religioso: 'Religioso', mirante: 'Mirante', parque: 'Parque', cidade: 'Cidade', vivencia: 'Vivência', outro: 'Outro'
+    religioso: 'Religioso', mirante: 'Mirante', parque: 'Parque', cidade: 'Cidade', vivencia: 'Vivência',
+    sabor: 'Comida e bebida', festa: 'Festa', esporte: 'Esporte', aventura: 'Aventura', outro: 'Outro'
   };
   T.TIPOS_INGRESSO = {
     jogo: 'Jogo', show: 'Show', museu: 'Museu', parque: 'Parque', teatro: 'Teatro', festival: 'Festival', passeio: 'Passeio', outro: 'Outro'

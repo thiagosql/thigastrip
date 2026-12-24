@@ -69,24 +69,35 @@
   const bytesDe = s => new TextEncoder().encode(s);
 
   // ======================= GitHub =======================
+  const espera = ms => new Promise(ok => setTimeout(ok, ms));
   async function api(cfg, caminho, opcoes) {
     opcoes = opcoes || {};
     const h = { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' };
     if (cfg.token) h.Authorization = 'Bearer ' + cfg.token;
     if (opcoes.body) h['Content-Type'] = 'application/json';
-    let r;
-    try {
-      r = await fetch(`https://api.github.com/repos/${cfg.repo}${caminho}`, { method: opcoes.method || 'GET', headers: h, body: opcoes.body ? JSON.stringify(opcoes.body) : undefined, cache: 'no-store' });
-    } catch (e) { throw new Error('Sem conexão com o GitHub. Confira a internet e tente de novo.'); }
-    const corpo = await r.json().catch(() => ({}));
-    if (!r.ok) throw erroGitHub(r.status, corpo, cfg, opcoes.method || 'GET');
-    return corpo;
+    for (let tentativa = 0; ; tentativa++) {
+      let r;
+      try {
+        r = await fetch(`https://api.github.com/repos/${cfg.repo}${caminho}`, { method: opcoes.method || 'GET', headers: h, body: opcoes.body ? JSON.stringify(opcoes.body) : undefined, cache: 'no-store' });
+      } catch (e) { throw new Error('Sem conexão com o GitHub. Confira a internet e tente de novo.'); }
+      const corpo = await r.json().catch(() => ({}));
+      // limite secundário (muitas criações por minuto): o GitHub pede uma pausa; espera e tenta de novo sozinho
+      const pausa = r.headers.get('retry-after');
+      if (!r.ok && (r.status === 403 || r.status === 429) && cfg.token && tentativa < 3 && (pausa || /secondary rate limit|abuse/i.test(String(corpo.message || '')))) {
+        const s = Math.min(180, Math.max(20, parseInt(pausa || '60', 10) || 60));
+        for (let falta = s; falta > 0; falta -= 5) { progresso(`O GitHub pediu uma pausa. Continuo sozinho em ${falta} segundos…`); await espera(Math.min(5, falta) * 1000); }
+        continue;
+      }
+      if (!r.ok) throw erroGitHub(r.status, corpo, cfg, opcoes.method || 'GET');
+      return corpo;
+    }
   }
   function erroGitHub(status, corpo, cfg, metodo) {
     const msg = String(corpo.message || '');
     if (status === 401) return new Error('O GitHub recusou o token: ele venceu ou foi colado errado. Crie outro e cole de novo.');
     if (/workflow/i.test(msg)) return new Error('O token não pode mexer na pasta .github/workflows. No GitHub, edite o token e dê Workflows: Read and write, ou escolha "Deixar como está" nesse arquivo.');
-    if (status === 403 && /rate limit/i.test(msg)) return new Error('O GitHub limitou as consultas sem token (60 por hora). Espere alguns minutos ou guarde um token.');
+    if ((status === 403 || status === 429) && /secondary rate limit|abuse/i.test(msg)) return new Error('O GitHub pediu para ir mais devagar (limite de envios por minuto). Espere uns 5 minutos e clique em Comparar e depois em enviar de novo.');
+    if (status === 403 && /rate limit/i.test(msg)) return new Error(cfg.token ? 'O GitHub limitou as consultas por agora. Espere alguns minutos e tente de novo.' : 'O GitHub limitou as consultas sem token (60 por hora). Espere alguns minutos ou guarde um token.');
     if (status === 403 || (status === 404 && metodo !== 'GET')) return new Error(`O token não tem permissão de escrita em ${cfg.repo}. No GitHub, dê a ele Contents: Read and write nesse repositório.`);
     if (status === 404) return new Error(`Não encontrei ${cfg.repo} (ramo ${cfg.ramo}) no GitHub. Confira o nome do repositório e do ramo.`);
     if (status === 409) return new Error('O repositório está vazio. Envie os arquivos uma vez pelo site do GitHub e volte aqui.');
@@ -288,26 +299,51 @@
     if (!mudouDados) comparar();
   }
 
+  // Arquivos de texto vão direto dentro da árvore, em poucos pedidos grandes: o GitHub aceita no máximo
+  // 80 criações por minuto e 500 por hora, então um pedido por arquivo trava em envios grandes.
+  // Só imagens e outros binários vão um a um (com uma pausa entre eles).
+  const EXT_TEXTO = /\.(svg|js|mjs|json|html?|css|md|txt|csv|xml|ya?ml|py|bat|cmd|sh|toml|ini)$|(^|\/)\.(gitignore|nojekyll|gitattributes)$/i;
+  const LOTE_BYTES = 1500000, LOTE_ITENS = 250;
   async function enviarPelaApi(cfg, itens) {
     progresso('Conferindo se o GitHub continua igual…');
     const ref = await api(cfg, `/git/ref/heads/${encodeURIComponent(cfg.ramo)}`);
     if (ref.object.sha !== ESTADO.commit) throw new Error('O GitHub mudou desde a comparação (o bot pode ter salvo algo). Clique em Comparar de novo.');
     const commit = await api(cfg, `/git/commits/${ESTADO.commit}`);
-    const arvore = [];
-    let i = 0;
+    const lotes = [[]];
+    let tamLote = 0;
+    const guardar = (entrada, tam) => {
+      const atual = lotes[lotes.length - 1];
+      if (atual.length && (tamLote + tam > LOTE_BYTES || atual.length >= LOTE_ITENS)) { lotes.push([]); tamLote = 0; }
+      lotes[lotes.length - 1].push(entrada);
+      tamLote += tam;
+    };
+    const utf8 = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true });
+    let i = 0, blobs = 0;
     for (const it of itens) {
       i++;
-      if (it.acao === 'apagar-la') { arvore.push({ path: it.caminho, mode: it.modo || '100644', type: 'blob', sha: null }); continue; }
-      progresso(`Enviando ${num(i)} de ${num(itens.length)}: ${it.caminho}`);
+      const modo = it.modo || '100644';
+      if (it.acao === 'apagar-la') { guardar({ path: it.caminho, mode: modo, type: 'blob', sha: null }, 200); continue; }
+      if (i % 20 === 0 || i === itens.length) progresso(`Preparando ${num(i)} de ${num(itens.length)}: ${it.caminho}`);
       const bytes = it.bytes || await lerLocal(it.caminho);
+      let conteudo = null;
+      if (EXT_TEXTO.test(it.caminho)) { try { conteudo = utf8.decode(bytes); } catch (e) { conteudo = null; } }
+      if (conteudo !== null && !conteudo.includes('\u0000')) { guardar({ path: it.caminho, mode: modo, type: 'blob', content: conteudo }, bytes.length + 200); continue; }
+      if (blobs++) await espera(900);
+      progresso(`Enviando ${num(i)} de ${num(itens.length)}: ${it.caminho}`);
       const blob = await api(cfg, '/git/blobs', { method: 'POST', body: { content: paraBase64(bytes), encoding: 'base64' } });
-      arvore.push({ path: it.caminho, mode: it.modo || '100644', type: 'blob', sha: blob.sha });
+      guardar({ path: it.caminho, mode: modo, type: 'blob', sha: blob.sha }, 200);
+    }
+    let arvore = commit.tree.sha;
+    const partes = lotes.filter(l => l.length);
+    for (let k = 0; k < partes.length; k++) {
+      progresso(partes.length > 1 ? `Montando o commit: parte ${k + 1} de ${partes.length}…` : 'Montando o commit…');
+      if (k) await espera(700);
+      arvore = (await api(cfg, '/git/trees', { method: 'POST', body: { base_tree: arvore, tree: partes[k] } })).sha;
     }
     progresso('Fazendo o commit…');
-    const nova = await api(cfg, '/git/trees', { method: 'POST', body: { base_tree: commit.tree.sha, tree: arvore } });
     const nomes = itens.map(x => x.caminho.split('/').pop());
     const mensagem = `Painel: ${itens.length === 1 ? itens[0].caminho : `${itens.length} arquivos (${nomes.slice(0, 4).join(', ')}${nomes.length > 4 ? '…' : ''})`}`;
-    const novo = await api(cfg, '/git/commits', { method: 'POST', body: { message: mensagem, tree: nova.sha, parents: [ESTADO.commit] } });
+    const novo = await api(cfg, '/git/commits', { method: 'POST', body: { message: mensagem, tree: arvore, parents: [ESTADO.commit] } });
     await api(cfg, `/git/refs/heads/${encodeURIComponent(cfg.ramo)}`, { method: 'PATCH', body: { sha: novo.sha } });
   }
 
