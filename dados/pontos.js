@@ -1610,7 +1610,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "hot-park-em-rio-quente",
-    "nome": "Hot Park em Rio Quente",
+    "nome": "Hot Park",
     "cidade": "Rio Quente",
     "uf": "GO",
     "pais": "BR",
