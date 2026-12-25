@@ -1528,11 +1528,12 @@ THIGAS_DADOS.pontos = [
     "pais": "BR",
     "ibge": 5300108,
     "categoria": "arquitetura",
-    "status": "falta",
-    "data": "",
+    "status": "fui",
+    "data": "2024",
     "silhueta": "fotos/pontos/silhuetas/praca-dos-tres-poderes.svg",
     "foto": "",
-    "texto": "Os Dois Candangos de bronze em primeiro plano, as torres gêmeas e as cúpulas do Congresso atrás e a bandeira enorme no mastro."
+    "texto": "Os Dois Candangos de bronze em primeiro plano, as torres gêmeas e as cúpulas do Congresso atrás e a bandeira enorme no mastro.",
+    "naAba": false
   },
   {
     "id": "palacio-da-alvorada",
@@ -1542,11 +1543,12 @@ THIGAS_DADOS.pontos = [
     "pais": "BR",
     "ibge": 5300108,
     "categoria": "arquitetura",
-    "status": "falta",
-    "data": "",
+    "status": "fui",
+    "data": "2024",
     "silhueta": "fotos/pontos/silhuetas/palacio-da-alvorada.svg",
     "foto": "",
-    "texto": "As colunas brancas de Niemeyer na frente da caixa de vidro do Alvorada, refletidas no espelho d'água, com as emas no gramado."
+    "texto": "As colunas brancas de Niemeyer na frente da caixa de vidro do Alvorada, refletidas no espelho d'água, com as emas no gramado.",
+    "naAba": false
   },
   {
     "id": "chapada-dos-veadeiros",
