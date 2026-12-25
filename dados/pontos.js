@@ -1008,7 +1008,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/centro-historico-de-sao-luis.svg",
     "foto": "",
-    "texto": ""
+    "texto": "",
+    "naAba": false
   },
   {
     "id": "ver-o-bumba-meu-boi-em-sao-luis",
@@ -1577,7 +1578,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/vale-da-lua.svg",
     "foto": "",
-    "texto": "As rochas cinzentas lisas e cheias de buracos redondos, esculpidas pelo Rio São Miguel, com a água verde correndo nas fendas."
+    "texto": "As rochas cinzentas lisas e cheias de buracos redondos, esculpidas pelo Rio São Miguel, com a água verde correndo nas fendas.",
+    "naAba": false
   },
   {
     "id": "cachoeira-santa-barbara",
