@@ -979,7 +979,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/sobrevoar-os-lencois-maranhenses.svg",
     "foto": "",
-    "texto": "O voo de teco-teco no fim da tarde sobre as dunas brancas e as lagoas azuis e verdes."
+    "texto": "O voo de teco-teco no fim da tarde sobre as dunas brancas e as lagoas azuis e verdes.",
+    "naAba": false
   },
   {
     "id": "rio-preguicas",

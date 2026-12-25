@@ -11,7 +11,7 @@
   const T = (window.T = {});
   T.dados = D;
   // Versão dos arquivos: muda a cada atualização para o navegador não mostrar imagem antiga guardada
-  T.VERSAO = '2026-12-25b';
+  T.VERSAO = '2026-12-25c';
   T.arq = s => !s || /^(data:|blob:|https?:|#)/.test(s) ? s : s + (s.includes('?') ? '&' : '?') + 'v=' + T.VERSAO;
 
   // ---------- Estados ----------
