@@ -1880,7 +1880,7 @@ THIGAS_DADOS.pontos = [
     "pais": "BR",
     "ibge": 3202405,
     "categoria": "praia",
-    "status": "falta",
+    "status": "fui",
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/praias-de-guarapari.svg",
     "foto": "",
