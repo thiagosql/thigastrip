@@ -1109,7 +1109,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/vale-dos-dinossauros.svg",
     "foto": "",
-    "texto": "As pegadas fósseis de três dedos na laje do leito do Rio do Peixe, com a réplica do dinossauro e os mandacarus em volta."
+    "texto": "As pegadas fósseis de três dedos na laje do leito do Rio do Peixe, com a réplica do dinossauro e os mandacarus em volta.",
+    "naAba": false
   },
   {
     "id": "ilha-de-areia-vermelha",
@@ -11779,7 +11780,8 @@ THIGAS_DADOS.pontos = [
     "data": "2025",
     "silhueta": "fotos/pontos/silhuetas/praia-de-coqueirinho.svg",
     "foto": "",
-    "texto": ""
+    "texto": "",
+    "naAba": false
   },
   {
     "id": "farol-do-cabo-branco",
