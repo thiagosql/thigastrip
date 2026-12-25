@@ -968,6 +968,20 @@ THIGAS_DADOS.pontos = [
     "texto": "Dunas brancas com lagoas de água da chuva, mais cheias no meio do ano."
   },
   {
+    "id": "sobrevoar-os-lencois-maranhenses",
+    "nome": "Sobrevoar os Lençóis Maranhenses",
+    "cidade": "Barreirinhas",
+    "uf": "MA",
+    "pais": "BR",
+    "ibge": 2101707,
+    "categoria": "aventura",
+    "status": "falta",
+    "data": "",
+    "silhueta": "fotos/pontos/silhuetas/sobrevoar-os-lencois-maranhenses.svg",
+    "foto": "",
+    "texto": "O voo de teco-teco no fim da tarde sobre as dunas brancas e as lagoas azuis e verdes."
+  },
+  {
     "id": "rio-preguicas",
     "nome": "Passeio de barco no Rio Preguiças",
     "cidade": "Barreirinhas",
@@ -1011,7 +1025,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "cachoeiras-da-chapada-das-mesas",
-    "nome": "Cachoeiras da Chapada das Mesas",
+    "nome": "Parque Nacional da Chapada das Mesas",
     "cidade": "Carolina",
     "uf": "MA",
     "pais": "BR",
@@ -1021,7 +1035,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/cachoeiras-da-chapada-das-mesas.svg",
     "foto": "",
-    "texto": "A cachoeira larga de São Romão no Rio Farinha, com os morros de topo reto da Chapada das Mesas no horizonte."
+    "texto": "A estrada reta rumo ao Morro do Chapéu, os morros de topo reto e o cerrado de Carolina, com cachoeiras e poços pelo caminho."
   },
   {
     "id": "tomar-guarana-jesus",
