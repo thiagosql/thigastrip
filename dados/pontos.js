@@ -2797,7 +2797,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/cascata-do-caracol-em-canela.svg",
     "foto": "",
-    "texto": "A queda de 131 metros caindo no vale fundo cercado de araucárias, vista do mirante, com o bondinho aéreo atravessando."
+    "texto": "A queda de 131 metros caindo no vale fundo cercado de araucárias, vista do mirante, com o bondinho aéreo atravessando.",
+    "naAba": false
   },
   {
     "id": "catedral-de-pedra",
@@ -2827,7 +2828,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/canion-itaimbezinho.svg",
     "foto": "",
-    "texto": "O cânion estreito de paredões retos de 700 metros, com as cascatas caindo das bordas e os campos de cima da serra com araucárias."
+    "texto": "O cânion estreito de paredões retos de 700 metros, com as cascatas caindo das bordas e os campos de cima da serra com araucárias.",
+    "naAba": false
   },
   {
     "id": "canion-fortaleza",
@@ -2841,7 +2843,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/canion-fortaleza.svg",
     "foto": "",
-    "texto": "A Pedra do Segredo equilibrada na borda do Cânion Fortaleza, com o mar de nuvens lá embaixo e o litoral ao longe."
+    "texto": "A Pedra do Segredo equilibrada na borda do Cânion Fortaleza, com o mar de nuvens lá embaixo e o litoral ao longe.",
+    "naAba": false
   },
   {
     "id": "vinicolas-do-vale-dos-vinhedos",
@@ -2883,7 +2886,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/ruinas-de-sao-miguel-das-missoes.svg",
     "foto": "",
-    "texto": "A fachada de pedra vermelha da igreja jesuíta em ruínas de São Miguel Arcanjo, com o pórtico de arcos e a torre."
+    "texto": "A fachada de pedra vermelha da igreja jesuíta em ruínas de São Miguel Arcanjo, com o pórtico de arcos e a torre.",
+    "naAba": false
   },
   {
     "id": "comer-churrasco-de-fogo-de-chao",
@@ -11841,7 +11845,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "vinicola-jolimont",
-    "nome": "Vinícola Jolimont",
+    "nome": "Vitivinícola Jolimont",
     "cidade": "Canela",
     "uf": "RS",
     "pais": "BR",
