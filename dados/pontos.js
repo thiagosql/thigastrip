@@ -1920,14 +1920,14 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "praca-tiradentes-em-ouro-preto",
-    "nome": "Praça Tiradentes em Ouro Preto",
+    "nome": "Praça Tiradentes",
     "cidade": "Ouro Preto",
     "uf": "MG",
     "pais": "BR",
     "ibge": 3146107,
     "categoria": "historia",
-    "status": "falta",
-    "data": "",
+    "status": "fui",
+    "data": "2023",
     "silhueta": "fotos/pontos/silhuetas/praca-tiradentes-em-ouro-preto.svg",
     "foto": "",
     "texto": "A praça de pedra com a coluna e a estátua de Tiradentes, o Museu da Inconfidência de um lado e o Palácio dos Governadores do outro."
