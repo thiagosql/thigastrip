@@ -11993,7 +11993,7 @@ THIGAS_DADOS.pontos = [
     "lat": 18.4655,
     "lon": -66.1167,
     "categoria": "historia",
-    "status": "quero",
+    "status": "falta",
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/velha-san-juan.svg",
     "foto": "",
