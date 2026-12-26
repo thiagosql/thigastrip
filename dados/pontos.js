@@ -2269,8 +2269,8 @@ THIGAS_DADOS.pontos = [
     "pais": "BR",
     "ibge": 3304557,
     "categoria": "mirante",
-    "status": "falta",
-    "data": "",
+    "status": "fui",
+    "data": "2023",
     "silhueta": "fotos/pontos/silhuetas/por-do-sol-no-arpoador.svg",
     "foto": "",
     "texto": "A turma sentada na pedra do Arpoador aplaudindo o sol que se põe atrás do Morro Dois Irmãos."
