@@ -11834,7 +11834,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "vidigal",
-    "nome": "Bar da Laje no Vidigal",
+    "nome": "Vidigal",
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "pais": "BR",
@@ -11846,7 +11846,23 @@ THIGAS_DADOS.pontos = [
     "data": "2023",
     "silhueta": "fotos/pontos/silhuetas/vidigal.svg",
     "foto": "",
-    "texto": "O Bar da Laje no alto do Vidigal: o terraço com a mesa e os banquinhos de madeira, o varal de lampadinhas e o guarda-corpo de vidro, de frente para o Morro Dois Irmãos, as casas do Vidigal descendo a encosta e a curva da praia do Leblon e de Ipanema."
+    "texto": "O Vidigal pendurado na encosta do Morro Dois Irmãos: as casinhas coloridas empilhadas morro abaixo até o mar, a mata no alto e o oceano azul com a Ilha Rasa lá longe."
+  },
+  {
+    "id": "comer-biscoito-globo-na-praia",
+    "nome": "Comer biscoito Globo na praia",
+    "cidade": "Rio de Janeiro",
+    "uf": "RJ",
+    "pais": "BR",
+    "ibge": 3304557,
+    "lat": -22.9711,
+    "lon": -43.1822,
+    "categoria": "sabor",
+    "status": "falta",
+    "data": "",
+    "silhueta": "fotos/pontos/silhuetas/comer-biscoito-globo-na-praia.svg",
+    "foto": "",
+    "texto": "O saquinho de papel de biscoito de polvilho, o clássico das areias do Rio, com as rosquinhas crocantes na canga, o mate gelado com limão e o mar de Copacabana atrás."
   },
   {
     "id": "arraial-do-cabo",

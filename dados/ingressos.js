@@ -9,6 +9,564 @@
 window.THIGAS_DADOS = window.THIGAS_DADOS || {};
 THIGAS_DADOS.ingressos = [
   {
+    "id": "atletico-montevideo-city-torque-2026",
+    "titulo": "Atlético-MG x Montevideo City Torque",
+    "tipo": "jogo",
+    "competicao": "Copa Sul-Americana 2026, semifinal, jogo de ida",
+    "placar": "3 x 0",
+    "data": "2026-10-14",
+    "hora": "19:00",
+    "local": "Arena MRV",
+    "estadio": "arena-mrv",
+    "cidade": "Belo Horizonte",
+    "uf": "MG",
+    "pais": "BR",
+    "ibge": 3106200,
+    "lat": -19.93003,
+    "lon": -44.01388,
+    "setor": "Inter Leste, portões 05 e 12, bloco 332, linha N, assento 8, inteira",
+    "valor": 81.55,
+    "moeda": "BRL",
+    "imagem": "fotos/ingressos/atletico-montevideo-city-torque-2026.webp",
+    "programacao": [
+      {
+        "palco": "Jogo",
+        "hora": "19:00",
+        "atracao": "Início da partida"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "37'",
+        "atracao": "Gol do Atlético: Reinier (1 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "42'",
+        "atracao": "Gol do Atlético: Bernard (2 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "80'",
+        "atracao": "Gol do Atlético: Thiago Borbas (3 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Atlético-MG 3 x 0 Montevideo City Torque, com dois gols do Galo anulados"
+      }
+    ],
+    "nota": "38.020 torcedores. Na volta, em Montevidéu, o Galo perdeu por 2 x 0 e foi à final contra o Boca Juniors. Comprado em 29/09/2026."
+  },
+  {
+    "id": "atletico-gremio-2026",
+    "titulo": "Atlético-MG x Grêmio",
+    "tipo": "jogo",
+    "competicao": "Copa do Brasil 2026, semifinal, jogo de volta",
+    "placar": "1 x 1",
+    "data": "2026-11-07",
+    "hora": "18:00",
+    "local": "Arena MRV",
+    "estadio": "arena-mrv",
+    "cidade": "Belo Horizonte",
+    "uf": "MG",
+    "pais": "BR",
+    "ibge": 3106200,
+    "lat": -19.93003,
+    "lon": -44.01388,
+    "setor": "Inter Leste, portões 05 e 12, bloco 326, linha N, assento 26, inteira",
+    "valor": 99.05,
+    "moeda": "BRL",
+    "imagem": "fotos/ingressos/atletico-gremio-2026.webp",
+    "programacao": [
+      {
+        "palco": "Jogo",
+        "hora": "18:00",
+        "atracao": "Início com cerca de 10 minutos de atraso, pela fumaça dos sinalizadores. Na ida, 2 x 0 Grêmio"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "25'",
+        "atracao": "Gol do Atlético: Renan Lodi, da entrada da área, com passe de Bernard (1 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "1º tempo",
+        "atracao": "Gol do Grêmio: Carlos Vinícius (1 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Atlético-MG 1 x 1 Grêmio, e o Grêmio na final"
+      }
+    ],
+    "nota": "Comprado em 05/10/2026."
+  },
+  {
+    "id": "atletico-mirassol-2026",
+    "titulo": "Atlético-MG x Mirassol",
+    "tipo": "jogo",
+    "competicao": "Campeonato Brasileiro 2026, 16ª rodada",
+    "placar": "3 x 1",
+    "data": "2026-05-16",
+    "hora": "18:30",
+    "local": "Arena MRV",
+    "estadio": "arena-mrv",
+    "cidade": "Belo Horizonte",
+    "uf": "MG",
+    "pais": "BR",
+    "ibge": 3106200,
+    "lat": -19.93003,
+    "lon": -44.01388,
+    "setor": "Inter Leste, portões 05 e 12, bloco 331, linha J, assento 8, inteira",
+    "valor": 29.9,
+    "moeda": "BRL",
+    "imagem": "fotos/ingressos/atletico-mirassol-2026.webp",
+    "programacao": [
+      {
+        "palco": "Jogo",
+        "hora": "18:30",
+        "atracao": "Início da partida"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "17'",
+        "atracao": "Gol do Atlético: Alan Minda (1 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "40'",
+        "atracao": "Gol do Mirassol: Willian Machado, de cabeça (1 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "61'",
+        "atracao": "Gol do Atlético: Maycon, de pênalti (2 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "82'",
+        "atracao": "Gol do Atlético: Cissé, o primeiro dele como profissional (3 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Atlético-MG 3 x 1 Mirassol"
+      }
+    ],
+    "nota": "20.027 torcedores. Comprado em 15/05/2026, um dia antes do jogo."
+  },
+  {
+    "id": "atletico-santos-2025",
+    "titulo": "Atlético-MG x Santos",
+    "tipo": "jogo",
+    "competicao": "Campeonato Brasileiro 2025, 23ª rodada",
+    "placar": "1 x 1",
+    "data": "2025-09-14",
+    "hora": "16:00",
+    "local": "Arena MRV",
+    "estadio": "arena-mrv",
+    "cidade": "Belo Horizonte",
+    "uf": "MG",
+    "pais": "BR",
+    "ibge": 3106200,
+    "lat": -19.93003,
+    "lon": -44.01388,
+    "setor": "Inter Leste, portão 12, bloco 325, linha BB, assento 7, inteira",
+    "valor": 33.6,
+    "moeda": "BRL",
+    "imagem": "fotos/ingressos/atletico-santos-2025.webp",
+    "programacao": [
+      {
+        "palco": "Jogo",
+        "hora": "16:00",
+        "atracao": "Início da partida, com Neymar em campo pelo Santos"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "55'",
+        "atracao": "Zé Ivaldo, do Santos, expulso"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "59'",
+        "atracao": "Gol do Atlético: Igor Gomes (1 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "87'",
+        "atracao": "Gol do Santos: Tiquinho Soares, de pênalti (1 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Atlético-MG 1 x 1 Santos"
+      }
+    ],
+    "nota": "38.262 torcedores. Comprado em 13/09/2025 junto com outros dois ingressos; aqui fica só o meu."
+  },
+  {
+    "id": "atletico-cruzeiro-2025",
+    "titulo": "Atlético-MG x Cruzeiro",
+    "tipo": "jogo",
+    "competicao": "Copa do Brasil 2025, quartas de final, jogo de ida",
+    "placar": "0 x 2",
+    "data": "2025-08-27",
+    "hora": "19:30",
+    "local": "Arena MRV",
+    "estadio": "arena-mrv",
+    "cidade": "Belo Horizonte",
+    "uf": "MG",
+    "pais": "BR",
+    "ibge": 3106200,
+    "lat": -19.93003,
+    "lon": -44.01388,
+    "setor": "Inter Leste, portões 05, 06, 12, 19 e 20, bloco 324, linha X, assento 31, inteira",
+    "valor": 70,
+    "moeda": "BRL",
+    "imagem": "fotos/ingressos/atletico-cruzeiro-2025.webp",
+    "programacao": [
+      {
+        "palco": "Jogo",
+        "hora": "19:30",
+        "atracao": "Início do clássico"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "50'",
+        "atracao": "Gol do Cruzeiro: Fabrício Bruno, um golaço (0 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "64'",
+        "atracao": "Gol do Cruzeiro: Kaio Jorge, com passe de Fabrício Bruno (0 x 2)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Atlético-MG 0 x 2 Cruzeiro"
+      }
+    ],
+    "nota": "44.286 torcedores. Comprado em 20/08/2025."
+  },
+  {
+    "id": "atletico-flamengo-2025",
+    "titulo": "Atlético-MG x Flamengo",
+    "tipo": "jogo",
+    "competicao": "Copa do Brasil 2025, oitavas de final, jogo de volta",
+    "placar": "0 x 1 (4 x 3 nos pênaltis)",
+    "data": "2025-08-06",
+    "hora": "19:00",
+    "local": "Arena MRV",
+    "estadio": "arena-mrv",
+    "cidade": "Belo Horizonte",
+    "uf": "MG",
+    "pais": "BR",
+    "ibge": 3106200,
+    "lat": -19.93003,
+    "lon": -44.01388,
+    "setor": "Inter Sul, setor sem cadeiras, portão 11, bloco 344, assento livre, inteira",
+    "valor": 73.85,
+    "moeda": "BRL",
+    "imagem": "fotos/ingressos/atletico-flamengo-2025.webp",
+    "programacao": [
+      {
+        "palco": "Jogo",
+        "hora": "19:00",
+        "atracao": "Início da partida. Na ida, 1 x 0 Galo no Maracanã"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "21'",
+        "atracao": "Gol do Flamengo: Everton Cebolinha (0 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Pênaltis",
+        "atracao": "Everson defende a cobrança de Samuel Lino e bate o pênalti decisivo"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Atlético-MG 0 (4) x (3) 1 Flamengo, Galo nas quartas"
+      }
+    ],
+    "nota": "38.873 torcedores. Comprado em 14/07/2025 junto com outro ingresso; aqui fica só o meu."
+  },
+  {
+    "id": "atletico-america-2025",
+    "titulo": "Atlético-MG x América-MG",
+    "tipo": "jogo",
+    "competicao": "Campeonato Mineiro 2025, final, jogo de ida",
+    "placar": "4 x 0",
+    "data": "2025-03-08",
+    "hora": "16:30",
+    "local": "Mineirão",
+    "estadio": "mineirao",
+    "cidade": "Belo Horizonte",
+    "uf": "MG",
+    "pais": "BR",
+    "ibge": 3106200,
+    "lat": -19.86583,
+    "lon": -43.97083,
+    "setor": "Laranja Superior, portão F, bloco 336, linha N, inteira",
+    "valor": 52.5,
+    "moeda": "BRL",
+    "imagem": "fotos/ingressos/atletico-america-2025.webp",
+    "programacao": [
+      {
+        "palco": "Jogo",
+        "hora": "16:30",
+        "atracao": "Início da partida"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "8'",
+        "atracao": "Gol do Atlético: Jori, contra (1 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "41'",
+        "atracao": "Gol do Atlético: Lyanco, de cabeça (2 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "48'",
+        "atracao": "Gol do Atlético: Lyanco, de novo de cabeça (3 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "63'",
+        "atracao": "Gol do Atlético: Rony (4 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Atlético-MG 4 x 0 América e o grito de hexacampeão"
+      }
+    ],
+    "nota": "47.036 torcedores. Na volta o Galo perdeu por 1 x 0 e ficou com o hexacampeonato mineiro."
+  },
+  {
+    "id": "atletico-flamengo-2024",
+    "titulo": "Atlético-MG x Flamengo",
+    "tipo": "jogo",
+    "competicao": "Copa do Brasil 2024, final, jogo de volta",
+    "placar": "0 x 1",
+    "data": "2024-11-10",
+    "hora": "16:00",
+    "local": "Arena MRV",
+    "estadio": "arena-mrv",
+    "cidade": "Belo Horizonte",
+    "uf": "MG",
+    "pais": "BR",
+    "ibge": 3106200,
+    "lat": -19.93003,
+    "lon": -44.01388,
+    "setor": "Inter Leste, portões 06 e 12, bloco 333, linha M, assento 13, inteira",
+    "valor": 243.95,
+    "moeda": "BRL",
+    "imagem": "fotos/ingressos/atletico-flamengo-2024.webp",
+    "programacao": [
+      {
+        "palco": "Jogo",
+        "hora": "16:00",
+        "atracao": "Início da primeira final da história da Arena MRV. Na ida, 3 x 1 Flamengo"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "82'",
+        "atracao": "Gol do Flamengo: Gonzalo Plata, em contra-ataque (0 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Atlético-MG 0 x 1 Flamengo, que ficou com a taça"
+      }
+    ],
+    "nota": "Público recorde de 44.876 pessoas na Arena MRV."
+  },
+  {
+    "id": "atletico-vasco-2024",
+    "titulo": "Atlético-MG x Vasco",
+    "tipo": "jogo",
+    "competicao": "Copa do Brasil 2024, semifinal, jogo de ida",
+    "placar": "2 x 1",
+    "data": "2024-10-02",
+    "hora": "19:15",
+    "local": "Arena MRV",
+    "estadio": "arena-mrv",
+    "cidade": "Belo Horizonte",
+    "uf": "MG",
+    "pais": "BR",
+    "ibge": 3106200,
+    "lat": -19.93003,
+    "lon": -44.01388,
+    "setor": "Inter Sul, setor sem cadeiras, portões 11 e 15, bloco 343, linha Q, assento 3, inteira",
+    "valor": 75.95,
+    "moeda": "BRL",
+    "imagem": "fotos/ingressos/atletico-vasco-2024.webp",
+    "programacao": [
+      {
+        "palco": "Jogo",
+        "hora": "19:15",
+        "atracao": "Início da partida"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "1º tempo",
+        "atracao": "Gol do Vasco: Philippe Coutinho (0 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "1º tempo",
+        "atracao": "Gol do Atlético: Guilherme Arana, com passe de Hulk (1 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "1º tempo",
+        "atracao": "Gol do Atlético: Paulinho, ex-Vasco (2 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Atlético-MG 2 x 1 Vasco, de virada"
+      }
+    ],
+    "nota": "42.039 torcedores. Na volta, 1 x 1 em São Januário e o Galo na final."
+  },
+  {
+    "id": "atletico-sao-paulo-2024",
+    "titulo": "Atlético-MG x São Paulo",
+    "tipo": "jogo",
+    "competicao": "Copa do Brasil 2024, quartas de final, jogo de volta",
+    "placar": "0 x 0",
+    "data": "2024-09-12",
+    "hora": "21:45",
+    "local": "Arena MRV",
+    "estadio": "arena-mrv",
+    "cidade": "Belo Horizonte",
+    "uf": "MG",
+    "pais": "BR",
+    "ibge": 3106200,
+    "lat": -19.93003,
+    "lon": -44.01388,
+    "setor": "Inter Leste, portão 12, bloco 332, inteira",
+    "valor": 75.25,
+    "moeda": "BRL",
+    "imagem": "fotos/ingressos/atletico-sao-paulo-2024.webp",
+    "programacao": [
+      {
+        "palco": "Jogo",
+        "hora": "21:45",
+        "atracao": "Início da partida. Na ida, 1 x 0 Galo no Morumbis, gol de Battaglia"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "3'",
+        "atracao": "Otávio sente o ombro e sai para a entrada de Bruno Fuchs"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Atlético-MG 0 x 0 São Paulo, Galo na semifinal"
+      }
+    ],
+    "nota": "41.552 torcedores."
+  },
+  {
+    "id": "atletico-fluminense-2024",
+    "titulo": "Atlético-MG x Fluminense",
+    "tipo": "jogo",
+    "competicao": "Campeonato Brasileiro 2024, 24ª rodada",
+    "placar": "0 x 2",
+    "data": "2024-08-24",
+    "hora": "21:00",
+    "local": "Mineirão",
+    "estadio": "mineirao",
+    "cidade": "Belo Horizonte",
+    "uf": "MG",
+    "pais": "BR",
+    "ibge": 3106200,
+    "lat": -19.86583,
+    "lon": -43.97083,
+    "setor": "Laranja Inferior, portão F, bloco 141, linha V, inteira",
+    "valor": 46.67,
+    "moeda": "BRL",
+    "imagem": "fotos/ingressos/atletico-fluminense-2024.webp",
+    "programacao": [
+      {
+        "palco": "Jogo",
+        "hora": "21:00",
+        "atracao": "Início da partida, a volta do Galo ao Mineirão depois de oito meses"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "1º tempo",
+        "atracao": "Gol do Fluminense: Serna (0 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "2º tempo",
+        "atracao": "Gol do Fluminense: Arias (0 x 2)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Atlético-MG 0 x 2 Fluminense"
+      }
+    ],
+    "nota": "32.068 torcedores."
+  },
+  {
+    "id": "atletico-corinthians-2024",
+    "titulo": "Atlético-MG x Corinthians",
+    "tipo": "jogo",
+    "competicao": "Campeonato Brasileiro 2024, 20ª rodada",
+    "placar": "2 x 1",
+    "data": "2024-07-28",
+    "hora": "19:00",
+    "local": "Arena MRV",
+    "estadio": "arena-mrv",
+    "cidade": "Belo Horizonte",
+    "uf": "MG",
+    "pais": "BR",
+    "ibge": 3106200,
+    "lat": -19.93003,
+    "lon": -44.01388,
+    "setor": "Inter Sul, setor sem cadeiras, portões 11 e 15, bloco 344, linha R, assento 9, inteira",
+    "valor": 45,
+    "moeda": "BRL",
+    "imagem": "fotos/ingressos/atletico-corinthians-2024.webp",
+    "programacao": [
+      {
+        "palco": "Jogo",
+        "hora": "19:00",
+        "atracao": "Início da partida"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "1º tempo",
+        "atracao": "Gol do Atlético: Hulk, de pênalti (1 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "1º tempo",
+        "atracao": "Gol do Corinthians: Yuri Alberto (1 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "2º tempo",
+        "atracao": "Gol do Atlético: Hulk, de novo de pênalti (2 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Atlético-MG 2 x 1 Corinthians, com Lyanco expulso no fim"
+      }
+    ],
+    "nota": "44.048 torcedores, recorde da Arena MRV na época."
+  },
+  {
     "id": "atletico-cruzeiro-2026",
     "titulo": "Atlético-MG x Cruzeiro",
     "tipo": "jogo",
@@ -29,12 +587,36 @@ THIGAS_DADOS.ingressos = [
     "moeda": "BRL",
     "imagem": "fotos/ingressos/atletico-cruzeiro-2026.webp",
     "programacao": [
-      { "palco": "Jogo", "hora": "21:00", "atracao": "Início da partida. Na ida, 1 x 1 no Mineirão" },
-      { "palco": "Jogo", "hora": "29'", "atracao": "Gol do Cruzeiro: Kaio Jorge, de pênalti (0 x 1)" },
-      { "palco": "Jogo", "hora": "60'", "atracao": "Villalba, do Cruzeiro, expulso com o segundo amarelo" },
-      { "palco": "Jogo", "hora": "77'", "atracao": "Gol do Atlético: Victor Hugo, com passe de Fred (1 x 1)" },
-      { "palco": "Jogo", "hora": "88'", "atracao": "Gol do Atlético: Fred, da entrada da área (2 x 1)" },
-      { "palco": "Jogo", "hora": "Final", "atracao": "Atlético-MG 2 x 1 Cruzeiro, classificado para a semifinal" }
+      {
+        "palco": "Jogo",
+        "hora": "21:00",
+        "atracao": "Início da partida. Na ida, 1 x 1 no Mineirão"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "29'",
+        "atracao": "Gol do Cruzeiro: Kaio Jorge, de pênalti (0 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "60'",
+        "atracao": "Villalba, do Cruzeiro, expulso com o segundo amarelo"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "77'",
+        "atracao": "Gol do Atlético: Victor Hugo, com passe de Fred (1 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "88'",
+        "atracao": "Gol do Atlético: Fred, da entrada da área (2 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Atlético-MG 2 x 1 Cruzeiro, classificado para a semifinal"
+      }
     ],
     "nota": "Mais de 42 mil torcedores, o maior público da Arena MRV em 2026. Comprado em 25/08/2026, o dia do jogo de ida."
   },
@@ -58,10 +640,26 @@ THIGAS_DADOS.ingressos = [
     "cambio": "1 R$ = 267,94 ARS em 13/02/2026, último dia útil antes do show",
     "imagem": "fotos/ingressos/bad-bunny-2026.webp",
     "programacao": [
-      { "palco": "Estádio", "hora": "16:00", "atracao": "Abertura dos portões" },
-      { "palco": "Estádio", "hora": "Abertura", "atracao": "Chuwi, banda porto-riquenha" },
-      { "palco": "Estádio", "hora": "20:00", "atracao": "Bad Bunny, uma hora mais cedo por causa da previsão de chuva" },
-      { "palco": "La Casita", "hora": "Durante", "atracao": "Cazzu canta Con Otra e, com Duki e Khea, Loca Remix" }
+      {
+        "palco": "Estádio",
+        "hora": "16:00",
+        "atracao": "Abertura dos portões"
+      },
+      {
+        "palco": "Estádio",
+        "hora": "Abertura",
+        "atracao": "Chuwi, banda porto-riquenha"
+      },
+      {
+        "palco": "Estádio",
+        "hora": "20:00",
+        "atracao": "Bad Bunny, uma hora mais cedo por causa da previsão de chuva"
+      },
+      {
+        "palco": "La Casita",
+        "hora": "Durante",
+        "atracao": "Cazzu canta Con Otra e, com Duki e Khea, Loca Remix"
+      }
     ],
     "nota": "ARS 95.000 da entrada mais ARS 14.250 de taxa de serviço. Comprado em maio de 2025, na pré-venda. Foi o segundo dos três shows no Monumental, no dia de São Valentim."
   },
@@ -86,10 +684,26 @@ THIGAS_DADOS.ingressos = [
     "fonteValor": "Preço exato não encontrado. Na BDA 5 Anos, também pela Ticket360, a entrada mais barata custava R$ 40",
     "imagem": "fotos/ingressos/bda-7-anos-2023.webp",
     "programacao": [
-      { "palco": "Juventus", "hora": "16:00", "atracao": "Abertura" },
-      { "palco": "Octógono", "hora": "Depois", "atracao": "Batalhas de trios: 10 trios e R$ 100 mil em prêmios" },
-      { "palco": "Palco", "hora": "Durante", "atracao": "Participação especial do Orochi" },
-      { "palco": "Octógono", "hora": "Final", "atracao": "Jotapê, Neo e Big Mike campeões, 3 x 0 em Guri, Barreto e Noventa. Jotapê foi o MVP" }
+      {
+        "palco": "Juventus",
+        "hora": "16:00",
+        "atracao": "Abertura"
+      },
+      {
+        "palco": "Octógono",
+        "hora": "Depois",
+        "atracao": "Batalhas de trios: 10 trios e R$ 100 mil em prêmios"
+      },
+      {
+        "palco": "Palco",
+        "hora": "Durante",
+        "atracao": "Participação especial do Orochi"
+      },
+      {
+        "palco": "Octógono",
+        "hora": "Final",
+        "atracao": "Jotapê, Neo e Big Mike campeões, 3 x 0 em Guri, Barreto e Noventa. Jotapê foi o MVP"
+      }
     ],
     "nota": "A primeira BDA de aniversário no Juventus. Um dia depois do Forró Lunar, no CTN."
   },
@@ -114,8 +728,16 @@ THIGAS_DADOS.ingressos = [
     "fonteValor": "Preço exato não encontrado. Na Ticket360, a pista promocional custava a partir de R$ 70, mais taxas",
     "imagem": "fotos/ingressos/forro-lunar-2023.webp",
     "programacao": [
-      { "palco": "CTN", "hora": "20:00", "atracao": "Abertura da casa" },
-      { "palco": "CTN", "hora": "Noite", "atracao": "Shows do Falamansa e do Alceu Valença" }
+      {
+        "palco": "CTN",
+        "hora": "20:00",
+        "atracao": "Abertura da casa"
+      },
+      {
+        "palco": "CTN",
+        "hora": "Noite",
+        "atracao": "Shows do Falamansa e do Alceu Valença"
+      }
     ],
     "nota": "No mesmo dia do Tour Casa do Povo, na Neo Química Arena. No dia seguinte, a BDA 7 Anos."
   },
@@ -142,10 +764,26 @@ THIGAS_DADOS.ingressos = [
     "fonteValor": "Preço exato não encontrado. Na estreia, a renda bruta foi de R$ 1.962.077,75 para 29.782 pagantes, cerca de R$ 66 por ingresso",
     "imagem": "fotos/ingressos/atletico-santos-2023.webp",
     "programacao": [
-      { "palco": "Jogo", "hora": "16:00", "atracao": "Início da partida, o primeiro jogo oficial da Arena MRV" },
-      { "palco": "Jogo", "hora": "12'", "atracao": "Gol do Atlético: Paulinho, com assistência de Hulk (1 x 0), o primeiro gol da história do estádio" },
-      { "palco": "Jogo", "hora": "67'", "atracao": "Gol do Atlético: Paulinho, de novo com assistência de Hulk (2 x 0)" },
-      { "palco": "Jogo", "hora": "Final", "atracao": "Atlético-MG 2 x 0 Santos, com 29.782 torcedores" }
+      {
+        "palco": "Jogo",
+        "hora": "16:00",
+        "atracao": "Início da partida, o primeiro jogo oficial da Arena MRV"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "12'",
+        "atracao": "Gol do Atlético: Paulinho, com assistência de Hulk (1 x 0), o primeiro gol da história do estádio"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "67'",
+        "atracao": "Gol do Atlético: Paulinho, de novo com assistência de Hulk (2 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Atlético-MG 2 x 0 Santos, com 29.782 torcedores"
+      }
     ],
     "nota": "A estreia oficial da Arena MRV. O ingresso não foi guardado; este foi refeito com a data e o jogo."
   },
@@ -170,11 +808,31 @@ THIGAS_DADOS.ingressos = [
     "fonteValor": "Preço exato não encontrado. O passeio da Peru Hop sai por US$ 49 por adulto",
     "imagem": "fotos/ingressos/copacabana-isla-del-sol-2026.webp",
     "programacao": [
-      { "palco": "Roteiro", "hora": "06:30", "atracao": "Busca no hotel em La Paz" },
-      { "palco": "Roteiro", "hora": "Manhã", "atracao": "Mirante de Tiquina e travessia de balsa" },
-      { "palco": "Roteiro", "hora": "Meio-dia", "atracao": "Copacabana, na beira do Titicaca" },
-      { "palco": "Roteiro", "hora": "Tarde", "atracao": "Lancha até a Isla del Sol e a comunidade de Yumani" },
-      { "palco": "Roteiro", "hora": "Noite", "atracao": "Volta para La Paz" }
+      {
+        "palco": "Roteiro",
+        "hora": "06:30",
+        "atracao": "Busca no hotel em La Paz"
+      },
+      {
+        "palco": "Roteiro",
+        "hora": "Manhã",
+        "atracao": "Mirante de Tiquina e travessia de balsa"
+      },
+      {
+        "palco": "Roteiro",
+        "hora": "Meio-dia",
+        "atracao": "Copacabana, na beira do Titicaca"
+      },
+      {
+        "palco": "Roteiro",
+        "hora": "Tarde",
+        "atracao": "Lancha até a Isla del Sol e a comunidade de Yumani"
+      },
+      {
+        "palco": "Roteiro",
+        "hora": "Noite",
+        "atracao": "Volta para La Paz"
+      }
     ],
     "nota": "A entrada da comunidade de Yumani, na ilha, é paga à parte."
   },
@@ -199,11 +857,31 @@ THIGAS_DADOS.ingressos = [
     "fonteValor": "Preço exato não encontrado. O bilhete Eco da Coco Cartagena sai por cerca de US$ 65 por adulto",
     "imagem": "fotos/ingressos/islas-del-rosario-2026.webp",
     "programacao": [
-      { "palco": "Roteiro", "hora": "08:00", "atracao": "Saída do Muelle de la Bodeguita" },
-      { "palco": "Roteiro", "hora": "Manhã", "atracao": "Forte de Bocachica, visto do barco" },
-      { "palco": "Roteiro", "hora": "Manhã", "atracao": "Antiga mansão de Pablo Escobar, vista do barco" },
-      { "palco": "Roteiro", "hora": "Dia", "atracao": "Três ilhas com clube de praia e almoço" },
-      { "palco": "Roteiro", "hora": "16:30", "atracao": "Volta para Cartagena" }
+      {
+        "palco": "Roteiro",
+        "hora": "08:00",
+        "atracao": "Saída do Muelle de la Bodeguita"
+      },
+      {
+        "palco": "Roteiro",
+        "hora": "Manhã",
+        "atracao": "Forte de Bocachica, visto do barco"
+      },
+      {
+        "palco": "Roteiro",
+        "hora": "Manhã",
+        "atracao": "Antiga mansão de Pablo Escobar, vista do barco"
+      },
+      {
+        "palco": "Roteiro",
+        "hora": "Dia",
+        "atracao": "Três ilhas com clube de praia e almoço"
+      },
+      {
+        "palco": "Roteiro",
+        "hora": "16:30",
+        "atracao": "Volta para Cartagena"
+      }
     ],
     "nota": "Taxa do porto de COP 31.500, paga na hora."
   },
@@ -228,10 +906,26 @@ THIGAS_DADOS.ingressos = [
     "fonteValor": "Preço exato não encontrado. O passeio da Inver sai por US$ 40 por adulto",
     "imagem": "fotos/ingressos/punta-del-este-2026.webp",
     "programacao": [
-      { "palco": "Roteiro", "hora": "08:00", "atracao": "Busca no hotel em Montevidéu" },
-      { "palco": "Roteiro", "hora": "Manhã", "atracao": "Casapueblo, em Punta Ballena" },
-      { "palco": "Roteiro", "hora": "Dia", "atracao": "La Mano, porto e península de Punta del Este" },
-      { "palco": "Roteiro", "hora": "Tarde", "atracao": "Ponte ondulante de La Barra e volta" }
+      {
+        "palco": "Roteiro",
+        "hora": "08:00",
+        "atracao": "Busca no hotel em Montevidéu"
+      },
+      {
+        "palco": "Roteiro",
+        "hora": "Manhã",
+        "atracao": "Casapueblo, em Punta Ballena"
+      },
+      {
+        "palco": "Roteiro",
+        "hora": "Dia",
+        "atracao": "La Mano, porto e península de Punta del Este"
+      },
+      {
+        "palco": "Roteiro",
+        "hora": "Tarde",
+        "atracao": "Ponte ondulante de La Barra e volta"
+      }
     ],
     "nota": "Um dia depois do jogo do Danubio, em Montevidéu."
   },
@@ -277,8 +971,16 @@ THIGAS_DADOS.ingressos = [
     "moeda": "BRL",
     "imagem": "fotos/ingressos/botafogo-pb-treze-2025.webp",
     "programacao": [
-      { "palco": "Jogo", "hora": "16:30", "atracao": "Início da partida" },
-      { "palco": "Jogo", "hora": "Final", "atracao": "Botafogo-PB 0 x 0 Treze" }
+      {
+        "palco": "Jogo",
+        "hora": "16:30",
+        "atracao": "Início da partida"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Botafogo-PB 0 x 0 Treze"
+      }
     ],
     "nota": "O Botafogo-PB tinha vencido a ida por 2 x 1 em Campina Grande e foi para a final do Paraibano."
   },
@@ -301,10 +1003,26 @@ THIGAS_DADOS.ingressos = [
     "moeda": "BRL",
     "imagem": "fotos/ingressos/carnaval-rj-2025.webp",
     "programacao": [
-      { "palco": "Sapucaí", "hora": "22:00", "atracao": "Unidos da Tijuca" },
-      { "palco": "Sapucaí", "hora": "23:30", "atracao": "Beija-Flor de Nilópolis" },
-      { "palco": "Sapucaí", "hora": "01:00", "atracao": "Acadêmicos do Salgueiro" },
-      { "palco": "Sapucaí", "hora": "02:30", "atracao": "Unidos de Vila Isabel" }
+      {
+        "palco": "Sapucaí",
+        "hora": "22:00",
+        "atracao": "Unidos da Tijuca"
+      },
+      {
+        "palco": "Sapucaí",
+        "hora": "23:30",
+        "atracao": "Beija-Flor de Nilópolis"
+      },
+      {
+        "palco": "Sapucaí",
+        "hora": "01:00",
+        "atracao": "Acadêmicos do Salgueiro"
+      },
+      {
+        "palco": "Sapucaí",
+        "hora": "02:30",
+        "atracao": "Unidos de Vila Isabel"
+      }
     ],
     "nota": "A Beija-Flor, que desfilou nessa noite, foi a campeã do Carnaval 2025. No cartão a compra saiu por R$ 97,86."
   },
@@ -329,10 +1047,26 @@ THIGAS_DADOS.ingressos = [
     "moeda": "BRL",
     "imagem": "fotos/ingressos/nfl-eagles-packers-2024.webp",
     "programacao": [
-      { "palco": "Jogo", "hora": "21:15", "atracao": "Início da partida" },
-      { "palco": "Jogo", "hora": "1º quarto", "atracao": "Dois field goals de Brayden Narveson: Packers 6 x 0" },
-      { "palco": "Jogo", "hora": "Intervalo", "atracao": "Packers 19 x 17 Eagles" },
-      { "palco": "Jogo", "hora": "Final", "atracao": "Eagles 34 x 29 Packers, com três touchdowns de Saquon Barkley" }
+      {
+        "palco": "Jogo",
+        "hora": "21:15",
+        "atracao": "Início da partida"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "1º quarto",
+        "atracao": "Dois field goals de Brayden Narveson: Packers 6 x 0"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Intervalo",
+        "atracao": "Packers 19 x 17 Eagles"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Eagles 34 x 29 Packers, com três touchdowns de Saquon Barkley"
+      }
     ],
     "nota": "R$ 645 da meia-entrada mais R$ 64,50 de taxa de serviço. No mesmo dia do Museu do Ipiranga e do tour no Allianz Parque."
   },
@@ -357,11 +1091,31 @@ THIGAS_DADOS.ingressos = [
     "moeda": "BRL",
     "imagem": "fotos/ingressos/america-avai-2024.webp",
     "programacao": [
-      { "palco": "Jogo", "hora": "19:00", "atracao": "Início da partida" },
-      { "palco": "Jogo", "hora": "1'", "atracao": "Gol do Avaí: Willian Maranhão (0 x 1)" },
-      { "palco": "Jogo", "hora": "44'", "atracao": "Moisés, do América, expulso" },
-      { "palco": "Jogo", "hora": "45+4'", "atracao": "Gol do América: Brenner, de pênalti (1 x 1)" },
-      { "palco": "Jogo", "hora": "Final", "atracao": "América-MG 1 x 1 Avaí" }
+      {
+        "palco": "Jogo",
+        "hora": "19:00",
+        "atracao": "Início da partida"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "1'",
+        "atracao": "Gol do Avaí: Willian Maranhão (0 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "44'",
+        "atracao": "Moisés, do América, expulso"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "45+4'",
+        "atracao": "Gol do América: Brenner, de pênalti (1 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "América-MG 1 x 1 Avaí"
+      }
     ],
     "nota": "O jogo valia a liderança da Série B; o América seguiu líder pelo saldo de gols."
   },
@@ -522,8 +1276,16 @@ THIGAS_DADOS.ingressos = [
     "fonteValor": "Preço exato não encontrado. Na mesma turnê, a meia-entrada do 1º lote custava R$ 50",
     "imagem": "fotos/ingressos/froid-mr-ego-2023.webp",
     "programacao": [
-      { "palco": "Sacadura 154", "hora": "22:00", "atracao": "Abertura da casa" },
-      { "palco": "Sacadura 154", "hora": "Depois", "atracao": "Froid, show do álbum Mr. Ego" }
+      {
+        "palco": "Sacadura 154",
+        "hora": "22:00",
+        "atracao": "Abertura da casa"
+      },
+      {
+        "palco": "Sacadura 154",
+        "hora": "Depois",
+        "atracao": "Froid, show do álbum Mr. Ego"
+      }
     ],
     "nota": "No mesmo dia do show do Red Hot Chili Peppers, no Nilton Santos."
   },
@@ -548,16 +1310,56 @@ THIGAS_DADOS.ingressos = [
     "moeda": "BRL",
     "imagem": "fotos/ingressos/botafogo-palmeiras-2023.webp",
     "programacao": [
-      { "palco": "Jogo", "hora": "21:30", "atracao": "Início da partida" },
-      { "palco": "Jogo", "hora": "21'", "atracao": "Gol do Botafogo: Eduardo (1 x 0)" },
-      { "palco": "Jogo", "hora": "30'", "atracao": "Gol do Botafogo: Tchê Tchê (2 x 0)" },
-      { "palco": "Jogo", "hora": "36'", "atracao": "Gol do Botafogo: Júnior Santos (3 x 0)" },
-      { "palco": "Jogo", "hora": "49'", "atracao": "Gol do Palmeiras: Endrick (3 x 1)" },
-      { "palco": "Jogo", "hora": "76'", "atracao": "Adryelson, do Botafogo, expulso" },
-      { "palco": "Jogo", "hora": "84'", "atracao": "Gol do Palmeiras: Endrick (3 x 2)" },
-      { "palco": "Jogo", "hora": "89'", "atracao": "Gol do Palmeiras: Flaco López (3 x 3)" },
-      { "palco": "Jogo", "hora": "90+9'", "atracao": "Gol do Palmeiras: Murilo (3 x 4)" },
-      { "palco": "Jogo", "hora": "Final", "atracao": "Botafogo 3 x 4 Palmeiras" }
+      {
+        "palco": "Jogo",
+        "hora": "21:30",
+        "atracao": "Início da partida"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "21'",
+        "atracao": "Gol do Botafogo: Eduardo (1 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "30'",
+        "atracao": "Gol do Botafogo: Tchê Tchê (2 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "36'",
+        "atracao": "Gol do Botafogo: Júnior Santos (3 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "49'",
+        "atracao": "Gol do Palmeiras: Endrick (3 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "76'",
+        "atracao": "Adryelson, do Botafogo, expulso"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "84'",
+        "atracao": "Gol do Palmeiras: Endrick (3 x 2)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "89'",
+        "atracao": "Gol do Palmeiras: Flaco López (3 x 3)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "90+9'",
+        "atracao": "Gol do Palmeiras: Murilo (3 x 4)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Botafogo 3 x 4 Palmeiras"
+      }
     ],
     "nota": "A virada histórica: 3 x 0 para o Botafogo no intervalo. Três dias depois, no mesmo estádio, teve o show do Red Hot Chili Peppers."
   },
@@ -626,15 +1428,51 @@ THIGAS_DADOS.ingressos = [
     "moeda": "BRL",
     "imagem": "fotos/ingressos/atletico-bragantino-2021.webp",
     "programacao": [
-      { "palco": "Jogo", "hora": "16:00", "atracao": "Início da partida, depois da festa do título" },
-      { "palco": "Jogo", "hora": "19'", "atracao": "Gol do Atlético: Keno (1 x 0)" },
-      { "palco": "Jogo", "hora": "38'", "atracao": "Gol do Bragantino: Ytalo (1 x 1)" },
-      { "palco": "Jogo", "hora": "46'", "atracao": "Gol do Bragantino: Artur (1 x 2)" },
-      { "palco": "Jogo", "hora": "51'", "atracao": "Gol do Atlético: Zaracho (2 x 2)" },
-      { "palco": "Jogo", "hora": "78'", "atracao": "Gol do Atlético: Savarino (3 x 2)" },
-      { "palco": "Jogo", "hora": "88'", "atracao": "Gol do Atlético: Hulk (4 x 2)" },
-      { "palco": "Jogo", "hora": "90+10'", "atracao": "Gol do Bragantino: Artur (4 x 3)" },
-      { "palco": "Jogo", "hora": "Final", "atracao": "Atlético-MG 4 x 3 Bragantino e a entrega da taça de campeão brasileiro" }
+      {
+        "palco": "Jogo",
+        "hora": "16:00",
+        "atracao": "Início da partida, depois da festa do título"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "19'",
+        "atracao": "Gol do Atlético: Keno (1 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "38'",
+        "atracao": "Gol do Bragantino: Ytalo (1 x 1)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "46'",
+        "atracao": "Gol do Bragantino: Artur (1 x 2)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "51'",
+        "atracao": "Gol do Atlético: Zaracho (2 x 2)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "78'",
+        "atracao": "Gol do Atlético: Savarino (3 x 2)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "88'",
+        "atracao": "Gol do Atlético: Hulk (4 x 2)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "90+10'",
+        "atracao": "Gol do Bragantino: Artur (4 x 3)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Atlético-MG 4 x 3 Bragantino e a entrega da taça de campeão brasileiro"
+      }
     ],
     "nota": "O jogo da festa do título de 2021, com o Mineirão lotado. O papel térmico apagou com o tempo; o ingresso foi refeito com os dados que ainda dava para ler."
   },
@@ -659,11 +1497,31 @@ THIGAS_DADOS.ingressos = [
     "cambio": "1 UYU = R$ 0,1354 (13/02/2026, último dia útil antes do jogo)",
     "imagem": "fotos/ingressos/danubio-boston-river-2026.webp",
     "programacao": [
-      { "palco": "Jogo", "hora": "17:00", "atracao": "Início da partida" },
-      { "palco": "Jogo", "hora": "Intervalo", "atracao": "0 x 0" },
-      { "palco": "Jogo", "hora": "49'", "atracao": "Gol do Danubio: Sebastián Fernández (1 x 0)" },
-      { "palco": "Jogo", "hora": "53'", "atracao": "Gol do Danubio: Maicol Ferreira (2 x 0)" },
-      { "palco": "Jogo", "hora": "Final", "atracao": "Danubio 2 x 0 Boston River" }
+      {
+        "palco": "Jogo",
+        "hora": "17:00",
+        "atracao": "Início da partida"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Intervalo",
+        "atracao": "0 x 0"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "49'",
+        "atracao": "Gol do Danubio: Sebastián Fernández (1 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "53'",
+        "atracao": "Gol do Danubio: Maicol Ferreira (2 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Danubio 2 x 0 Boston River"
+      }
     ],
     "nota": "Jogo em Montevidéu, três dias depois do Argentinos x River."
   },
@@ -688,9 +1546,21 @@ THIGAS_DADOS.ingressos = [
     "cambio": "1 R$ = 267,95 ARS em 12/02/2026",
     "imagem": "fotos/ingressos/argentinos-river-2026.webp",
     "programacao": [
-      { "palco": "Jogo", "hora": "21:15", "atracao": "Início da partida" },
-      { "palco": "Jogo", "hora": "35'", "atracao": "Gol do Argentinos: Hernán López Muñoz (1 x 0)" },
-      { "palco": "Jogo", "hora": "Final", "atracao": "Argentinos Juniors 1 x 0 River Plate" }
+      {
+        "palco": "Jogo",
+        "hora": "21:15",
+        "atracao": "Início da partida"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "35'",
+        "atracao": "Gol do Argentinos: Hernán López Muñoz (1 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Argentinos Juniors 1 x 0 River Plate"
+      }
     ],
     "nota": ""
   },
@@ -801,11 +1671,31 @@ THIGAS_DADOS.ingressos = [
     "cambio": "1 ₲ = R$ 0,000689 em 10/05/2024",
     "imagem": "fotos/ingressos/libertad-sol-de-america-2024.webp",
     "programacao": [
-      { "palco": "Jogo", "hora": "20:30", "atracao": "Início da partida" },
-      { "palco": "Jogo", "hora": "34'", "atracao": "Gol do Libertad: Iván Franco (1 x 0)" },
-      { "palco": "Jogo", "hora": "36'", "atracao": "Gol do Libertad: Iván Franco (2 x 0)" },
-      { "palco": "Jogo", "hora": "45+3'", "atracao": "Gol do Libertad: Matías Espinoza (3 x 0)" },
-      { "palco": "Jogo", "hora": "Final", "atracao": "Libertad 4 x 1 Sol de América" }
+      {
+        "palco": "Jogo",
+        "hora": "20:30",
+        "atracao": "Início da partida"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "34'",
+        "atracao": "Gol do Libertad: Iván Franco (1 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "36'",
+        "atracao": "Gol do Libertad: Iván Franco (2 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "45+3'",
+        "atracao": "Gol do Libertad: Matías Espinoza (3 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Libertad 4 x 1 Sol de América"
+      }
     ],
     "nota": ""
   },
@@ -893,18 +1783,66 @@ THIGAS_DADOS.ingressos = [
     "fonteValor": "Preço oficial da meia-entrada do Rock in Rio 2022 (pesquisado)",
     "imagem": "fotos/ingressos/rock-in-rio-2022.webp",
     "programacao": [
-      { "palco": "Palco Mundo", "hora": "18:00", "atracao": "CPM 22" },
-      { "palco": "Palco Mundo", "hora": "20:10", "atracao": "The Offspring" },
-      { "palco": "Palco Mundo", "hora": "22:20", "atracao": "Måneskin" },
-      { "palco": "Palco Mundo", "hora": "00:10", "atracao": "Guns N' Roses" },
-      { "palco": "Palco Sunset", "hora": "15:30", "atracao": "Duda Beat" },
-      { "palco": "Palco Sunset", "hora": "16:55", "atracao": "Gloria Groove" },
-      { "palco": "Palco Sunset", "hora": "19:05", "atracao": "Corinne Bailey Rae" },
-      { "palco": "Palco Sunset", "hora": "21:15", "atracao": "Jessie J" },
-      { "palco": "Rock District", "hora": "15:20", "atracao": "The Lokomotiv" },
-      { "palco": "Rock District", "hora": "17:00", "atracao": "Deia Cassali" },
-      { "palco": "Rock District", "hora": "19:10", "atracao": "Fernando Badauí" },
-      { "palco": "Rock District", "hora": "20:30", "atracao": "Rock Street Band" }
+      {
+        "palco": "Palco Mundo",
+        "hora": "18:00",
+        "atracao": "CPM 22"
+      },
+      {
+        "palco": "Palco Mundo",
+        "hora": "20:10",
+        "atracao": "The Offspring"
+      },
+      {
+        "palco": "Palco Mundo",
+        "hora": "22:20",
+        "atracao": "Måneskin"
+      },
+      {
+        "palco": "Palco Mundo",
+        "hora": "00:10",
+        "atracao": "Guns N' Roses"
+      },
+      {
+        "palco": "Palco Sunset",
+        "hora": "15:30",
+        "atracao": "Duda Beat"
+      },
+      {
+        "palco": "Palco Sunset",
+        "hora": "16:55",
+        "atracao": "Gloria Groove"
+      },
+      {
+        "palco": "Palco Sunset",
+        "hora": "19:05",
+        "atracao": "Corinne Bailey Rae"
+      },
+      {
+        "palco": "Palco Sunset",
+        "hora": "21:15",
+        "atracao": "Jessie J"
+      },
+      {
+        "palco": "Rock District",
+        "hora": "15:20",
+        "atracao": "The Lokomotiv"
+      },
+      {
+        "palco": "Rock District",
+        "hora": "17:00",
+        "atracao": "Deia Cassali"
+      },
+      {
+        "palco": "Rock District",
+        "hora": "19:10",
+        "atracao": "Fernando Badauí"
+      },
+      {
+        "palco": "Rock District",
+        "hora": "20:30",
+        "atracao": "Rock Street Band"
+      }
     ],
     "nota": ""
   },
@@ -953,8 +1891,16 @@ THIGAS_DADOS.ingressos = [
     "moeda": "BRL",
     "imagem": "fotos/ingressos/valeriodoce-democrata-2025.webp",
     "programacao": [
-      { "palco": "Jogo", "hora": "10:00", "atracao": "Início da partida" },
-      { "palco": "Jogo", "hora": "Final", "atracao": "Valeriodoce 1 x 2 Democrata-SL" }
+      {
+        "palco": "Jogo",
+        "hora": "10:00",
+        "atracao": "Início da partida"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Valeriodoce 1 x 2 Democrata-SL"
+      }
     ],
     "nota": "Ingresso vendido pela Ticket Hub."
   },
@@ -979,12 +1925,36 @@ THIGAS_DADOS.ingressos = [
     "moeda": "BRL",
     "imagem": "fotos/ingressos/fluminense-volta-redonda-2025.webp",
     "programacao": [
-      { "palco": "Jogo", "hora": "18:00", "atracao": "Início da partida" },
-      { "palco": "Jogo", "hora": "7'", "atracao": "Gol do Fluminense: Canobbio (1 x 0)" },
-      { "palco": "Jogo", "hora": "18'", "atracao": "Gol do Fluminense: Canobbio (2 x 0)" },
-      { "palco": "Jogo", "hora": "39'", "atracao": "Gol do Fluminense: Jhon Arias (3 x 0)" },
-      { "palco": "Jogo", "hora": "71'", "atracao": "Gol do Fluminense: Germán Cano (4 x 0)" },
-      { "palco": "Jogo", "hora": "Final", "atracao": "Fluminense 4 x 0 Volta Redonda" }
+      {
+        "palco": "Jogo",
+        "hora": "18:00",
+        "atracao": "Início da partida"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "7'",
+        "atracao": "Gol do Fluminense: Canobbio (1 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "18'",
+        "atracao": "Gol do Fluminense: Canobbio (2 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "39'",
+        "atracao": "Gol do Fluminense: Jhon Arias (3 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "71'",
+        "atracao": "Gol do Fluminense: Germán Cano (4 x 0)"
+      },
+      {
+        "palco": "Jogo",
+        "hora": "Final",
+        "atracao": "Fluminense 4 x 0 Volta Redonda"
+      }
     ],
     "nota": "Ingresso comprado pela Futebolcard."
   },
@@ -1141,9 +2111,21 @@ THIGAS_DADOS.ingressos = [
     "moeda": "BRL",
     "imagem": "fotos/ingressos/red-hot-chili-peppers-2023.webp",
     "programacao": [
-      { "palco": "Estádio", "hora": "15:00", "atracao": "Abertura dos portões" },
-      { "palco": "Estádio", "hora": "Abertura", "atracao": "Irontom" },
-      { "palco": "Estádio", "hora": "20:30", "atracao": "Red Hot Chili Peppers" }
+      {
+        "palco": "Estádio",
+        "hora": "15:00",
+        "atracao": "Abertura dos portões"
+      },
+      {
+        "palco": "Estádio",
+        "hora": "Abertura",
+        "atracao": "Irontom"
+      },
+      {
+        "palco": "Estádio",
+        "hora": "20:30",
+        "atracao": "Red Hot Chili Peppers"
+      }
     ],
     "nota": "Meia-entrada de R$ 240 mais R$ 24 de taxa de serviço. Primeiro show da turnê no Brasil."
   },
@@ -1210,10 +2192,26 @@ THIGAS_DADOS.ingressos = [
     "moeda": "BRL",
     "imagem": "fotos/ingressos/coldplay-2023.webp",
     "programacao": [
-      { "palco": "Estádio", "hora": "16:00", "atracao": "Abertura dos portões" },
-      { "palco": "Estádio", "hora": "18:15", "atracao": "Elana Dara" },
-      { "palco": "Estádio", "hora": "19:15", "atracao": "CHVRCHES" },
-      { "palco": "Estádio", "hora": "20:30", "atracao": "Coldplay" }
+      {
+        "palco": "Estádio",
+        "hora": "16:00",
+        "atracao": "Abertura dos portões"
+      },
+      {
+        "palco": "Estádio",
+        "hora": "18:15",
+        "atracao": "Elana Dara"
+      },
+      {
+        "palco": "Estádio",
+        "hora": "19:15",
+        "atracao": "CHVRCHES"
+      },
+      {
+        "palco": "Estádio",
+        "hora": "20:30",
+        "atracao": "Coldplay"
+      }
     ],
     "nota": "Meia-entrada de R$ 245 mais R$ 49 de taxa de serviço."
   },
