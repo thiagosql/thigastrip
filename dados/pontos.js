@@ -12826,5 +12826,21 @@ THIGAS_DADOS.pontos = [
     "foto": "",
     "texto": "Monte Verde, na Serra da Mantiqueira em Minas: a avenida principal com os chalés de estilo europeu, de enxaimel e telhado alto, as araucárias e os pinheiros, os postes antigos e as montanhas verdes em volta, no clima frio da serra.",
     "silhueta": "fotos/pontos/silhuetas/monte-verde.svg"
+  },
+  {
+    "nome": "Tomar Açaí com Farinha",
+    "cidade": "Belém",
+    "pais": "BR",
+    "categoria": "sabor",
+    "status": "falta",
+    "data": "",
+    "foto": "",
+    "texto": "",
+    "id": "tomar-acai-com-farinha",
+    "uf": "PA",
+    "ibge": 1501402,
+    "lat": -1.4554,
+    "lon": -48.4898,
+    "silhueta": "fotos/pontos/silhuetas/acai-com-farinha.svg"
   }
 ];
