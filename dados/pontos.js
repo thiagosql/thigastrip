@@ -12844,5 +12844,21 @@ THIGAS_DADOS.pontos = [
     "lat": -1.4554,
     "lon": -48.4898,
     "silhueta": "fotos/pontos/silhuetas/acai-com-farinha.svg"
+  },
+  {
+    "nome": "Balneário Municipal",
+    "cidade": "Bonito",
+    "pais": "BR",
+    "categoria": "natureza",
+    "status": "falta",
+    "data": "",
+    "foto": "",
+    "texto": "",
+    "id": "balneario-municipal",
+    "uf": "MS",
+    "ibge": 5002209,
+    "lat": -21.1261,
+    "lon": -56.4836,
+    "silhueta": "fotos/pontos/silhuetas/balneario-bonito.svg"
   }
 ];
