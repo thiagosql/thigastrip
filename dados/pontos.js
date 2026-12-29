@@ -2270,7 +2270,8 @@ THIGAS_DADOS.pontos = [
     "data": "2023",
     "silhueta": "fotos/pontos/silhuetas/praia-de-ipanema.svg",
     "foto": "",
-    "texto": "A areia de Ipanema com o vendedor de mate e biscoito de polvilho, o posto de salva-vidas e o Morro Dois Irmãos."
+    "texto": "A areia de Ipanema com o vendedor de mate e biscoito de polvilho, o posto de salva-vidas e o Morro Dois Irmãos.",
+    "naAba": false
   },
   {
     "id": "por-do-sol-no-arpoador",
@@ -2312,8 +2313,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/voar-de-asa-delta-em-sao-conrado.svg",
     "foto": "",
-    "texto": "A asa-delta planando sobre a praia de São Conrado, com a Pedra da Gávea e a rampa da Pedra Bonita.",
-    "naAba": false
+    "texto": "A asa-delta planando sobre a praia de São Conrado, com a Pedra da Gávea e a rampa da Pedra Bonita."
   },
   {
     "id": "samba-na-pedra-do-sal",
@@ -2329,8 +2329,7 @@ THIGAS_DADOS.pontos = [
     "data": "2023",
     "silhueta": "fotos/pontos/silhuetas/samba-na-pedra-do-sal.svg",
     "foto": "",
-    "texto": "",
-    "naAba": false
+    "texto": ""
   },
   {
     "id": "trilha-da-pedra-da-gavea",
@@ -2401,7 +2400,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/praia-de-lopes-mendes-na-ilha-grande.svg",
     "foto": "",
-    "texto": "A faixa comprida de areia branca fininha entre a mata e o mar verde, sem nenhuma construção, com amendoeiras."
+    "texto": "A faixa comprida de areia branca fininha entre a mata e o mar verde, sem nenhuma construção, com amendoeiras.",
+    "naAba": false
   },
   {
     "id": "passeio-de-barco-em-arraial-do-cabo",
@@ -2415,8 +2415,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/passeio-de-barco-em-arraial-do-cabo.svg",
     "foto": "",
-    "texto": "A escuna colorida parada na água transparente perto da Gruta Azul, com a pedra em arco e gente pulando no mar.",
-    "naAba": false
+    "texto": "A escuna colorida parada na água transparente perto da Gruta Azul, com a pedra em arco e gente pulando no mar."
   },
   {
     "id": "praias-de-buzios",
@@ -2430,8 +2429,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/praias-de-buzios.svg",
     "foto": "",
-    "texto": "A Praia dos Ossos com os barquinhos de pescador ancorados e a igrejinha de Sant'Ana no alto da pedra.",
-    "naAba": false
+    "texto": "A Praia dos Ossos com os barquinhos de pescador ancorados e a igrejinha de Sant'Ana no alto da pedra."
   },
   {
     "id": "museu-imperial-de-petropolis",
@@ -11865,8 +11863,7 @@ THIGAS_DADOS.pontos = [
     "data": "2023",
     "silhueta": "fotos/pontos/silhuetas/vidigal.svg",
     "foto": "",
-    "texto": "O Vidigal pendurado na encosta do Morro Dois Irmãos: as casinhas coloridas empilhadas morro abaixo até o mar, a mata no alto e o oceano azul com a Ilha Rasa lá longe.",
-    "naAba": false
+    "texto": "O Vidigal pendurado na encosta do Morro Dois Irmãos: as casinhas coloridas empilhadas morro abaixo até o mar, a mata no alto e o oceano azul com a Ilha Rasa lá longe."
   },
   {
     "id": "comer-biscoito-globo-na-praia",
@@ -11882,8 +11879,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/comer-biscoito-globo-na-praia.svg",
     "foto": "",
-    "texto": "O saquinho de papel de biscoito de polvilho, o clássico das areias do Rio, com as rosquinhas crocantes na canga, o mate gelado com limão e o mar de Copacabana atrás.",
-    "naAba": false
+    "texto": "O saquinho de papel de biscoito de polvilho, o clássico das areias do Rio, com as rosquinhas crocantes na canga, o mate gelado com limão e o mar de Copacabana atrás."
   },
   {
     "id": "arraial-do-cabo",
