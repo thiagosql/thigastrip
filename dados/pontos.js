@@ -2744,7 +2744,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/parque-vila-velha.svg",
     "foto": "",
-    "texto": "Os arenitos vermelhos esculpidos pelo vento e pela chuva nos Campos Gerais, com a famosa Taça de pedra no meio do campo."
+    "texto": "Os arenitos vermelhos esculpidos pelo vento e pela chuva nos Campos Gerais, com a famosa Taça de pedra no meio do campo.",
+    "naAba": false
   },
   {
     "id": "chimarrao",
@@ -12831,6 +12832,6 @@ THIGAS_DADOS.pontos = [
     "ibge": 4309100,
     "lat": -29.3734,
     "lon": -50.8762,
-    "silhueta": "fondue-em-gramado.svg"
+    "silhueta": "fotos/pontos/silhuetas/fondue-em-gramado.svg"
   }
 ];
