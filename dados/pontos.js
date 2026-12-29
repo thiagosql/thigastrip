@@ -253,7 +253,8 @@ THIGAS_DADOS.pontos = [
     "data": "2025",
     "silhueta": "fotos/pontos/silhuetas/comer-banda-de-tambaqui.svg",
     "foto": "",
-    "texto": "A banda do tambaqui assada na brasa, aberta com as costelas douradas, com farofa, vinagrete, baião e limão na mesa do restaurante."
+    "texto": "A banda do tambaqui assada na brasa, aberta com as costelas douradas, com farofa, vinagrete, baião e limão na mesa do restaurante.",
+    "naAba": false
   },
   {
     "id": "comer-formiga",
@@ -721,7 +722,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/cachoeira-da-fumaca.svg",
     "foto": "",
-    "texto": "A queda de 340 metros que vira névoa antes de chegar lá embaixo, vista da beira do paredão onde a gente deita de bruços para olhar."
+    "texto": "A queda de 340 metros que vira névoa antes de chegar lá embaixo, vista da beira do paredão onde a gente deita de bruços para olhar.",
+    "naAba": false
   },
   {
     "id": "flutuar-no-poco-azul",
@@ -1081,7 +1083,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/ir-ao-sao-joao-de-campina-grande.svg",
     "foto": "",
-    "texto": "A quadrilha dançando no Parque do Povo com vestidos de chita, chapéus de palha, bandeirinhas, balões e a fogueira acesa."
+    "texto": "A quadrilha dançando no Parque do Povo com vestidos de chita, chapéus de palha, bandeirinhas, balões e a fogueira acesa.",
+    "naAba": false
   },
   {
     "id": "lajedo-de-pai-mateus",
@@ -1095,7 +1098,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/lajedo-de-pai-mateus.svg",
     "foto": "",
-    "texto": "Os matacões gigantes de granito equilibrados no lajedo, com a Pedra do Capacete."
+    "texto": "Os matacões gigantes de granito equilibrados no lajedo, com a Pedra do Capacete.",
+    "naAba": false
   },
   {
     "id": "vale-dos-dinossauros",
@@ -1282,7 +1286,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/ir-ao-sao-joao-de-caruaru.svg",
     "foto": "",
-    "texto": "O trio pé de serra de sanfona, zabumba e triângulo no Pátio do Forró, com os bonequinhos de barro do Alto do Moura na prateleira."
+    "texto": "O trio pé de serra de sanfona, zabumba e triângulo no Pátio do Forró, com os bonequinhos de barro do Alto do Moura na prateleira.",
+    "naAba": false
   },
   {
     "id": "serra-da-capivara",
@@ -1638,7 +1643,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/centro-historico-de-pirenopolis.svg",
     "foto": "",
-    "texto": "O mascarado das Cavalhadas a cavalo, de máscara de boi colorida e fitas, na rua de pedra com o casario e a Matriz do Rosário."
+    "texto": "O mascarado das Cavalhadas a cavalo, de máscara de boi colorida e fitas, na rua de pedra com o casario e a Matriz do Rosário.",
+    "naAba": false
   },
   {
     "id": "casa-de-cora-coralina",
@@ -1666,7 +1672,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/cachoeira-veu-de-noiva.svg",
     "foto": "",
-    "texto": "A queda fina de 86 metros saindo do paredão de arenito vermelho para o vale verde, vista do mirante."
+    "texto": "A queda fina de 86 metros saindo do paredão de arenito vermelho para o vale verde, vista do mirante.",
+    "naAba": false
   },
   {
     "id": "chapada-dos-guimaraes",
@@ -1876,7 +1883,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/dunas-de-itaunas.svg",
     "foto": "",
-    "texto": "As dunas altas que engoliram a vila antiga, com as copas das árvores aparecendo na areia e o rio escuro na frente."
+    "texto": "As dunas altas que engoliram a vila antiga, com as copas das árvores aparecendo na areia e o rio escuro na frente.",
+    "naAba": false
   },
   {
     "id": "praias-de-guarapari",
@@ -2523,7 +2531,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/ver-a-f1-em-interlagos.svg",
     "foto": "",
-    "texto": "Os carros de Fórmula 1 descendo o S do Senna, com a arquibancada cheia de bandeiras e a zebra vermelha e branca."
+    "texto": "Os carros de Fórmula 1 descendo o S do Senna, com a arquibancada cheia de bandeiras e a zebra vermelha e branca.",
+    "naAba": false
   },
   {
     "id": "campos-do-jordao",
@@ -2744,8 +2753,7 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/parque-vila-velha.svg",
     "foto": "",
-    "texto": "Os arenitos vermelhos esculpidos pelo vento e pela chuva nos Campos Gerais, com a famosa Taça de pedra no meio do campo.",
-    "naAba": false
+    "texto": "Os arenitos vermelhos esculpidos pelo vento e pela chuva nos Campos Gerais, com a famosa Taça de pedra no meio do campo."
   },
   {
     "id": "chimarrao",
@@ -2954,7 +2962,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/oktoberfest-blumenau.svg",
     "foto": "",
-    "texto": ""
+    "texto": "",
+    "naAba": false
   },
   {
     "id": "descer-a-serra-do-rio-do-rastro",
@@ -12817,21 +12826,5 @@ THIGAS_DADOS.pontos = [
     "foto": "",
     "texto": "Monte Verde, na Serra da Mantiqueira em Minas: a avenida principal com os chalés de estilo europeu, de enxaimel e telhado alto, as araucárias e os pinheiros, os postes antigos e as montanhas verdes em volta, no clima frio da serra.",
     "silhueta": "fotos/pontos/silhuetas/monte-verde.svg"
-  },
-  {
-    "nome": "Sequência de Fondue em Gramado",
-    "cidade": "Gramado",
-    "pais": "BR",
-    "categoria": "sabor",
-    "status": "fui",
-    "data": "2024",
-    "foto": "",
-    "texto": "",
-    "id": "sequencia-de-fondue-em-gramado",
-    "uf": "RS",
-    "ibge": 4309100,
-    "lat": -29.3734,
-    "lon": -50.8762,
-    "silhueta": "fotos/pontos/silhuetas/fondue-em-gramado.svg"
   }
 ];
