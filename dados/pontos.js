@@ -12862,5 +12862,21 @@ THIGAS_DADOS.pontos = [
     "lat": -21.1261,
     "lon": -56.4836,
     "silhueta": "fotos/pontos/silhuetas/balneario-bonito.svg"
+  },
+  {
+    "nome": "Safári de Barco no Pantanal",
+    "cidade": "Poconé",
+    "pais": "BR",
+    "categoria": "natureza",
+    "status": "falta",
+    "data": "",
+    "foto": "",
+    "texto": "",
+    "id": "safari-de-barco-no-pantanal",
+    "uf": "MT",
+    "ibge": 5106505,
+    "lat": -16.266,
+    "lon": -56.6261,
+    "silhueta": "fotos/pontos/silhuetas/barco-no-pantanal.svg"
   }
 ];
