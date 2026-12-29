@@ -45,7 +45,8 @@ THIGAS_DADOS.lugares = {
     { "ibge": 2408102, "nome": "Natal", "uf": "RN", "tipo": "visitei" },
     { "ibge": 2507507, "nome": "João Pessoa", "uf": "PB", "tipo": "visitei" },
     { "ibge": 2504603, "nome": "Conde", "uf": "PB", "tipo": "visitei" },
-    { "ibge": 2800308, "nome": "Aracaju", "uf": "SE", "tipo": "visitei" }
+    { "ibge": 2800308, "nome": "Aracaju", "uf": "SE", "tipo": "visitei" },
+    { "ibge": 3158003, "nome": "Santa Maria de Itabira", "uf": "MG", "tipo": "visitei" }
   ],
   "paises": [
     { "pais": "AR", "ano": "2026" },

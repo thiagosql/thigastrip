@@ -1813,7 +1813,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/cachoeira-boca-da-onca.svg",
     "foto": "",
-    "texto": ""
+    "texto": "",
+    "naAba": false
   },
   {
     "id": "fazer-safari-no-pantanal",
