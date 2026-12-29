@@ -1818,17 +1818,19 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "fazer-safari-no-pantanal",
-    "nome": "Fazer safári no Pantanal",
-    "cidade": "Miranda",
-    "uf": "MS",
+    "nome": "Fazer Safári no Pantanal",
+    "cidade": "Poconé",
+    "uf": "MT",
     "pais": "BR",
-    "ibge": 5005608,
+    "ibge": 5106505,
     "categoria": "vivencia",
     "status": "falta",
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/fazer-safari-no-pantanal.svg",
     "foto": "",
-    "texto": "O caminhão aberto dos turistas parado no campo, com capivaras, um jacaré tomando sol, o tuiuiú e as araras no ipê."
+    "texto": "O caminhão aberto dos turistas parado no campo, com capivaras, um jacaré tomando sol, o tuiuiú e as araras no ipê.",
+    "lat": -16.266,
+    "lon": -56.6261
   },
   {
     "id": "tomar-terere",
