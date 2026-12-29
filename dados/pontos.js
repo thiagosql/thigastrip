@@ -2715,7 +2715,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/descer-a-serra-no-trem-de-morretes.svg",
     "foto": "",
-    "texto": "O trem atravessando o viaduto de ferro sobre o vale de Mata Atlântica da Serra do Mar, entre a neblina, a caminho de Morretes."
+    "texto": "O trem atravessando o viaduto de ferro sobre o vale de Mata Atlântica da Serra do Mar, entre a neblina, a caminho de Morretes.",
+    "naAba": false
   },
   {
     "id": "ilha-do-mel",
