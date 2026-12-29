@@ -12816,5 +12816,21 @@ THIGAS_DADOS.pontos = [
     "foto": "",
     "texto": "Monte Verde, na Serra da Mantiqueira em Minas: a avenida principal com os chalés de estilo europeu, de enxaimel e telhado alto, as araucárias e os pinheiros, os postes antigos e as montanhas verdes em volta, no clima frio da serra.",
     "silhueta": "fotos/pontos/silhuetas/monte-verde.svg"
+  },
+  {
+    "nome": "Sequência de Fondue em Gramado",
+    "cidade": "Gramado",
+    "pais": "BR",
+    "categoria": "sabor",
+    "status": "fui",
+    "data": "2024",
+    "foto": "",
+    "texto": "",
+    "id": "sequencia-de-fondue-em-gramado",
+    "uf": "RS",
+    "ibge": 4309100,
+    "lat": -29.3734,
+    "lon": -50.8762,
+    "silhueta": "fondue-em-gramado.svg"
   }
 ];
