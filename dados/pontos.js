@@ -2135,7 +2135,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "ver-o-lobo-guara-no-caraca",
-    "nome": "Ver o lobo-guará no Caraça",
+    "nome": "Santuário do Caraça",
     "cidade": "Catas Altas",
     "uf": "MG",
     "pais": "BR",
