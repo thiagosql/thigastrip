@@ -590,7 +590,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/passeio-a-foz-do-sao-francisco.svg",
     "foto": "",
-    "texto": "As dunas onde o Velho Chico encontra o mar e o antigo Farol do Cabeço, inclinado e engolido pelas ondas."
+    "texto": "As dunas onde o Velho Chico encontra o mar e o antigo Farol do Cabeço, inclinado e engolido pelas ondas.",
+    "naAba": false
   },
   {
     "id": "canions-do-sao-francisco",
@@ -650,7 +651,8 @@ THIGAS_DADOS.pontos = [
     "data": "2024",
     "silhueta": "fotos/pontos/silhuetas/mercado-modelo.svg",
     "foto": "",
-    "texto": "O prédio do Mercado Modelo com as arcadas, a baiana na porta e as bancas de artesanato com berimbaus, fitas e redes."
+    "texto": "O prédio do Mercado Modelo com as arcadas, a baiana na porta e as bancas de artesanato com berimbaus, fitas e redes.",
+    "naAba": false
   },
   {
     "id": "farol-da-barra",
@@ -1184,7 +1186,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/alto-da-se-em-olinda.svg",
     "foto": "",
-    "texto": "A banca de tapioca no Alto da Sé, com a Catedral da Sé, os telhados de Olinda e os coqueiros descendo até o mar e Recife no horizonte."
+    "texto": "A banca de tapioca no Alto da Sé, com a Catedral da Sé, os telhados de Olinda e os coqueiros descendo até o mar e Recife no horizonte.",
+    "naAba": false
   },
   {
     "id": "olinda",
@@ -1226,7 +1229,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/recife-antigo.svg",
     "foto": "",
-    "texto": ""
+    "texto": "",
+    "naAba": false
   },
   {
     "id": "instituto-ricardo-brennand",
@@ -1658,7 +1662,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/casa-de-cora-coralina.svg",
     "foto": "",
-    "texto": "A Casa Velha da Ponte, onde morou Cora Coralina, caiada de branco com janelas de madeira, na beira do Rio Vermelho, ao lado da ponte de pedra."
+    "texto": "A Casa Velha da Ponte, onde morou Cora Coralina, caiada de branco com janelas de madeira, na beira do Rio Vermelho, ao lado da ponte de pedra.",
+    "naAba": false
   },
   {
     "id": "cachoeira-veu-de-noiva",
@@ -2514,7 +2519,8 @@ THIGAS_DADOS.pontos = [
     "data": "2024",
     "silhueta": "fotos/pontos/silhuetas/mercadao-de-sao-paulo.svg",
     "foto": "",
-    "texto": "O sanduíche gigante de mortadela embaixo dos vitrais coloridos do Mercado Municipal."
+    "texto": "O sanduíche gigante de mortadela embaixo dos vitrais coloridos do Mercado Municipal.",
+    "naAba": false
   },
   {
     "id": "liberdade",
