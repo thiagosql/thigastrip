@@ -1961,7 +1961,8 @@ THIGAS_DADOS.pontos = [
     "data": "2023",
     "silhueta": "fotos/pontos/silhuetas/praca-tiradentes-em-ouro-preto.svg",
     "foto": "",
-    "texto": "A praça de pedra com a coluna e a estátua de Tiradentes, o Museu da Inconfidência de um lado e o Palácio dos Governadores do outro."
+    "texto": "A praça de pedra com a coluna e a estátua de Tiradentes, o Museu da Inconfidência de um lado e o Palácio dos Governadores do outro.",
+    "naAba": false
   },
   {
     "id": "ouro-preto",
@@ -2107,7 +2108,7 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "serra-do-cipo",
-    "nome": "Cachoeiras da Serra do Cipó",
+    "nome": "Serra do Cipó",
     "cidade": "Santana do Riacho",
     "uf": "MG",
     "pais": "BR",
