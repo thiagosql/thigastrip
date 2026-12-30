@@ -2176,7 +2176,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/gruta-do-maquine.svg",
     "foto": "",
-    "texto": "Os salões da gruta com as cortinas de calcário e as colunas iluminadas de cores quentes, e a passarela."
+    "texto": "Os salões da gruta com as cortinas de calcário e as colunas iluminadas de cores quentes, e a passarela.",
+    "naAba": false
   },
   {
     "id": "cristo-redentor",
@@ -2316,7 +2317,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/voar-de-asa-delta-em-sao-conrado.svg",
     "foto": "",
-    "texto": "A asa-delta planando sobre a praia de São Conrado, com a Pedra da Gávea e a rampa da Pedra Bonita."
+    "texto": "A asa-delta planando sobre a praia de São Conrado, com a Pedra da Gávea e a rampa da Pedra Bonita.",
+    "naAba": false
   },
   {
     "id": "samba-na-pedra-do-sal",
@@ -2332,7 +2334,8 @@ THIGAS_DADOS.pontos = [
     "data": "2023",
     "silhueta": "fotos/pontos/silhuetas/samba-na-pedra-do-sal.svg",
     "foto": "",
-    "texto": ""
+    "texto": "",
+    "naAba": false
   },
   {
     "id": "trilha-da-pedra-da-gavea",
@@ -2418,7 +2421,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/passeio-de-barco-em-arraial-do-cabo.svg",
     "foto": "",
-    "texto": "A escuna colorida parada na água transparente perto da Gruta Azul, com a pedra em arco e gente pulando no mar."
+    "texto": "A escuna colorida parada na água transparente perto da Gruta Azul, com a pedra em arco e gente pulando no mar.",
+    "naAba": false
   },
   {
     "id": "praias-de-buzios",
@@ -2432,7 +2436,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/praias-de-buzios.svg",
     "foto": "",
-    "texto": "A Praia dos Ossos com os barquinhos de pescador ancorados e a igrejinha de Sant'Ana no alto da pedra."
+    "texto": "A Praia dos Ossos com os barquinhos de pescador ancorados e a igrejinha de Sant'Ana no alto da pedra.",
+    "naAba": false
   },
   {
     "id": "museu-imperial-de-petropolis",
@@ -11866,7 +11871,8 @@ THIGAS_DADOS.pontos = [
     "data": "2023",
     "silhueta": "fotos/pontos/silhuetas/vidigal.svg",
     "foto": "",
-    "texto": "O Vidigal pendurado na encosta do Morro Dois Irmãos: as casinhas coloridas empilhadas morro abaixo até o mar, a mata no alto e o oceano azul com a Ilha Rasa lá longe."
+    "texto": "O Vidigal pendurado na encosta do Morro Dois Irmãos: as casinhas coloridas empilhadas morro abaixo até o mar, a mata no alto e o oceano azul com a Ilha Rasa lá longe.",
+    "naAba": false
   },
   {
     "id": "comer-biscoito-globo-na-praia",
@@ -11882,7 +11888,8 @@ THIGAS_DADOS.pontos = [
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/comer-biscoito-globo-na-praia.svg",
     "foto": "",
-    "texto": "O saquinho de papel de biscoito de polvilho, o clássico das areias do Rio, com as rosquinhas crocantes na canga, o mate gelado com limão e o mar de Copacabana atrás."
+    "texto": "O saquinho de papel de biscoito de polvilho, o clássico das areias do Rio, com as rosquinhas crocantes na canga, o mate gelado com limão e o mar de Copacabana atrás.",
+    "naAba": false
   },
   {
     "id": "arraial-do-cabo",
