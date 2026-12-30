@@ -2010,17 +2010,19 @@ THIGAS_DADOS.pontos = [
   },
   {
     "id": "tiradentes",
-    "nome": "Andar na Maria Fumaça de Tiradentes",
-    "cidade": "Tiradentes",
+    "nome": "Parque Nacional Cavernas do Peruaçu",
+    "cidade": "Januária",
     "uf": "MG",
     "pais": "BR",
-    "ibge": 3168804,
+    "ibge": 3135209,
     "categoria": "historia",
     "status": "falta",
     "data": "",
     "silhueta": "fotos/pontos/silhuetas/tiradentes.svg",
     "foto": "",
-    "texto": ""
+    "texto": "",
+    "lat": -15.4802,
+    "lon": -44.3639
   },
   {
     "id": "casa-torta-de-bichinho",
