@@ -12880,5 +12880,21 @@ THIGAS_DADOS.pontos = [
     "lat": -16.266,
     "lon": -56.6261,
     "silhueta": "fotos/pontos/silhuetas/barco-no-pantanal.svg"
+  },
+  {
+    "nome": "Sítio Arqueológico da Pedra Pintada",
+    "cidade": "Barão de Cocais",
+    "pais": "BR",
+    "categoria": "historia",
+    "status": "falta",
+    "data": "",
+    "foto": "",
+    "texto": "",
+    "id": "sitio-arqueologico-da-pedra-pintada",
+    "uf": "MG",
+    "ibge": 3105400,
+    "lat": -19.9389,
+    "lon": -43.4755,
+    "silhueta": "fotos/pontos/silhuetas/pedra-pintada.svg"
   }
 ];
